@@ -1,0 +1,16 @@
+{
+  "name": "1초 재고·견적 — 아우디 서초",
+  "short_name": "1초 재고·견적",
+  "description": "아우디 서초전시장 현장용 재고·견적 계산기",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3EEE4",
+  "theme_color": "#F3EEE4",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
