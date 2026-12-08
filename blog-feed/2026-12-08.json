@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2026-12-08",
- "generated_at": "2026-12-07T09:38:21+09:00",
+ "generated_at": "2026-12-08T11:01:08+09:00",
  "blog": {
   "id": "audi_seocho_kcc",
   "url": "https://blog.naver.com/audi_seocho_kcc",
@@ -18,17 +18,17 @@
    "id": "20261208-0900",
    "date": "2026-12-08",
    "time": "09:00",
-   "slug": "a6-40",
-   "model": "A6",
-   "title": "6,500만 원대 아우디 A6, 40 TFSI로도 충분할까",
+   "slug": "a6-40-vs-45",
+   "model": "A6 40",
+   "title": "아우디 A6 40 TFSI와 45 TFSI 콰트로, 1,360만 원 차이는 어디서 갈릴까",
    "tags": [
     "아우디A6",
-    "AudiA6",
     "A640TFSI",
-    "A6컴포트",
+    "A645TFSI",
+    "A6콰트로",
     "더뉴아우디A6",
     "프리미엄세단",
-    "아우디세단",
+    "아우디비교",
     "아우디구매가이드",
     "아우디시승",
     "아우디서초전시장",
@@ -41,64 +41,64 @@
    "images": [
     {
      "n": 1,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/01.jpg",
-     "width": 900,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/01.jpg",
+     "width": 1200,
      "height": 1200,
      "source": "01.jpg"
     },
     {
      "n": 2,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/02.jpg",
-     "width": 900,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/02.jpg",
+     "width": 1200,
      "height": 1200,
      "source": "02.jpg"
     },
     {
      "n": 3,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/03.jpg",
-     "width": 900,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/03.jpg",
+     "width": 1200,
      "height": 1200,
      "source": "03.jpg"
     },
     {
      "n": 4,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/04.jpg",
-     "width": 900,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/04.jpg",
+     "width": 1200,
      "height": 1200,
      "source": "04.jpg"
     },
     {
      "n": 5,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/05.jpg",
-     "width": 900,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/05.jpg",
+     "width": 1200,
      "height": 1200,
      "source": "05.jpg"
     },
     {
      "n": 6,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/06.jpg",
-     "width": 900,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/06.jpg",
+     "width": 1200,
      "height": 1200,
      "source": "06.jpg"
     },
     {
      "n": 7,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/07.jpg",
-     "width": 900,
-     "height": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/07.jpg",
+     "width": 1200,
+     "height": 986,
      "source": "07.jpg"
     },
     {
      "n": 8,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/08.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/08.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/08.jpg",
      "width": 960,
      "height": 1200,
      "source": "08.jpg"
@@ -115,7 +115,7 @@
     },
     {
      "t": "p",
-     "x": "📇 박재범 과장 디지털 명함 — https://myslice.is/@8BuHrAmP"
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
     },
     {
      "t": "p",
@@ -123,214 +123,172 @@
     },
     {
      "t": "p",
-     "x": "\"A6를 사고 싶은데 예산이 6,000만 원대라면, 40 TFSI부터 보시면 됩니다.\""
+     "x": "\"같은 2.0리터 터보인데 1,360만 원이 갈립니다. 이 돈이 무엇에 쓰이는지 정리했습니다.\""
     },
     {
      "t": "p",
-     "x": "더 뉴 아우디 A6는 40 TFSI 컴포트 트림부터 시작합니다. 같은 차체를 가장 합리적인 가격에 타는 방법입니다."
+     "x": "A6를 보러 오셨다가 40 TFSI와 45 TFSI 사이에서 멈추는 분이 많습니다. 배기량이 같은 1,984cc라 더 헷갈립니다."
     },
     {
      "t": "p",
-     "x": "결론부터 말하면 40 TFSI는 203.9마력 2.0 가솔린 터보, 전륜구동 모델입니다. 매일 도심을 달리고 고속 주행이 많지 않다면 충분한 구성입니다."
+     "x": "결론부터 말하면 도심 위주라면 40 TFSI, 고속·장거리와 사륜이 필요하면 45 TFSI 콰트로입니다."
     },
     {
      "t": "p",
-     "x": "■ A6 40 TFSI는 어떤 차인가요?"
+     "x": "아래는 두 트림의 제원과 가격, 그리고 실제로 갈리는 지점을 순서대로 쓴 것입니다."
     },
     {
      "t": "p",
-     "x": "엔진은 1,984cc 직렬 4기통 가솔린 터보로 최고출력 203.9마력입니다."
+     "x": "■ 두 트림, 제원은 얼마나 다른가요?"
     },
     {
      "t": "p",
-     "x": "변속기는 7단 S 트로닉, 구동은 전륜구동입니다."
+     "x": "두 차 모두 2.0리터 직렬 4기통 가솔린 터보에 7단 S 트로닉을 씁니다. 다른 것은 출력과 구동 방식입니다."
     },
     {
      "t": "p",
-     "x": "공인 복합연비는 10.7km/L(도심 9.2 / 고속 13.4)로, 45 TFSI 콰트로의 10.4km/L보다 조금 높습니다."
+     "x": "40 TFSI는 203.9마력, 최대토크 34.67kg·m입니다. 전륜구동이고 공인 복합연비는 10.7km/L(4등급), 0-100km/h는 8.2초입니다."
     },
     {
      "t": "p",
-     "x": "공차중량은 1,860kg으로 45 TFSI(1,935kg)보다 가볍습니다."
+     "x": "45 TFSI 콰트로는 271.9마력, 최대토크 40.79kg·m입니다. 콰트로 울트라 사륜구동이고 공인 복합연비는 10.4km/L, 0-100km/h는 6.2초입니다."
     },
     {
      "t": "p",
-     "x": "차체는 45 TFSI와 같은 5,005mm 수준입니다. 즉, 실내 공간과 트렁크는 그대로입니다."
+     "x": "정리하면 출력 68마력, 토크 6.12kg·m, 가속 2.0초 차이입니다. 연비 차이는 0.3km/L로 크지 않습니다. 사륜구동 부품과 출력 때문에 공차중량이 75kg 늘어난 결과입니다."
     },
     {
      "t": "img",
      "n": 1,
      "caption": "A6 전면",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/01.jpg",
-     "width": 900,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/01.jpg",
+     "width": 1200,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 40 TFSI와 45 TFSI, 어떻게 다른가요?"
+     "x": "■ 가격 차이 1,360만 원은 어디서 나오나요?"
     },
     {
      "t": "p",
-     "x": "엔진 형식은 같습니다. 같은 2.0리터 4기통 터보를 다르게 세팅한 모델입니다."
+     "x": "2026년형 A6의 공식 소비자가는 개별소비세 5.0% 기준으로 이렇게 나뉩니다."
     },
     {
      "t": "p",
-     "x": "출력은 203.9마력과 271.9마력으로 약 68마력 차이가 납니다."
+     "x": "40 TFSI는 컴포트 6,630만 원, 어드밴스드 6,880만 원, S-라인 7,330만 원입니다."
     },
     {
      "t": "p",
-     "x": "구동 방식도 다릅니다. 40 TFSI는 전륜, 45 TFSI는 콰트로 사륜구동입니다."
+     "x": "45 TFSI 콰트로는 S-라인 8,690만 원 한 가지 트림으로 나오고, 블랙 에디션이 별도로 있습니다."
     },
     {
      "t": "p",
-     "x": "연비는 40 TFSI가 10.7km/L, 45 TFSI가 10.4km/L로 큰 차이는 없습니다."
-    },
-    {
-     "t": "p",
-     "x": "즉, 두 모델의 선택 기준은 \"출력과 사륜구동이 필요한가\"입니다."
+     "x": "그래서 같은 S-라인끼리 놓고 보면 7,330만 원과 8,690만 원, 차이는 1,360만 원입니다. 이 금액이 68마력과 사륜구동, 2.0초의 가속에 대한 값입니다."
     },
     {
      "t": "img",
      "n": 2,
-     "caption": "전면 3/4",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/02.jpg",
-     "width": 900,
+     "caption": "측면과 휠",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/02.jpg",
+     "width": 1200,
      "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 40 TFSI로 충분한 경우"
+    },
+    {
+     "t": "p",
+     "x": "하루 대부분을 도심에서 달리고, 고속을 길게 달릴 일이 드물다면 40 TFSI로 충분합니다."
+    },
+    {
+     "t": "p",
+     "x": "컴포트 트림은 18인치 휠과 컴포트 시트가 기본입니다. 승차감을 부드럽게 가져가고 싶은 분께 맞습니다."
+    },
+    {
+     "t": "p",
+     "x": "차체 크기와 실내 공간, 트렁크 492리터는 두 트림이 같습니다. 2열 축거도 1mm 차이입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 45 TFSI 콰트로가 맞는 경우"
+    },
+    {
+     "t": "p",
+     "x": "고속 주행 비중이 높거나, 겨울에 눈이 잦은 지역에 산다면 45 TFSI 콰트로가 맞습니다."
+    },
+    {
+     "t": "p",
+     "x": "콰트로 울트라는 평소 앞바퀴로 달리다가 노면이 미끄러우면 뒷바퀴에 힘을 보냅니다. 눈길 출발과 젖은 노면에서 차이가 납니다."
+    },
+    {
+     "t": "p",
+     "x": "S-라인 기본 구성도 이유가 됩니다. 20인치 휠과 S-라인 익스테리어 패키지, 스포츠 시트가 처음부터 들어갑니다."
     },
     {
      "t": "img",
      "n": 3,
-     "caption": "측면",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/03.jpg",
-     "width": 900,
+     "caption": "실내 콕핏",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/03.jpg",
+     "width": 1200,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 컴포트와 어드밴스드, S-라인은 무엇이 다른가요?"
+     "x": "■ 실차에서 확인할 세 가지"
     },
     {
      "t": "p",
-     "x": "컴포트는 기본 편의 사양 중심의 트림입니다."
+     "x": "첫째, 앞바퀴 굴림의 느낌입니다. 40 TFSI는 급가속할 때 핸들이 살짝 당기는 감각이 있습니다. 시승 코스에서 한 번 밟아 보시면 판단이 됩니다."
     },
     {
      "t": "p",
-     "x": "어드밴스드는 여기에 편의 장비가 더해지고, S-라인은 외관과 실내의 스포티한 구성이 추가됩니다."
+     "x": "둘째, 휠 크기에 따른 승차감입니다. 18인치와 20인치는 과속방지턱에서 차이가 납니다."
     },
     {
      "t": "p",
-     "x": "실내 사양은 연식과 재고에 따라 다르므로, 계약 전에 해당 차량의 사양표를 확인하시길 권합니다."
+     "x": "셋째, 2열 공간입니다. 두 트림 모두 축거가 2,920mm대로 같고 전고만 45 TFSI가 20mm 낮습니다. 뒷좌석에 자주 타는 분이 있다면 두 차를 번갈아 앉아 보세요."
     },
     {
      "t": "img",
      "n": 4,
-     "caption": "실내 콕핏",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/04.jpg",
-     "width": 900,
+     "caption": "2열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/04.jpg",
+     "width": 1200,
      "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 2026년 12월 8일 오전 재고"
+    },
+    {
+     "t": "p",
+     "x": "CRM4U 재고 조회 기준, A6 40 TFSI 가용 재고는 29대입니다. 컴포트 5대, 어드밴스드 9대, S-라인 15대입니다."
+    },
+    {
+     "t": "p",
+     "x": "A6 45 TFSI 콰트로 S-라인은 64대로 더 많습니다. 색상은 글레이셔 화이트 39대, 미토스 블랙 14대, 데이토나 그레이 6대, 아스카리 블루 3대, 미드나이트 그린 2대입니다."
+    },
+    {
+     "t": "p",
+     "x": "재고 사양에는 옵션이 붙은 차량이 있어 표시 가격이 다를 수 있습니다. 12월 공식 혜택과 금융 조건은 그날 기준으로 상담받으시는 것이 가장 정확합니다."
     },
     {
      "t": "img",
      "n": 5,
-     "caption": "2열 시트",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/05.jpg",
-     "width": 900,
+     "caption": "시트와 도어 트림",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/05.jpg",
+     "width": 1200,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 2026년 12월 5일 기준 재고는?"
-    },
-    {
-     "t": "p",
-     "x": "12월 5일 CRM4U 재고 조회 기준 A6 40 TFSI 가용 재고는 36대였습니다."
-    },
-    {
-     "t": "p",
-     "x": "컴포트 6대(65,190,000원), 어드밴스드 12대(68,800,000~70,810,000원), S-라인 17대(73,300,000~74,780,000원) 구성이었습니다."
-    },
-    {
-     "t": "p",
-     "x": "A6 전체로 보면 45 TFSI 콰트로 S-라인이 가장 많았습니다. 예산과 사양을 함께 보고 트림을 정하시면 됩니다."
-    },
-    {
-     "t": "img",
-     "n": 6,
-     "caption": "리어 3/4",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/06.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 방문 시승 안내"
-    },
-    {
-     "t": "p",
-     "x": "KCC오토리움 아우디 서초전시장에서는 A6 40 TFSI와 45 TFSI 콰트로를 함께 시승하실 수 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "전륜과 사륜의 차이는 평소 주행 환경에서 확인하는 것이 가장 정확합니다."
-    },
-    {
-     "t": "p",
-     "x": "■ 12월 내내, 서초 전시장 시승 이벤트"
-    },
-    {
-     "t": "p",
-     "x": "12월 한 달 동안은 평일·주말 상관없이 KCC오토리움 아우디 서초전시장에서 시승 이벤트를 진행합니다."
-    },
-    {
-     "t": "p",
-     "x": "방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다."
-    },
-    {
-     "t": "p",
-     "x": "선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다."
-    },
-    {
-     "t": "img",
-     "n": 7,
-     "caption": "시승 안내",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/07.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ A6 40 TFSI 계약 전에 확인할 것"
-    },
-    {
-     "t": "p",
-     "x": "첫째, 트림별 기본 사양입니다. 같은 40 TFSI라도 사양 차이가 큽니다."
-    },
-    {
-     "t": "p",
-     "x": "둘째, 사륜구동 필요 여부입니다. 눈길이나 빗길 주행이 잦다면 45 TFSI를 함께 검토하세요."
-    },
-    {
-     "t": "p",
-     "x": "셋째, 실내 색상과 재질입니다. 실물 확인을 권합니다."
-    },
-    {
-     "t": "p",
-     "x": "넷째, 구매 방식입니다. 할부는 기간, 만기 인수 조건, 약정 주행거리를 함께 봐야 합니다."
-    },
-    {
-     "t": "p",
-     "x": "다섯째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요."
-    },
-    {
-     "t": "p",
-     "x": "■ 서초 전시장에서 직접 확인하세요"
+     "x": "■ 12월 내내 이어지는 서초 전시장 시승 이벤트"
     },
     {
      "t": "p",
@@ -338,377 +296,23 @@
     },
     {
      "t": "p",
-     "x": "박재범 과장 상담 010-3080-4241"
-    },
-    {
-     "t": "p",
-     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
-    },
-    {
-     "t": "p",
-     "x": "디지털 명함 https://myslice.is/@8BuHrAmP"
-    },
-    {
-     "t": "p",
-     "x": "유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
-    },
-    {
-     "t": "img",
-     "n": 8,
-     "caption": "서초 전시장 NEW OPEN",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40/thumb/08.jpg",
-     "width": 960,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 자주 묻는 질문"
-    },
-    {
-     "t": "p",
-     "x": "Q1. 40 TFSI는 출력이 부족하지 않나요?"
-    },
-    {
-     "t": "p",
-     "x": "203.9마력으로 도심과 고속 합류에는 무리가 없습니다. 다만 4명 이상이 타고 오르막을 오르는 상황은 시승에서 확인해 보세요."
-    },
-    {
-     "t": "p",
-     "x": "Q2. 전륜구동이라 겨울에 불안하지 않나요?"
-    },
-    {
-     "t": "p",
-     "x": "타이어 상태와 도로 상황에 따라 다릅니다. 눈이 많은 지역이라면 콰트로 모델과 비교해 보시길 권합니다."
-    },
-    {
-     "t": "p",
-     "x": "Q3. 컴포트 트림도 실내가 괜찮나요?"
-    },
-    {
-     "t": "p",
-     "x": "기본 사양 중심이지만 A6의 실내 구조는 같습니다. 다만 시트 재질과 편의 사양은 트림별로 다릅니다."
-    },
-    {
-     "t": "p",
-     "x": "Q4. 40 TFSI와 45 TFSI의 가격 차이는?"
-    },
-    {
-     "t": "p",
-     "x": "트림과 옵션에 따라 다릅니다. 같은 조건에서 비교한 견적을 받아 보시는 것이 정확합니다."
-    },
-    {
-     "t": "p",
-     "x": "■ 마지막으로"
-    },
-    {
-     "t": "p",
-     "x": "A6 40 TFSI는 \"같은 차체, 합리적인 가격\"을 원하는 분께 맞는 선택입니다."
-    },
-    {
-     "t": "p",
-     "x": "예산이 정해져 있다면 트림과 구매 방식을 함께 조정하는 편이 만족도가 높습니다."
-    },
-    {
-     "t": "p",
-     "x": "박재범 과장 010-3080-4241"
-    },
-    {
-     "t": "p",
-     "x": "https://woqja11-cyber.github.io/audi_seocho/"
-    }
-   ],
-   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://myslice.is/@8BuHrAmP\n(상담·카카오톡 연결)\n\n\"A6를 사고 싶은데 예산이 6,000만 원대라면, 40 TFSI부터 보시면 됩니다.\"\n\n더 뉴 아우디 A6는 40 TFSI 컴포트 트림부터 시작합니다. 같은 차체를 가장 합리적인 가격에 타는 방법입니다.\n\n결론부터 말하면 40 TFSI는 203.9마력 2.0 가솔린 터보, 전륜구동 모델입니다. 매일 도심을 달리고 고속 주행이 많지 않다면 충분한 구성입니다.\n\n■ A6 40 TFSI는 어떤 차인가요?\n\n엔진은 1,984cc 직렬 4기통 가솔린 터보로 최고출력 203.9마력입니다.\n\n변속기는 7단 S 트로닉, 구동은 전륜구동입니다.\n\n공인 복합연비는 10.7km/L(도심 9.2 / 고속 13.4)로, 45 TFSI 콰트로의 10.4km/L보다 조금 높습니다.\n\n공차중량은 1,860kg으로 45 TFSI(1,935kg)보다 가볍습니다.\n\n차체는 45 TFSI와 같은 5,005mm 수준입니다. 즉, 실내 공간과 트렁크는 그대로입니다.\n\n[IMG 01 — A6 전면]\n\n■ 40 TFSI와 45 TFSI, 어떻게 다른가요?\n\n엔진 형식은 같습니다. 같은 2.0리터 4기통 터보를 다르게 세팅한 모델입니다.\n\n출력은 203.9마력과 271.9마력으로 약 68마력 차이가 납니다.\n\n구동 방식도 다릅니다. 40 TFSI는 전륜, 45 TFSI는 콰트로 사륜구동입니다.\n\n연비는 40 TFSI가 10.7km/L, 45 TFSI가 10.4km/L로 큰 차이는 없습니다.\n\n즉, 두 모델의 선택 기준은 \"출력과 사륜구동이 필요한가\"입니다.\n\n[IMG 02 — 전면 3/4]\n[IMG 03 — 측면]\n\n■ 컴포트와 어드밴스드, S-라인은 무엇이 다른가요?\n\n컴포트는 기본 편의 사양 중심의 트림입니다.\n\n어드밴스드는 여기에 편의 장비가 더해지고, S-라인은 외관과 실내의 스포티한 구성이 추가됩니다.\n\n실내 사양은 연식과 재고에 따라 다르므로, 계약 전에 해당 차량의 사양표를 확인하시길 권합니다.\n\n[IMG 04 — 실내 콕핏]\n[IMG 05 — 2열 시트]\n\n■ 2026년 12월 5일 기준 재고는?\n\n12월 5일 CRM4U 재고 조회 기준 A6 40 TFSI 가용 재고는 36대였습니다.\n\n컴포트 6대(65,190,000원), 어드밴스드 12대(68,800,000~70,810,000원), S-라인 17대(73,300,000~74,780,000원) 구성이었습니다.\n\nA6 전체로 보면 45 TFSI 콰트로 S-라인이 가장 많았습니다. 예산과 사양을 함께 보고 트림을 정하시면 됩니다.\n\n[IMG 06 — 리어 3/4]\n\n■ 방문 시승 안내\n\nKCC오토리움 아우디 서초전시장에서는 A6 40 TFSI와 45 TFSI 콰트로를 함께 시승하실 수 있습니다.\n\n전륜과 사륜의 차이는 평소 주행 환경에서 확인하는 것이 가장 정확합니다.\n\n■ 12월 내내, 서초 전시장 시승 이벤트\n\n12월 한 달 동안은 평일·주말 상관없이 KCC오토리움 아우디 서초전시장에서 시승 이벤트를 진행합니다.\n\n방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다.\n\n선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다.\n\n[IMG 07 — 시승 안내]\n\n■ A6 40 TFSI 계약 전에 확인할 것\n\n첫째, 트림별 기본 사양입니다. 같은 40 TFSI라도 사양 차이가 큽니다.\n\n둘째, 사륜구동 필요 여부입니다. 눈길이나 빗길 주행이 잦다면 45 TFSI를 함께 검토하세요.\n\n셋째, 실내 색상과 재질입니다. 실물 확인을 권합니다.\n\n넷째, 구매 방식입니다. 할부는 기간, 만기 인수 조건, 약정 주행거리를 함께 봐야 합니다.\n\n다섯째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요.\n\n■ 서초 전시장에서 직접 확인하세요\n\nKCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다.\n\n박재범 과장 상담 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://myslice.is/@8BuHrAmP\n유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\n[IMG 08 — 서초 전시장 NEW OPEN]\n\n■ 자주 묻는 질문\n\nQ1. 40 TFSI는 출력이 부족하지 않나요?\n203.9마력으로 도심과 고속 합류에는 무리가 없습니다. 다만 4명 이상이 타고 오르막을 오르는 상황은 시승에서 확인해 보세요.\n\nQ2. 전륜구동이라 겨울에 불안하지 않나요?\n타이어 상태와 도로 상황에 따라 다릅니다. 눈이 많은 지역이라면 콰트로 모델과 비교해 보시길 권합니다.\n\nQ3. 컴포트 트림도 실내가 괜찮나요?\n기본 사양 중심이지만 A6의 실내 구조는 같습니다. 다만 시트 재질과 편의 사양은 트림별로 다릅니다.\n\nQ4. 40 TFSI와 45 TFSI의 가격 차이는?\n트림과 옵션에 따라 다릅니다. 같은 조건에서 비교한 견적을 받아 보시는 것이 정확합니다.\n\n■ 마지막으로\n\nA6 40 TFSI는 \"같은 차체, 합리적인 가격\"을 원하는 분께 맞는 선택입니다.\n\n예산이 정해져 있다면 트림과 구매 방식을 함께 조정하는 편이 만족도가 높습니다.\n\n박재범 과장 010-3080-4241\nhttps://woqja11-cyber.github.io/audi_seocho/",
-   "source_md": "work/blog-publish-kit-2026-12-06/1208-0900-a6-40.md"
-  },
-  {
-   "id": "20261208-1330",
-   "date": "2026-12-08",
-   "time": "13:30",
-   "slug": "q3-sportback",
-   "model": "Q3",
-   "title": "아우디 Q3 스포트백과 Q3, 같은 차인데 무엇이 다른가",
-   "tags": [
-    "아우디Q3",
-    "Q3스포트백",
-    "AudiQ3",
-    "Q3S라인",
-    "컴팩트SUV",
-    "쿠페SUV",
-    "프리미엄SUV",
-    "아우디비교",
-    "아우디구매가이드",
-    "아우디시승",
-    "아우디서초전시장",
-    "KCC오토리움",
-    "박재범과장",
-    "서초아우디"
-   ],
-   "image_count": 8,
-   "images": [
-    {
-     "n": 1,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/01.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "01.jpg"
-    },
-    {
-     "n": 2,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/02.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "02.jpg"
-    },
-    {
-     "n": 3,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/03.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "03.jpg"
-    },
-    {
-     "n": 4,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/04.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "04.jpg"
-    },
-    {
-     "n": 5,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/05.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "05.jpg"
-    },
-    {
-     "n": 6,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/06.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "06.jpg"
-    },
-    {
-     "n": 7,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/07.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "07.jpg"
-    },
-    {
-     "n": 8,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/08.jpg",
-     "width": 960,
-     "height": 1200,
-     "source": "08.jpg"
-    }
-   ],
-   "blocks": [
-    {
-     "t": "p",
-     "x": "[상단 디지털 명함]"
-    },
-    {
-     "t": "p",
-     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
-    },
-    {
-     "t": "p",
-     "x": "📇 박재범 과장 디지털 명함 — https://myslice.is/@8BuHrAmP"
-    },
-    {
-     "t": "p",
-     "x": "(상담·카카오톡 연결)"
-    },
-    {
-     "t": "p",
-     "x": "\"같은 Q3를 사는데 지붕 선이 다르면 차의 성격이 달라집니다.\""
-    },
-    {
-     "t": "p",
-     "x": "아우디 Q3는 일반형과 스포트백 두 가지 차체로 판매됩니다. 엔진과 실내는 같고, 뒷부분의 루프 라인이 다릅니다."
-    },
-    {
-     "t": "p",
-     "x": "결론부터 말하면 스포트백은 쿠페형 실루엣을 위한 선택입니다. 2열 머리 공간과 트렁크 적재 편의를 조금 내주고 디자인을 얻는 구조입니다."
-    },
-    {
-     "t": "p",
-     "x": "■ 두 차는 무엇이 같고 무엇이 다른가요?"
-    },
-    {
-     "t": "p",
-     "x": "엔진과 구동 방식은 같습니다. 258.3마력 2.0 TFSI와 콰트로 사륜구동, 7단 S 트로닉이 공통입니다."
-    },
-    {
-     "t": "p",
-     "x": "공인 복합연비도 9.6km/L로 같습니다."
-    },
-    {
-     "t": "p",
-     "x": "차이가 나는 부분은 뒷부분입니다. 스포트백은 루프가 뒤로 길게 흘러내려, 서 있는 모습이 낮고 넓어 보입니다."
-    },
-    {
-     "t": "p",
-     "x": "대신 2열 머리 공간과 트렁크 개구부의 형태가 달라집니다."
-    },
-    {
-     "t": "img",
-     "n": 1,
-     "caption": "Q3 스포트백 전면",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/01.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 스포트백을 고르는 사람은 누구인가요?"
-    },
-    {
-     "t": "p",
-     "x": "첫째, 디자인을 우선하는 경우입니다. 같은 크기에서 더 낮고 스포티한 인상을 원할 때 스포트백이 맞습니다."
-    },
-    {
-     "t": "p",
-     "x": "둘째, 2열에 성인이 자주 타지 않는 경우입니다. 뒷좌석 사용 빈도가 낮다면 루프 라인의 손해가 크지 않습니다."
-    },
-    {
-     "t": "p",
-     "x": "셋째, 짐을 자주 싣지 않는 경우입니다. 트렁크는 형태가 달라지므로, 골프백이나 유모차를 싣는다면 실물 확인이 필요합니다."
-    },
-    {
-     "t": "p",
-     "x": "반대로 뒷좌석에 가족이 자주 타고 짐이 많다면 일반 Q3가 편합니다."
-    },
-    {
-     "t": "img",
-     "n": 2,
-     "caption": "측면 루프 라인",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/02.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "img",
-     "n": 3,
-     "caption": "리어 3/4",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/03.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 실차에서 확인할 포인트"
-    },
-    {
-     "t": "p",
-     "x": "첫째, 2열에 앉아 머리 공간을 확인하세요. 루프 라인이 낮아 키가 큰 분은 체감 차이가 큽니다."
-    },
-    {
-     "t": "p",
-     "x": "둘째, 트렁크 문을 열고 짐을 넣어 보세요. 개구부 높이가 다릅니다."
-    },
-    {
-     "t": "p",
-     "x": "셋째, 뒤에서 보는 인상입니다. 스포트백은 리어 램프와 범퍼의 비율이 달라 보입니다."
-    },
-    {
-     "t": "p",
-     "x": "넷째, 주차 시 후방 시야입니다. 루프가 낮으면 실내 룸미러 시야가 달라질 수 있습니다."
-    },
-    {
-     "t": "img",
-     "n": 4,
-     "caption": "실내 콕핏",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/04.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "img",
-     "n": 5,
-     "caption": "2열 공간",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/05.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 2026년 12월 5일 기준 재고는?"
-    },
-    {
-     "t": "p",
-     "x": "12월 5일 CRM4U 재고 조회 기준 Q3 스포트백 S-라인 가용 재고는 3대였습니다."
-    },
-    {
-     "t": "p",
-     "x": "가격은 67,670,000원부터였고, 색상은 미토스 블랙 2대와 글레이셔 화이트 1대였습니다."
-    },
-    {
-     "t": "p",
-     "x": "일반 Q3는 S-라인 블랙 에디션 7대를 포함해 12대가 확인되었습니다."
-    },
-    {
-     "t": "p",
-     "x": "두 차체를 같은 조건에서 비교하려면 그날 재고 기준으로 견적을 받아 보시는 것이 정확합니다."
-    },
-    {
-     "t": "img",
-     "n": 6,
-     "caption": "리어",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/06.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 방문 시승 안내"
-    },
-    {
-     "t": "p",
-     "x": "KCC오토리움 아우디 서초전시장에서는 Q3와 Q3 스포트백을 함께 확인하실 수 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "두 차를 나란히 보고 2열에 앉아 보면 판단이 빨라집니다."
-    },
-    {
-     "t": "p",
-     "x": "■ 12월 내내, 서초 전시장 시승 이벤트"
-    },
-    {
-     "t": "p",
-     "x": "12월 한 달 동안은 평일·주말 상관없이 KCC오토리움 아우디 서초전시장에서 시승 이벤트를 진행합니다."
-    },
-    {
-     "t": "p",
-     "x": "방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다."
+     "x": "12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다."
     },
     {
      "t": "p",
      "x": "선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다."
     },
     {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
      "t": "img",
-     "n": 7,
-     "caption": "시승 안내",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/07.jpg",
-     "width": 900,
+     "n": 6,
+     "caption": "리어 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/06.jpg",
+     "width": 1200,
      "height": 1200
     },
     {
@@ -717,31 +321,59 @@
     },
     {
      "t": "p",
-     "x": "첫째, 2열 사용 계획입니다."
+     "x": "첫째, 구동 방식입니다. 사륜이 꼭 필요한지 먼저 정하시면 트림 선택의 절반은 끝납니다."
     },
     {
      "t": "p",
-     "x": "둘째, 트렁크 적재 형태입니다."
+     "x": "둘째, 트림과 색상 조합입니다. 40 TFSI는 컴포트·어드밴스드·S-라인, 45 TFSI는 S-라인 단일이라 조합의 폭이 다릅니다."
     },
     {
      "t": "p",
-     "x": "셋째, 트림과 색상입니다. 스포트백은 색에 따라 인상이 크게 달라집니다."
+     "x": "셋째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요."
     },
     {
      "t": "p",
-     "x": "넷째, 구매 방식입니다. 할부, 리스, 장기렌트의 비용 구조가 다릅니다."
+     "x": "■ 자주 묻는 질문"
     },
     {
      "t": "p",
-     "x": "다섯째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요."
+     "x": "Q1. 40 TFSI도 고속에서 답답하지 않나요?"
     },
     {
      "t": "p",
-     "x": "■ 서초 전시장에서 직접 비교하세요"
+     "x": "최고속도 244km/h, 203.9마력입니다. 제한속도 안에서는 충분합니다. 다만 100km/h 이상에서의 추월 가속은 45 TFSI가 확실히 여유 있습니다."
     },
     {
      "t": "p",
-     "x": "KCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다."
+     "x": "Q2. 45 TFSI 연비가 많이 나쁜가요?"
+    },
+    {
+     "t": "p",
+     "x": "공인 복합연비는 10.4km/L로 40 TFSI보다 0.3km/L 낮습니다. 콰트로 울트라가 평소 앞바퀴로 달리는 구조라 차이가 크지 않습니다."
+    },
+    {
+     "t": "p",
+     "x": "Q3. 40 TFSI에 사륜구동 옵션이 있나요?"
+    },
+    {
+     "t": "p",
+     "x": "없습니다. 가솔린 사륜구동은 45 TFSI부터입니다. 디젤은 40 TDI 콰트로가 따로 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "Q4. 실내는 무엇이 다른가요?"
+    },
+    {
+     "t": "p",
+     "x": "시트와 인레이가 다릅니다. 40 TFSI 컴포트는 컴포트 시트, S-라인은 스포츠 시트와 S-라인 인테리어 패키지가 들어갑니다. 45 TFSI는 S-라인 구성이 기본입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "40 TFSI와 45 TFSI는 등급의 차이가 아니라 쓰임의 차이입니다. 사륜이 필요한 날이 일 년에 몇 번인지 세어 보시면 답이 나옵니다."
     },
     {
      "t": "p",
@@ -753,7 +385,7 @@
     },
     {
      "t": "p",
-     "x": "디지털 명함 https://myslice.is/@8BuHrAmP"
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
     },
     {
      "t": "p",
@@ -761,158 +393,111 @@
     },
     {
      "t": "img",
+     "n": 7,
+     "caption": "시승 리미티드 선물",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/07.jpg",
+     "width": 1200,
+     "height": 986
+    },
+    {
+     "t": "img",
      "n": 8,
      "caption": "서초 전시장 NEW OPEN",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q3-sportback/thumb/08.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/08.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/0900-a6-40-vs-45/thumb/08.jpg",
      "width": 960,
      "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 자주 묻는 질문"
-    },
-    {
-     "t": "p",
-     "x": "Q1. 성능 차이가 있나요?"
-    },
-    {
-     "t": "p",
-     "x": "없습니다. 두 모델 모두 258.3마력, 5.9초, 9.6km/L로 같습니다."
-    },
-    {
-     "t": "p",
-     "x": "Q2. 스포트백이 더 비싼가요?"
-    },
-    {
-     "t": "p",
-     "x": "트림 구성이 달라 단순 비교는 어렵습니다. 12월 5일 기준 스포트백 S-라인은 67,670,000원부터였습니다."
-    },
-    {
-     "t": "p",
-     "x": "Q3. 2열이 많이 불편한가요?"
-    },
-    {
-     "t": "p",
-     "x": "키와 앉는 자세에 따라 다릅니다. 성인이 장거리를 탄다면 직접 앉아 보시길 권합니다."
-    },
-    {
-     "t": "p",
-     "x": "Q4. 어느 쪽이 더 실용적인가요?"
-    },
-    {
-     "t": "p",
-     "x": "짐과 사람을 많이 싣는다면 일반 Q3입니다."
-    },
-    {
-     "t": "p",
-     "x": "■ 마지막으로"
-    },
-    {
-     "t": "p",
-     "x": "Q3와 스포트백은 성능이 아니라 생활 방식으로 고르는 차입니다."
-    },
-    {
-     "t": "p",
-     "x": "두 차를 나란히 세워 두고 2열과 트렁크를 직접 비교해 보세요."
-    },
-    {
-     "t": "p",
-     "x": "박재범 과장 010-3080-4241"
-    },
-    {
-     "t": "p",
-     "x": "https://woqja11-cyber.github.io/audi_seocho/"
     }
    ],
-   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://myslice.is/@8BuHrAmP\n(상담·카카오톡 연결)\n\n\"같은 Q3를 사는데 지붕 선이 다르면 차의 성격이 달라집니다.\"\n\n아우디 Q3는 일반형과 스포트백 두 가지 차체로 판매됩니다. 엔진과 실내는 같고, 뒷부분의 루프 라인이 다릅니다.\n\n결론부터 말하면 스포트백은 쿠페형 실루엣을 위한 선택입니다. 2열 머리 공간과 트렁크 적재 편의를 조금 내주고 디자인을 얻는 구조입니다.\n\n■ 두 차는 무엇이 같고 무엇이 다른가요?\n\n엔진과 구동 방식은 같습니다. 258.3마력 2.0 TFSI와 콰트로 사륜구동, 7단 S 트로닉이 공통입니다.\n\n공인 복합연비도 9.6km/L로 같습니다.\n\n차이가 나는 부분은 뒷부분입니다. 스포트백은 루프가 뒤로 길게 흘러내려, 서 있는 모습이 낮고 넓어 보입니다.\n\n대신 2열 머리 공간과 트렁크 개구부의 형태가 달라집니다.\n\n[IMG 01 — Q3 스포트백 전면]\n\n■ 스포트백을 고르는 사람은 누구인가요?\n\n첫째, 디자인을 우선하는 경우입니다. 같은 크기에서 더 낮고 스포티한 인상을 원할 때 스포트백이 맞습니다.\n\n둘째, 2열에 성인이 자주 타지 않는 경우입니다. 뒷좌석 사용 빈도가 낮다면 루프 라인의 손해가 크지 않습니다.\n\n셋째, 짐을 자주 싣지 않는 경우입니다. 트렁크는 형태가 달라지므로, 골프백이나 유모차를 싣는다면 실물 확인이 필요합니다.\n\n반대로 뒷좌석에 가족이 자주 타고 짐이 많다면 일반 Q3가 편합니다.\n\n[IMG 02 — 측면 루프 라인]\n[IMG 03 — 리어 3/4]\n\n■ 실차에서 확인할 포인트\n\n첫째, 2열에 앉아 머리 공간을 확인하세요. 루프 라인이 낮아 키가 큰 분은 체감 차이가 큽니다.\n\n둘째, 트렁크 문을 열고 짐을 넣어 보세요. 개구부 높이가 다릅니다.\n\n셋째, 뒤에서 보는 인상입니다. 스포트백은 리어 램프와 범퍼의 비율이 달라 보입니다.\n\n넷째, 주차 시 후방 시야입니다. 루프가 낮으면 실내 룸미러 시야가 달라질 수 있습니다.\n\n[IMG 04 — 실내 콕핏]\n[IMG 05 — 2열 공간]\n\n■ 2026년 12월 5일 기준 재고는?\n\n12월 5일 CRM4U 재고 조회 기준 Q3 스포트백 S-라인 가용 재고는 3대였습니다.\n\n가격은 67,670,000원부터였고, 색상은 미토스 블랙 2대와 글레이셔 화이트 1대였습니다.\n\n일반 Q3는 S-라인 블랙 에디션 7대를 포함해 12대가 확인되었습니다.\n\n두 차체를 같은 조건에서 비교하려면 그날 재고 기준으로 견적을 받아 보시는 것이 정확합니다.\n\n[IMG 06 — 리어]\n\n■ 방문 시승 안내\n\nKCC오토리움 아우디 서초전시장에서는 Q3와 Q3 스포트백을 함께 확인하실 수 있습니다.\n\n두 차를 나란히 보고 2열에 앉아 보면 판단이 빨라집니다.\n\n■ 12월 내내, 서초 전시장 시승 이벤트\n\n12월 한 달 동안은 평일·주말 상관없이 KCC오토리움 아우디 서초전시장에서 시승 이벤트를 진행합니다.\n\n방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다.\n\n선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다.\n\n[IMG 07 — 시승 안내]\n\n■ 계약 전에 확인할 것\n\n첫째, 2열 사용 계획입니다.\n\n둘째, 트렁크 적재 형태입니다.\n\n셋째, 트림과 색상입니다. 스포트백은 색에 따라 인상이 크게 달라집니다.\n\n넷째, 구매 방식입니다. 할부, 리스, 장기렌트의 비용 구조가 다릅니다.\n\n다섯째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요.\n\n■ 서초 전시장에서 직접 비교하세요\n\nKCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다.\n\n박재범 과장 상담 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://myslice.is/@8BuHrAmP\n유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\n[IMG 08 — 서초 전시장 NEW OPEN]\n\n■ 자주 묻는 질문\n\nQ1. 성능 차이가 있나요?\n없습니다. 두 모델 모두 258.3마력, 5.9초, 9.6km/L로 같습니다.\n\nQ2. 스포트백이 더 비싼가요?\n트림 구성이 달라 단순 비교는 어렵습니다. 12월 5일 기준 스포트백 S-라인은 67,670,000원부터였습니다.\n\nQ3. 2열이 많이 불편한가요?\n키와 앉는 자세에 따라 다릅니다. 성인이 장거리를 탄다면 직접 앉아 보시길 권합니다.\n\nQ4. 어느 쪽이 더 실용적인가요?\n짐과 사람을 많이 싣는다면 일반 Q3입니다.\n\n■ 마지막으로\n\nQ3와 스포트백은 성능이 아니라 생활 방식으로 고르는 차입니다.\n\n두 차를 나란히 세워 두고 2열과 트렁크를 직접 비교해 보세요.\n\n박재범 과장 010-3080-4241\nhttps://woqja11-cyber.github.io/audi_seocho/",
-   "source_md": "work/blog-publish-kit-2026-12-06/1208-1330-q3-sportback.md"
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n\"같은 2.0리터 터보인데 1,360만 원이 갈립니다. 이 돈이 무엇에 쓰이는지 정리했습니다.\"\n\nA6를 보러 오셨다가 40 TFSI와 45 TFSI 사이에서 멈추는 분이 많습니다. 배기량이 같은 1,984cc라 더 헷갈립니다.\n\n결론부터 말하면 도심 위주라면 40 TFSI, 고속·장거리와 사륜이 필요하면 45 TFSI 콰트로입니다.\n\n아래는 두 트림의 제원과 가격, 그리고 실제로 갈리는 지점을 순서대로 쓴 것입니다.\n\n■ 두 트림, 제원은 얼마나 다른가요?\n\n두 차 모두 2.0리터 직렬 4기통 가솔린 터보에 7단 S 트로닉을 씁니다. 다른 것은 출력과 구동 방식입니다.\n\n40 TFSI는 203.9마력, 최대토크 34.67kg·m입니다. 전륜구동이고 공인 복합연비는 10.7km/L(4등급), 0-100km/h는 8.2초입니다.\n\n45 TFSI 콰트로는 271.9마력, 최대토크 40.79kg·m입니다. 콰트로 울트라 사륜구동이고 공인 복합연비는 10.4km/L, 0-100km/h는 6.2초입니다.\n\n정리하면 출력 68마력, 토크 6.12kg·m, 가속 2.0초 차이입니다. 연비 차이는 0.3km/L로 크지 않습니다. 사륜구동 부품과 출력 때문에 공차중량이 75kg 늘어난 결과입니다.\n\n[IMG 01 — A6 전면]\n\n■ 가격 차이 1,360만 원은 어디서 나오나요?\n\n2026년형 A6의 공식 소비자가는 개별소비세 5.0% 기준으로 이렇게 나뉩니다.\n\n40 TFSI는 컴포트 6,630만 원, 어드밴스드 6,880만 원, S-라인 7,330만 원입니다.\n\n45 TFSI 콰트로는 S-라인 8,690만 원 한 가지 트림으로 나오고, 블랙 에디션이 별도로 있습니다.\n\n그래서 같은 S-라인끼리 놓고 보면 7,330만 원과 8,690만 원, 차이는 1,360만 원입니다. 이 금액이 68마력과 사륜구동, 2.0초의 가속에 대한 값입니다.\n\n[IMG 02 — 측면과 휠]\n\n■ 40 TFSI로 충분한 경우\n\n하루 대부분을 도심에서 달리고, 고속을 길게 달릴 일이 드물다면 40 TFSI로 충분합니다.\n\n컴포트 트림은 18인치 휠과 컴포트 시트가 기본입니다. 승차감을 부드럽게 가져가고 싶은 분께 맞습니다.\n\n차체 크기와 실내 공간, 트렁크 492리터는 두 트림이 같습니다. 2열 축거도 1mm 차이입니다.\n\n■ 45 TFSI 콰트로가 맞는 경우\n\n고속 주행 비중이 높거나, 겨울에 눈이 잦은 지역에 산다면 45 TFSI 콰트로가 맞습니다.\n\n콰트로 울트라는 평소 앞바퀴로 달리다가 노면이 미끄러우면 뒷바퀴에 힘을 보냅니다. 눈길 출발과 젖은 노면에서 차이가 납니다.\n\nS-라인 기본 구성도 이유가 됩니다. 20인치 휠과 S-라인 익스테리어 패키지, 스포츠 시트가 처음부터 들어갑니다.\n\n[IMG 03 — 실내 콕핏]\n\n■ 실차에서 확인할 세 가지\n\n첫째, 앞바퀴 굴림의 느낌입니다. 40 TFSI는 급가속할 때 핸들이 살짝 당기는 감각이 있습니다. 시승 코스에서 한 번 밟아 보시면 판단이 됩니다.\n\n둘째, 휠 크기에 따른 승차감입니다. 18인치와 20인치는 과속방지턱에서 차이가 납니다.\n\n셋째, 2열 공간입니다. 두 트림 모두 축거가 2,920mm대로 같고 전고만 45 TFSI가 20mm 낮습니다. 뒷좌석에 자주 타는 분이 있다면 두 차를 번갈아 앉아 보세요.\n\n[IMG 04 — 2열 시트]\n\n■ 2026년 12월 8일 오전 재고\n\nCRM4U 재고 조회 기준, A6 40 TFSI 가용 재고는 29대입니다. 컴포트 5대, 어드밴스드 9대, S-라인 15대입니다.\n\nA6 45 TFSI 콰트로 S-라인은 64대로 더 많습니다. 색상은 글레이셔 화이트 39대, 미토스 블랙 14대, 데이토나 그레이 6대, 아스카리 블루 3대, 미드나이트 그린 2대입니다.\n\n재고 사양에는 옵션이 붙은 차량이 있어 표시 가격이 다를 수 있습니다. 12월 공식 혜택과 금융 조건은 그날 기준으로 상담받으시는 것이 가장 정확합니다.\n\n[IMG 05 — 시트와 도어 트림]\n\n■ 12월 내내 이어지는 서초 전시장 시승 이벤트\n\nKCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다.\n\n12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다.\n\n선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다.\n\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n\n[IMG 06 — 리어 시트]\n\n■ 계약 전에 확인할 것\n\n첫째, 구동 방식입니다. 사륜이 꼭 필요한지 먼저 정하시면 트림 선택의 절반은 끝납니다.\n\n둘째, 트림과 색상 조합입니다. 40 TFSI는 컴포트·어드밴스드·S-라인, 45 TFSI는 S-라인 단일이라 조합의 폭이 다릅니다.\n\n셋째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요.\n\n■ 자주 묻는 질문\n\nQ1. 40 TFSI도 고속에서 답답하지 않나요?\n최고속도 244km/h, 203.9마력입니다. 제한속도 안에서는 충분합니다. 다만 100km/h 이상에서의 추월 가속은 45 TFSI가 확실히 여유 있습니다.\n\nQ2. 45 TFSI 연비가 많이 나쁜가요?\n공인 복합연비는 10.4km/L로 40 TFSI보다 0.3km/L 낮습니다. 콰트로 울트라가 평소 앞바퀴로 달리는 구조라 차이가 크지 않습니다.\n\nQ3. 40 TFSI에 사륜구동 옵션이 있나요?\n없습니다. 가솔린 사륜구동은 45 TFSI부터입니다. 디젤은 40 TDI 콰트로가 따로 있습니다.\n\nQ4. 실내는 무엇이 다른가요?\n시트와 인레이가 다릅니다. 40 TFSI 컴포트는 컴포트 시트, S-라인은 스포츠 시트와 S-라인 인테리어 패키지가 들어갑니다. 45 TFSI는 S-라인 구성이 기본입니다.\n\n■ 마지막으로\n\n40 TFSI와 45 TFSI는 등급의 차이가 아니라 쓰임의 차이입니다. 사륜이 필요한 날이 일 년에 몇 번인지 세어 보시면 답이 나옵니다.\n\n박재범 과장 상담 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\n[IMG 07 — 시승 리미티드 선물]\n[IMG 08 — 서초 전시장 NEW OPEN]",
+   "source_md": "work/blog-publish-kit-2026-12-08/1208-0900-a6-40-vs-45.md"
   },
   {
-   "id": "20261208-1730",
+   "id": "20261208-1330",
    "date": "2026-12-08",
-   "time": "17:30",
-   "slug": "a6-40tdi",
-   "model": "A6",
-   "title": "아우디 A6 디젤, 장거리 많이 타는 사람에게 유리한 이유",
+   "time": "13:30",
+   "slug": "q7-faq",
+   "model": "Q7",
+   "title": "7인승 아우디 Q7, 상담 때 가장 많이 나오는 질문 7가지",
    "tags": [
-    "아우디A6",
-    "A640TDI",
-    "아우디A6디젤",
-    "A6콰트로",
-    "더뉴아우디A6",
-    "디젤세단",
-    "프리미엄세단",
+    "아우디Q7",
+    "Q755TFSI",
+    "7인승SUV",
+    "대형SUV",
+    "아우디SUV",
+    "패밀리카",
     "아우디구매가이드",
     "아우디시승",
     "아우디서초전시장",
     "KCC오토리움",
     "박재범과장",
     "서초아우디",
-    "수입세단"
+    "수입SUV",
+    "3열SUV"
    ],
    "image_count": 8,
    "images": [
     {
      "n": 1,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/01.jpg",
-     "width": 900,
-     "height": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/01.jpg",
+     "width": 1200,
+     "height": 675,
      "source": "01.jpg"
     },
     {
      "n": 2,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/02.jpg",
-     "width": 900,
-     "height": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/02.jpg",
+     "width": 1200,
+     "height": 675,
      "source": "02.jpg"
     },
     {
      "n": 3,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/03.jpg",
-     "width": 900,
-     "height": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/03.jpg",
+     "width": 1200,
+     "height": 675,
      "source": "03.jpg"
     },
     {
      "n": 4,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/04.jpg",
-     "width": 900,
-     "height": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/04.jpg",
+     "width": 1200,
+     "height": 675,
      "source": "04.jpg"
     },
     {
      "n": 5,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/05.jpg",
-     "width": 900,
-     "height": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/05.jpg",
+     "width": 1200,
+     "height": 675,
      "source": "05.jpg"
     },
     {
      "n": 6,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/06.jpg",
-     "width": 900,
-     "height": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/06.jpg",
+     "width": 1200,
+     "height": 675,
      "source": "06.jpg"
     },
     {
      "n": 7,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/07.jpg",
-     "width": 900,
-     "height": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/07.jpg",
+     "width": 1200,
+     "height": 986,
      "source": "07.jpg"
     },
     {
      "n": 8,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/08.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/08.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/08.jpg",
      "width": 960,
      "height": 1200,
      "source": "08.jpg"
@@ -929,7 +514,7 @@
     },
     {
      "t": "p",
-     "x": "📇 박재범 과장 디지털 명함 — https://myslice.is/@8BuHrAmP"
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
     },
     {
      "t": "p",
@@ -937,210 +522,245 @@
     },
     {
      "t": "p",
-     "x": "\"1년에 2만km 이상 달린다면, A6 디젤을 한 번은 계산해 보시길 권합니다.\""
+     "x": "\"Q7 상담실에서 나오는 질문은 거의 정해져 있습니다. 3열, 트렁크, 주차, 유지비.\""
     },
     {
      "t": "p",
-     "x": "더 뉴 아우디 A6에는 40 TDI 콰트로 S-라인이라는 디젤 모델이 있습니다. 가솔린 모델과 같은 차체에 토크 중심의 엔진을 얹은 트림입니다."
+     "x": "7인승 SUV를 보러 오시는 분들이 가장 먼저 던지는 질문 일곱 개를 그대로 모았습니다. 답은 2026년형 Q7 공식 제원과 12월 8일 오전 재고 기준입니다."
     },
     {
      "t": "p",
-     "x": "결론부터 말하면 40 TDI 콰트로는 204마력과 40.79kg·m의 토크를 내는 사륜구동 세단입니다. 장거리와 고속 주행 비중이 높을수록 유리합니다."
+     "x": "아우디 Q7은 3열 시트를 갖춘 7인승 대형 SUV입니다. 2026년형은 50 TDI 콰트로와 55 TFSI 콰트로, 두 엔진에 기본형과 프리미엄 트림이 있습니다."
     },
     {
      "t": "p",
-     "x": "■ A6 40 TDI 콰트로는 어떤 차인가요?"
-    },
-    {
-     "t": "p",
-     "x": "엔진은 3.0리터 V6 디젤 터보로, 최고출력 204마력, 최대토크 40.79kg·m를 냅니다."
-    },
-    {
-     "t": "p",
-     "x": "가솔린 40 TFSI(203.9마력)와 출력은 비슷하지만, 토크 특성이 다릅니다. 낮은 회전수에서 힘이 나와, 정속 주행과 오르막에서 여유가 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "여기에 마일드 하이브리드 플러스(MHEV Plus) 시스템이 적용되어 주행 상황에 따라 효율과 정숙성을 보완합니다."
-    },
-    {
-     "t": "p",
-     "x": "구동은 콰트로 상시 사륜구동입니다."
+     "x": "결론부터 말하면, 한 달에 몇 번이라도 사람 일곱 명과 짐을 함께 실어야 하는 집에 맞는 차입니다. 그런 날이 일 년에 서너 번뿐이라면 Q5나 Q8이 더 나은 선택일 수 있습니다."
     },
     {
      "t": "img",
      "n": 1,
-     "caption": "A6 전면",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/01.jpg",
-     "width": 900,
-     "height": 1200
+     "caption": "Q7 전면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/01.jpg",
+     "width": 1200,
+     "height": 675
     },
     {
      "t": "p",
-     "x": "■ 디젤이 유리한 경우는 언제인가요?"
+     "x": "■ Q1. 3열에 성인이 앉을 수 있나요?"
     },
     {
      "t": "p",
-     "x": "첫째, 연간 주행거리가 깁니다. 고속도로 비중이 높을수록 연료비 차이가 커집니다."
+     "x": "앉을 수 있습니다. 3열은 헤드레스트와 안전벨트를 갖춘 실제 시트입니다."
     },
     {
      "t": "p",
-     "x": "둘째, 짐과 인원이 많습니다. 낮은 회전수의 토크는满载 상황에서 체감이 큽니다."
+     "x": "다만 장거리보다는 30분에서 1시간 정도 이동에 맞는 자리입니다. 중학생 이하 자녀, 또는 가끔 합석하는 어른에게 적합합니다."
     },
     {
      "t": "p",
-     "x": "셋째, 장거리 이동이 잦습니다. 한 번에 300km 이상 달리는 일이 많다면 디젤의 특성이 잘 맞습니다."
+     "x": "시승 오실 때 3열에 직접 앉아 보시는 것이 가장 빠릅니다. 키와 앉는 자세에 따라 체감이 크게 갈립니다."
     },
     {
      "t": "p",
-     "x": "반대로 시내 단거리 위주라면 가솔린 모델이 더 편할 수 있습니다. 짧은 주행이 반복되면 디젤 특유의 관리 포인트가 늘어납니다."
+     "x": "■ Q2. 일곱 명이 타면 트렁크는 얼마나 남나요?"
+    },
+    {
+     "t": "p",
+     "x": "3열을 세우면 트렁크가 줄어듭니다. 7명이 타는 날에는 큰 캐리어보다 보스턴백이나 기내용 가방이 맞습니다."
+    },
+    {
+     "t": "p",
+     "x": "3열을 접으면 740리터, 2열까지 접으면 1,925리터입니다. 5인승으로 쓰는 날이 많다면 이 숫자가 실제 체감 용량입니다."
     },
     {
      "t": "img",
      "n": 2,
-     "caption": "전면 3/4",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/02.jpg",
-     "width": 900,
-     "height": 1200
+     "caption": "전면 그릴과 헤드램프",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/02.jpg",
+     "width": 1200,
+     "height": 675
+    },
+    {
+     "t": "p",
+     "x": "■ Q3. 전장 5,070mm, 주차가 되나요?"
+    },
+    {
+     "t": "p",
+     "x": "전장 5,070mm, 전폭 1,970mm입니다. 아파트 지하주차장이라면 양옆으로 1m 정도 여유가 있는 자리에서 무리 없이 주차됩니다."
+    },
+    {
+     "t": "p",
+     "x": "Q7에는 후륜조향(다이내믹 올휠 스티어링)과 어댑티브 에어서스펜션이 기본입니다. 후륜조향 덕분에 회전이 차 크기보다 가볍게 느껴집니다."
+    },
+    {
+     "t": "p",
+     "x": "집 주차장 높이도 한 번 확인하세요. Q7 전고는 1,705mm입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ Q4. 유지비는 어느 정도인가요?"
+    },
+    {
+     "t": "p",
+     "x": "55 TFSI 콰트로의 공인 복합연비는 8.1km/L(5등급)입니다. 도심 7.2km/L, 고속 9.4km/L입니다."
+    },
+    {
+     "t": "p",
+     "x": "연료탱크는 85리터이고 48V 마일드 하이브리드가 붙습니다. 보증은 5년 또는 15만km, Car Service Plus는 3년이 기본입니다."
     },
     {
      "t": "img",
      "n": 3,
-     "caption": "측면",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/03.jpg",
-     "width": 900,
-     "height": 1200
+     "caption": "21인치 휠",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/03.jpg",
+     "width": 1200,
+     "height": 675
     },
     {
      "t": "p",
-     "x": "■ S-라인은 무엇이 더해지나요?"
+     "x": "■ Q5. 디젤과 가솔린 중 무엇이 맞나요?"
     },
     {
      "t": "p",
-     "x": "S-라인은 외관과 실내의 스포티한 구성이 더해집니다."
+     "x": "50 TDI는 286마력에 복합연비 10.5km/L, 55 TFSI는 340마력에 8.1km/L입니다."
     },
     {
      "t": "p",
-     "x": "시트와 스티어링 휠, 트림 일부가 달라지고, 휠 디자인도 S-라인 전용으로 바뀝니다."
+     "x": "한 달에 두세 번 이상 장거리를 달린다면 디젤의 주행거리가 유리합니다. 정숙성과 가속의 여유를 먼저 본다면 가솔린이 맞습니다."
     },
     {
      "t": "p",
-     "x": "실내 사양은 연식과 재고에 따라 다르므로 사양표를 확인하시길 권합니다."
+     "x": "두 엔진 모두 8단 팁트로닉과 콰트로 사륜구동을 씁니다. 승차감보다 주행 습관으로 갈리는 선택입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ Q6. 프리미엄 트림은 무엇이 다른가요?"
+    },
+    {
+     "t": "p",
+     "x": "프리미엄에는 S-라인 익스테리어 패키지와 21인치 휠, S 스포츠 플러스 시트, 헤드업 디스플레이, 4존 자동에어컨, 소프트 도어 클로징, 파크어시스트 플러스가 더해집니다."
+    },
+    {
+     "t": "p",
+     "x": "가격은 55 TFSI 기준 12,100만 원과 12,640만 원으로 540만 원 차이입니다. 이 차이를 21인치 휠과 헤드업, 4존 에어컨으로 볼지가 판단의 갈림길입니다."
     },
     {
      "t": "img",
      "n": 4,
      "caption": "실내 콕핏",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/04.jpg",
-     "width": 900,
-     "height": 1200
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/04.jpg",
+     "width": 1200,
+     "height": 675
+    },
+    {
+     "t": "p",
+     "x": "■ Q7. 지금 재고와 출고는 어떻게 되나요?"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 8일 오전 CRM4U 기준, Q7 55 TFSI 콰트로 프리미엄 가용 재고는 3대입니다. 데이토나 그레이 2대, 글레이셔 화이트 1대입니다."
+    },
+    {
+     "t": "p",
+     "x": "표시 가격은 12,452만 원입니다. 50 TDI는 현재 가용 재고가 없어 상담 시 입고 일정을 확인해야 합니다."
+    },
+    {
+     "t": "p",
+     "x": "색상과 사양은 매일 바뀝니다. 방문 전에 연락 주시면 그날 기준으로 다시 확인해 드립니다."
     },
     {
      "t": "img",
      "n": 5,
-     "caption": "시트",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/05.jpg",
-     "width": 900,
-     "height": 1200
+     "caption": "리어 램프",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/05.jpg",
+     "width": 1200,
+     "height": 675
     },
     {
      "t": "p",
-     "x": "■ 2026년 12월 5일 기준 재고는?"
+     "x": "■ 12월 내내 이어지는 서초 전시장 시승 이벤트"
     },
     {
      "t": "p",
-     "x": "12월 5일 CRM4U 재고 조회 기준 A6 40 TDI 콰트로 S-라인 가용 재고는 1대였습니다."
+     "x": "KCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다."
     },
     {
      "t": "p",
-     "x": "가격은 84,680,000원, 색상은 글레이셔 화이트였습니다."
-    },
-    {
-     "t": "p",
-     "x": "A6 전체 재고는 가솔린 모델이 대부분이었습니다. 디젤을 원하신다면 재고 확인이 먼저입니다."
-    },
-    {
-     "t": "img",
-     "n": 6,
-     "caption": "리어 3/4",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/06.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 방문 시승 안내"
-    },
-    {
-     "t": "p",
-     "x": "KCC오토리움 아우디 서초전시장에서는 A6 디젤과 가솔린 모델을 함께 시승하실 수 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "두 모델의 차이는 정속 주행과 오르막 구간에서 가장 분명하게 느껴집니다."
-    },
-    {
-     "t": "p",
-     "x": "■ 12월 내내, 서초 전시장 시승 이벤트"
-    },
-    {
-     "t": "p",
-     "x": "12월 한 달 동안은 평일·주말 상관없이 KCC오토리움 아우디 서초전시장에서 시승 이벤트를 진행합니다."
-    },
-    {
-     "t": "p",
-     "x": "방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다."
+     "x": "12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다."
     },
     {
      "t": "p",
      "x": "선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다."
     },
     {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
      "t": "img",
-     "n": 7,
-     "caption": "시승 안내",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/07.jpg",
-     "width": 900,
-     "height": 1200
+     "n": 6,
+     "caption": "리어 3/4",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/06.jpg",
+     "width": 1200,
+     "height": 675
     },
     {
      "t": "p",
-     "x": "■ A6 디젤 계약 전에 확인할 것"
+     "x": "■ 계약 전에 확인할 것"
     },
     {
      "t": "p",
-     "x": "첫째, 연간 주행거리입니다. 1만km 이하라면 연료비 이점이 크지 않습니다."
+     "x": "첫째, 3열을 실제로 쓰는 빈도입니다. 일 년에 몇 번인지 세어 보면 Q7과 Q5 사이가 정리됩니다."
     },
     {
      "t": "p",
-     "x": "둘째, 주행 환경입니다. 시내 단거리 위주라면 관리 부담을 함께 고려하세요."
+     "x": "둘째, 주차 환경입니다. 집과 회사 주차장 폭, 지하 높이를 미리 확인하세요."
     },
     {
      "t": "p",
-     "x": "셋째, 요소수와 정기 점검 일정입니다."
+     "x": "셋째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요."
     },
     {
      "t": "p",
-     "x": "넷째, 구매 방식입니다. 할부는 기간과 만기 인수 조건을 함께 봐야 합니다."
+     "x": "■ 자주 묻는 질문"
     },
     {
      "t": "p",
-     "x": "다섯째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요."
+     "x": "Q1. 3열을 접으면 5인승처럼 쓸 수 있나요?"
     },
     {
      "t": "p",
-     "x": "■ 서초 전시장에서 직접 확인하세요"
+     "x": "그렇습니다. 3열을 접으면 2열 3인승 구조로 5인승과 같은 적재 공간이 나옵니다."
     },
     {
      "t": "p",
-     "x": "KCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다."
+     "x": "Q2. 2열에 카시트 세 개를 설치할 수 있나요?"
+    },
+    {
+     "t": "p",
+     "x": "2열은 3인승 벤치입니다. 카시트 폭에 따라 달라지므로 실제 카시트를 가져오셔서 확인하시는 것이 정확합니다."
+    },
+    {
+     "t": "p",
+     "x": "Q3. 시승할 때 3열까지 확인할 수 있나요?"
+    },
+    {
+     "t": "p",
+     "x": "가능합니다. 방문 전에 알려주시면 3열 시트와 트렁크를 함께 준비해 두겠습니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "Q7은 크기로 고르는 차가 아니라 자리로 고르는 차입니다. 3열에 누가, 얼마나 자주 앉는지가 기준입니다."
     },
     {
      "t": "p",
@@ -1152,7 +772,7 @@
     },
     {
      "t": "p",
-     "x": "디지털 명함 https://myslice.is/@8BuHrAmP"
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
     },
     {
      "t": "p",
@@ -1160,12 +780,338 @@
     },
     {
      "t": "img",
+     "n": 7,
+     "caption": "시승 리미티드 선물",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/07.jpg",
+     "width": 1200,
+     "height": 986
+    },
+    {
+     "t": "img",
      "n": 8,
      "caption": "서초 전시장 NEW OPEN",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a6-40tdi/thumb/08.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/08.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1330-q7-faq/thumb/08.jpg",
      "width": 960,
      "height": 1200
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n\"Q7 상담실에서 나오는 질문은 거의 정해져 있습니다. 3열, 트렁크, 주차, 유지비.\"\n\n7인승 SUV를 보러 오시는 분들이 가장 먼저 던지는 질문 일곱 개를 그대로 모았습니다. 답은 2026년형 Q7 공식 제원과 12월 8일 오전 재고 기준입니다.\n\n아우디 Q7은 3열 시트를 갖춘 7인승 대형 SUV입니다. 2026년형은 50 TDI 콰트로와 55 TFSI 콰트로, 두 엔진에 기본형과 프리미엄 트림이 있습니다.\n\n결론부터 말하면, 한 달에 몇 번이라도 사람 일곱 명과 짐을 함께 실어야 하는 집에 맞는 차입니다. 그런 날이 일 년에 서너 번뿐이라면 Q5나 Q8이 더 나은 선택일 수 있습니다.\n\n[IMG 01 — Q7 전면]\n\n■ Q1. 3열에 성인이 앉을 수 있나요?\n\n앉을 수 있습니다. 3열은 헤드레스트와 안전벨트를 갖춘 실제 시트입니다.\n\n다만 장거리보다는 30분에서 1시간 정도 이동에 맞는 자리입니다. 중학생 이하 자녀, 또는 가끔 합석하는 어른에게 적합합니다.\n\n시승 오실 때 3열에 직접 앉아 보시는 것이 가장 빠릅니다. 키와 앉는 자세에 따라 체감이 크게 갈립니다.\n\n■ Q2. 일곱 명이 타면 트렁크는 얼마나 남나요?\n\n3열을 세우면 트렁크가 줄어듭니다. 7명이 타는 날에는 큰 캐리어보다 보스턴백이나 기내용 가방이 맞습니다.\n\n3열을 접으면 740리터, 2열까지 접으면 1,925리터입니다. 5인승으로 쓰는 날이 많다면 이 숫자가 실제 체감 용량입니다.\n\n[IMG 02 — 전면 그릴과 헤드램프]\n\n■ Q3. 전장 5,070mm, 주차가 되나요?\n\n전장 5,070mm, 전폭 1,970mm입니다. 아파트 지하주차장이라면 양옆으로 1m 정도 여유가 있는 자리에서 무리 없이 주차됩니다.\n\nQ7에는 후륜조향(다이내믹 올휠 스티어링)과 어댑티브 에어서스펜션이 기본입니다. 후륜조향 덕분에 회전이 차 크기보다 가볍게 느껴집니다.\n\n집 주차장 높이도 한 번 확인하세요. Q7 전고는 1,705mm입니다.\n\n■ Q4. 유지비는 어느 정도인가요?\n\n55 TFSI 콰트로의 공인 복합연비는 8.1km/L(5등급)입니다. 도심 7.2km/L, 고속 9.4km/L입니다.\n\n연료탱크는 85리터이고 48V 마일드 하이브리드가 붙습니다. 보증은 5년 또는 15만km, Car Service Plus는 3년이 기본입니다.\n\n[IMG 03 — 21인치 휠]\n\n■ Q5. 디젤과 가솔린 중 무엇이 맞나요?\n\n50 TDI는 286마력에 복합연비 10.5km/L, 55 TFSI는 340마력에 8.1km/L입니다.\n\n한 달에 두세 번 이상 장거리를 달린다면 디젤의 주행거리가 유리합니다. 정숙성과 가속의 여유를 먼저 본다면 가솔린이 맞습니다.\n\n두 엔진 모두 8단 팁트로닉과 콰트로 사륜구동을 씁니다. 승차감보다 주행 습관으로 갈리는 선택입니다.\n\n■ Q6. 프리미엄 트림은 무엇이 다른가요?\n\n프리미엄에는 S-라인 익스테리어 패키지와 21인치 휠, S 스포츠 플러스 시트, 헤드업 디스플레이, 4존 자동에어컨, 소프트 도어 클로징, 파크어시스트 플러스가 더해집니다.\n\n가격은 55 TFSI 기준 12,100만 원과 12,640만 원으로 540만 원 차이입니다. 이 차이를 21인치 휠과 헤드업, 4존 에어컨으로 볼지가 판단의 갈림길입니다.\n\n[IMG 04 — 실내 콕핏]\n\n■ Q7. 지금 재고와 출고는 어떻게 되나요?\n\n2026년 12월 8일 오전 CRM4U 기준, Q7 55 TFSI 콰트로 프리미엄 가용 재고는 3대입니다. 데이토나 그레이 2대, 글레이셔 화이트 1대입니다.\n\n표시 가격은 12,452만 원입니다. 50 TDI는 현재 가용 재고가 없어 상담 시 입고 일정을 확인해야 합니다.\n\n색상과 사양은 매일 바뀝니다. 방문 전에 연락 주시면 그날 기준으로 다시 확인해 드립니다.\n\n[IMG 05 — 리어 램프]\n\n■ 12월 내내 이어지는 서초 전시장 시승 이벤트\n\nKCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다.\n\n12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다.\n\n선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다.\n\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n\n[IMG 06 — 리어 3/4]\n\n■ 계약 전에 확인할 것\n\n첫째, 3열을 실제로 쓰는 빈도입니다. 일 년에 몇 번인지 세어 보면 Q7과 Q5 사이가 정리됩니다.\n\n둘째, 주차 환경입니다. 집과 회사 주차장 폭, 지하 높이를 미리 확인하세요.\n\n셋째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요.\n\n■ 자주 묻는 질문\n\nQ1. 3열을 접으면 5인승처럼 쓸 수 있나요?\n그렇습니다. 3열을 접으면 2열 3인승 구조로 5인승과 같은 적재 공간이 나옵니다.\n\nQ2. 2열에 카시트 세 개를 설치할 수 있나요?\n2열은 3인승 벤치입니다. 카시트 폭에 따라 달라지므로 실제 카시트를 가져오셔서 확인하시는 것이 정확합니다.\n\nQ3. 시승할 때 3열까지 확인할 수 있나요?\n가능합니다. 방문 전에 알려주시면 3열 시트와 트렁크를 함께 준비해 두겠습니다.\n\n■ 마지막으로\n\nQ7은 크기로 고르는 차가 아니라 자리로 고르는 차입니다. 3열에 누가, 얼마나 자주 앉는지가 기준입니다.\n\n박재범 과장 상담 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\n[IMG 07 — 시승 리미티드 선물]\n[IMG 08 — 서초 전시장 NEW OPEN]",
+   "source_md": "work/blog-publish-kit-2026-12-08/1208-1330-q7-faq.md"
+  },
+  {
+   "id": "20261208-1730",
+   "date": "2026-12-08",
+   "time": "17:30",
+   "slug": "a3-test",
+   "model": "A3",
+   "title": "아우디 A3 시승, 20분 안에 확인할 6가지",
+   "tags": [
+    "아우디A3",
+    "A340TFSI",
+    "아우디세단",
+    "컴팩트세단",
+    "첫수입차",
+    "아우디시승",
+    "시승후기",
+    "아우디구매가이드",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "수입차추천",
+    "출퇴근차"
+   ],
+   "image_count": 8,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/06.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "06.jpg"
+    },
+    {
+     "n": 7,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/07.jpg",
+     "width": 1200,
+     "height": 986,
+     "source": "07.jpg"
+    },
+    {
+     "n": 8,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/08.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/08.jpg",
+     "width": 960,
+     "height": 1200,
+     "source": "08.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "\"시승은 오래 탈 필요가 없습니다. 무엇을 볼지 정해 두면 20분이면 충분합니다.\""
+    },
+    {
+     "t": "p",
+     "x": "아우디 A3 40 TFSI는 1,984cc 가솔린 터보 204마력, 7단 S 트로닉, 전륜구동의 컴팩트 세단입니다. 공인 복합연비는 12.4km/L(3등급), 전장은 4,505mm입니다."
+    },
+    {
+     "t": "p",
+     "x": "결론부터 말하면, 첫 수입차이거나 매일 도심을 오가는 분께 맞습니다. 시승에서 아래 여섯 가지만 순서대로 확인하시면 판단이 빨라집니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 1. 출발과 저속 변속"
+    },
+    {
+     "t": "p",
+     "x": "시승차에 앉으면 먼저 정체 구간을 달려 보세요. 7단 S 트로닉은 듀얼클러치라 1단에서 2단으로 넘어갈 때의 느낌이 판단의 출발점입니다."
+    },
+    {
+     "t": "p",
+     "x": "신호 대기 후 천천히 출발할 때, 그리고 살짝 밟아 가속할 때를 나눠서 확인하시면 됩니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "A3 전면 3/4",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 2. 주차"
+    },
+    {
+     "t": "p",
+     "x": "전장 4,505mm, 전폭 1,815mm입니다. 동네 이면도로나 지하주차장에서 한 번 돌려 보세요."
+    },
+    {
+     "t": "p",
+     "x": "후방카메라와 파크어시스트, 전·후방 주차보조가 기본입니다. 좁은 자리에서 얼마나 편한지가 실사용 만족도를 크게 좌우합니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 3. 2열"
+    },
+    {
+     "t": "p",
+     "x": "축거는 2,634mm입니다. 성인 두 명은 무리 없고, 세 명이 나란히 타면 어깨가 닿습니다."
+    },
+    {
+     "t": "p",
+     "x": "앞좌석에 앉은 뒤 뒷자리로 옮겨 앉아 보세요. 머리 공간과 무릎 공간을 같은 자세로 비교할 수 있습니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "리어",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 4. 트렁크"
+    },
+    {
+     "t": "p",
+     "x": "기본 용량은 425리터입니다. 골프백과 캐리어를 함께 넣어 보시면 감이 옵니다."
+    },
+    {
+     "t": "p",
+     "x": "전동 트렁크는 킥모션으로 열 수 있고, 닫을 때는 버튼을 씁니다. 뒷좌석은 폴딩이 됩니다."
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "측면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 5. 승차감과 휠"
+    },
+    {
+     "t": "p",
+     "x": "기본 트림은 17인치(225/45 R17), 프리미엄은 18인치(225/40 R18)입니다."
+    },
+    {
+     "t": "p",
+     "x": "같은 코스에서 과속방지턱을 넘어 보세요. 1인치 차이가 생각보다 크게 느껴집니다."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "실내 콕핏",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 6. 실내 옵션"
+    },
+    {
+     "t": "p",
+     "x": "프리미엄 트림에는 MMI 내비게이션 플러스와 12.3인치 버추얼 콕핏 플러스, 어댑티브 크루즈 컨트롤, 파노라믹 선루프, 18인치 휠이 더해집니다."
+    },
+    {
+     "t": "p",
+     "x": "기본 트림은 10.25인치 버추얼 콕핏과 크루즈 컨트롤입니다. SONOS 3D 프리미엄 사운드(15스피커, 680W)는 옵션 사양이라 차량마다 탑재 여부가 다릅니다."
+    },
+    {
+     "t": "p",
+     "x": "시승차에 SONOS가 달려 있다면 음악을 한 곡 틀어 보세요. 실내가 조용한 차라 차이가 잘 드러납니다."
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "앞좌석",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 시승 후 계산해 볼 것"
+    },
+    {
+     "t": "p",
+     "x": "공인 복합연비는 12.4km/L입니다. 시승차의 평균 연비를 초기화하고 도심 구간을 10분 정도 달리면 대략적인 실사용 값이 나옵니다."
+    },
+    {
+     "t": "p",
+     "x": "보증은 5년 또는 15만km, Car Service Plus는 1년입니다. 트림과 옵션에 따라 가격이 달라지므로 계약 전 사양표를 확인하세요."
+    },
+    {
+     "t": "p",
+     "x": "■ 2026년 12월 8일 오전 재고"
+    },
+    {
+     "t": "p",
+     "x": "CRM4U 재고 조회 기준, A3 40 TFSI 가용 재고는 11대입니다. 프리미엄 10대, 기본 1대입니다."
+    },
+    {
+     "t": "p",
+     "x": "색상은 데이토나 그레이 4대, 미토스 블랙 4대, 글레이셔 화이트 2대, 맨하탄 그레이 1대입니다."
+    },
+    {
+     "t": "p",
+     "x": "공식 소비자가는 개별소비세 5.0% 기준 기본 4,780만 원, 프리미엄 5,210만 원입니다. 12월 공식 혜택과 금융 조건은 그날 기준으로 상담받으시는 것이 정확합니다."
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "뒷좌석",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/06.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 내내 이어지는 서초 전시장 시승 이벤트"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다."
+    },
+    {
+     "t": "p",
+     "x": "12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다."
+    },
+    {
+     "t": "p",
+     "x": "선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다."
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "■ 계약 전에 확인할 것"
+    },
+    {
+     "t": "p",
+     "x": "첫째, 주차 환경입니다. 집과 회사 주차장 폭을 재어 두시면 트림 선택이 쉬워집니다."
+    },
+    {
+     "t": "p",
+     "x": "둘째, 2열 사용 빈도입니다. 성인이 자주 타면 프리미엄의 18인치보다 기본 17인치가 승차감에서 유리할 수 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "셋째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요."
     },
     {
      "t": "p",
@@ -1173,35 +1119,27 @@
     },
     {
      "t": "p",
-     "x": "Q1. 디젤 소음이 크지 않나요?"
+     "x": "Q1. 시승은 얼마나 걸리나요?"
     },
     {
      "t": "p",
-     "x": "최신 디젤은 정숙성이 많이 좋아졌습니다. 다만 가솔린과 비교하면 출발 시 특유의 소리가 있습니다. 시승으로 확인하세요."
+     "x": "기본 코스는 20분 안팎입니다. 2열과 트렁크까지 확인하시려면 30분을 잡으시면 됩니다."
     },
     {
      "t": "p",
-     "x": "Q2. 연비는 얼마나 좋은가요?"
+     "x": "Q2. 시승차와 실제 구매 차량의 트림이 같나요?"
     },
     {
      "t": "p",
-     "x": "인증 연비는 차량과 트림에 따라 다릅니다. 계약 전에 해당 차량의 인증값을 확인하시는 것이 정확합니다."
+     "x": "시승차는 프리미엄이나 S-라인 구성인 경우가 많습니다. 계약하실 트림과 다를 수 있으니 상담 시 미리 말씀해 주세요."
     },
     {
      "t": "p",
-     "x": "Q3. 유지비는 가솔린보다 적게 드나요?"
+     "x": "Q3. A3에 사륜구동이 있나요?"
     },
     {
      "t": "p",
-     "x": "주행거리에 따라 달라집니다. 연료비, 요소수, 정기 점검 비용을 함께 계산해 보세요."
-    },
-    {
-     "t": "p",
-     "x": "Q4. 디젤 재고가 있나요?"
-    },
-    {
-     "t": "p",
-     "x": "12월 5일 기준 1대로 확인되었습니다. 방문 전에 연락 주시면 최신 재고를 확인해 드립니다."
+     "x": "A3 40 TFSI 콰트로 프리미엄이 있습니다. 다만 지금 가용 재고는 없어 입고 일정을 함께 확인해야 합니다."
     },
     {
      "t": "p",
@@ -1209,23 +1147,45 @@
     },
     {
      "t": "p",
-     "x": "A6 디젤은 \"많이 달리는 사람\"에게 맞는 선택입니다."
+     "x": "A3는 크기가 아니라 동선으로 고르는 차입니다. 하루에 어디를 얼마나 다니는지 먼저 적어 보시면 트림이 정해집니다."
     },
     {
      "t": "p",
-     "x": "연간 주행거리를 먼저 계산하고, 그다음 시승으로 감각을 확인하세요."
+     "x": "박재범 과장 상담 010-3080-4241"
     },
     {
      "t": "p",
-     "x": "박재범 과장 010-3080-4241"
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
     },
     {
      "t": "p",
-     "x": "https://woqja11-cyber.github.io/audi_seocho/"
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "img",
+     "n": 7,
+     "caption": "시승 리미티드 선물",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/07.jpg",
+     "width": 1200,
+     "height": 986
+    },
+    {
+     "t": "img",
+     "n": 8,
+     "caption": "서초 전시장 NEW OPEN",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/08.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-08/1730-a3-test/thumb/08.jpg",
+     "width": 960,
+     "height": 1200
     }
    ],
-   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://myslice.is/@8BuHrAmP\n(상담·카카오톡 연결)\n\n\"1년에 2만km 이상 달린다면, A6 디젤을 한 번은 계산해 보시길 권합니다.\"\n\n더 뉴 아우디 A6에는 40 TDI 콰트로 S-라인이라는 디젤 모델이 있습니다. 가솔린 모델과 같은 차체에 토크 중심의 엔진을 얹은 트림입니다.\n\n결론부터 말하면 40 TDI 콰트로는 204마력과 40.79kg·m의 토크를 내는 사륜구동 세단입니다. 장거리와 고속 주행 비중이 높을수록 유리합니다.\n\n■ A6 40 TDI 콰트로는 어떤 차인가요?\n\n엔진은 3.0리터 V6 디젤 터보로, 최고출력 204마력, 최대토크 40.79kg·m를 냅니다.\n\n가솔린 40 TFSI(203.9마력)와 출력은 비슷하지만, 토크 특성이 다릅니다. 낮은 회전수에서 힘이 나와, 정속 주행과 오르막에서 여유가 있습니다.\n\n여기에 마일드 하이브리드 플러스(MHEV Plus) 시스템이 적용되어 주행 상황에 따라 효율과 정숙성을 보완합니다.\n\n구동은 콰트로 상시 사륜구동입니다.\n\n[IMG 01 — A6 전면]\n\n■ 디젤이 유리한 경우는 언제인가요?\n\n첫째, 연간 주행거리가 깁니다. 고속도로 비중이 높을수록 연료비 차이가 커집니다.\n\n둘째, 짐과 인원이 많습니다. 낮은 회전수의 토크는满载 상황에서 체감이 큽니다.\n\n셋째, 장거리 이동이 잦습니다. 한 번에 300km 이상 달리는 일이 많다면 디젤의 특성이 잘 맞습니다.\n\n반대로 시내 단거리 위주라면 가솔린 모델이 더 편할 수 있습니다. 짧은 주행이 반복되면 디젤 특유의 관리 포인트가 늘어납니다.\n\n[IMG 02 — 전면 3/4]\n[IMG 03 — 측면]\n\n■ S-라인은 무엇이 더해지나요?\n\nS-라인은 외관과 실내의 스포티한 구성이 더해집니다.\n\n시트와 스티어링 휠, 트림 일부가 달라지고, 휠 디자인도 S-라인 전용으로 바뀝니다.\n\n실내 사양은 연식과 재고에 따라 다르므로 사양표를 확인하시길 권합니다.\n\n[IMG 04 — 실내 콕핏]\n[IMG 05 — 시트]\n\n■ 2026년 12월 5일 기준 재고는?\n\n12월 5일 CRM4U 재고 조회 기준 A6 40 TDI 콰트로 S-라인 가용 재고는 1대였습니다.\n\n가격은 84,680,000원, 색상은 글레이셔 화이트였습니다.\n\nA6 전체 재고는 가솔린 모델이 대부분이었습니다. 디젤을 원하신다면 재고 확인이 먼저입니다.\n\n[IMG 06 — 리어 3/4]\n\n■ 방문 시승 안내\n\nKCC오토리움 아우디 서초전시장에서는 A6 디젤과 가솔린 모델을 함께 시승하실 수 있습니다.\n\n두 모델의 차이는 정속 주행과 오르막 구간에서 가장 분명하게 느껴집니다.\n\n■ 12월 내내, 서초 전시장 시승 이벤트\n\n12월 한 달 동안은 평일·주말 상관없이 KCC오토리움 아우디 서초전시장에서 시승 이벤트를 진행합니다.\n\n방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다.\n\n선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다.\n\n[IMG 07 — 시승 안내]\n\n■ A6 디젤 계약 전에 확인할 것\n\n첫째, 연간 주행거리입니다. 1만km 이하라면 연료비 이점이 크지 않습니다.\n\n둘째, 주행 환경입니다. 시내 단거리 위주라면 관리 부담을 함께 고려하세요.\n\n셋째, 요소수와 정기 점검 일정입니다.\n\n넷째, 구매 방식입니다. 할부는 기간과 만기 인수 조건을 함께 봐야 합니다.\n\n다섯째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요.\n\n■ 서초 전시장에서 직접 확인하세요\n\nKCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다.\n\n박재범 과장 상담 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://myslice.is/@8BuHrAmP\n유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\n[IMG 08 — 서초 전시장 NEW OPEN]\n\n■ 자주 묻는 질문\n\nQ1. 디젤 소음이 크지 않나요?\n최신 디젤은 정숙성이 많이 좋아졌습니다. 다만 가솔린과 비교하면 출발 시 특유의 소리가 있습니다. 시승으로 확인하세요.\n\nQ2. 연비는 얼마나 좋은가요?\n인증 연비는 차량과 트림에 따라 다릅니다. 계약 전에 해당 차량의 인증값을 확인하시는 것이 정확합니다.\n\nQ3. 유지비는 가솔린보다 적게 드나요?\n주행거리에 따라 달라집니다. 연료비, 요소수, 정기 점검 비용을 함께 계산해 보세요.\n\nQ4. 디젤 재고가 있나요?\n12월 5일 기준 1대로 확인되었습니다. 방문 전에 연락 주시면 최신 재고를 확인해 드립니다.\n\n■ 마지막으로\n\nA6 디젤은 \"많이 달리는 사람\"에게 맞는 선택입니다.\n\n연간 주행거리를 먼저 계산하고, 그다음 시승으로 감각을 확인하세요.\n\n박재범 과장 010-3080-4241\nhttps://woqja11-cyber.github.io/audi_seocho/",
-   "source_md": "work/blog-publish-kit-2026-12-06/1208-1730-a6-40tdi.md"
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n\"시승은 오래 탈 필요가 없습니다. 무엇을 볼지 정해 두면 20분이면 충분합니다.\"\n\n아우디 A3 40 TFSI는 1,984cc 가솔린 터보 204마력, 7단 S 트로닉, 전륜구동의 컴팩트 세단입니다. 공인 복합연비는 12.4km/L(3등급), 전장은 4,505mm입니다.\n\n결론부터 말하면, 첫 수입차이거나 매일 도심을 오가는 분께 맞습니다. 시승에서 아래 여섯 가지만 순서대로 확인하시면 판단이 빨라집니다.\n\n■ 1. 출발과 저속 변속\n\n시승차에 앉으면 먼저 정체 구간을 달려 보세요. 7단 S 트로닉은 듀얼클러치라 1단에서 2단으로 넘어갈 때의 느낌이 판단의 출발점입니다.\n\n신호 대기 후 천천히 출발할 때, 그리고 살짝 밟아 가속할 때를 나눠서 확인하시면 됩니다.\n\n[IMG 01 — A3 전면 3/4]\n\n■ 2. 주차\n\n전장 4,505mm, 전폭 1,815mm입니다. 동네 이면도로나 지하주차장에서 한 번 돌려 보세요.\n\n후방카메라와 파크어시스트, 전·후방 주차보조가 기본입니다. 좁은 자리에서 얼마나 편한지가 실사용 만족도를 크게 좌우합니다.\n\n■ 3. 2열\n\n축거는 2,634mm입니다. 성인 두 명은 무리 없고, 세 명이 나란히 타면 어깨가 닿습니다.\n\n앞좌석에 앉은 뒤 뒷자리로 옮겨 앉아 보세요. 머리 공간과 무릎 공간을 같은 자세로 비교할 수 있습니다.\n\n[IMG 02 — 리어]\n\n■ 4. 트렁크\n\n기본 용량은 425리터입니다. 골프백과 캐리어를 함께 넣어 보시면 감이 옵니다.\n\n전동 트렁크는 킥모션으로 열 수 있고, 닫을 때는 버튼을 씁니다. 뒷좌석은 폴딩이 됩니다.\n\n[IMG 03 — 측면]\n\n■ 5. 승차감과 휠\n\n기본 트림은 17인치(225/45 R17), 프리미엄은 18인치(225/40 R18)입니다.\n\n같은 코스에서 과속방지턱을 넘어 보세요. 1인치 차이가 생각보다 크게 느껴집니다.\n\n[IMG 04 — 실내 콕핏]\n\n■ 6. 실내 옵션\n\n프리미엄 트림에는 MMI 내비게이션 플러스와 12.3인치 버추얼 콕핏 플러스, 어댑티브 크루즈 컨트롤, 파노라믹 선루프, 18인치 휠이 더해집니다.\n\n기본 트림은 10.25인치 버추얼 콕핏과 크루즈 컨트롤입니다. SONOS 3D 프리미엄 사운드(15스피커, 680W)는 옵션 사양이라 차량마다 탑재 여부가 다릅니다.\n\n시승차에 SONOS가 달려 있다면 음악을 한 곡 틀어 보세요. 실내가 조용한 차라 차이가 잘 드러납니다.\n\n[IMG 05 — 앞좌석]\n\n■ 시승 후 계산해 볼 것\n\n공인 복합연비는 12.4km/L입니다. 시승차의 평균 연비를 초기화하고 도심 구간을 10분 정도 달리면 대략적인 실사용 값이 나옵니다.\n\n보증은 5년 또는 15만km, Car Service Plus는 1년입니다. 트림과 옵션에 따라 가격이 달라지므로 계약 전 사양표를 확인하세요.\n\n■ 2026년 12월 8일 오전 재고\n\nCRM4U 재고 조회 기준, A3 40 TFSI 가용 재고는 11대입니다. 프리미엄 10대, 기본 1대입니다.\n\n색상은 데이토나 그레이 4대, 미토스 블랙 4대, 글레이셔 화이트 2대, 맨하탄 그레이 1대입니다.\n\n공식 소비자가는 개별소비세 5.0% 기준 기본 4,780만 원, 프리미엄 5,210만 원입니다. 12월 공식 혜택과 금융 조건은 그날 기준으로 상담받으시는 것이 정확합니다.\n\n[IMG 06 — 뒷좌석]\n\n■ 12월 내내 이어지는 서초 전시장 시승 이벤트\n\nKCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다.\n\n12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다.\n\n선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다.\n\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n\n■ 계약 전에 확인할 것\n\n첫째, 주차 환경입니다. 집과 회사 주차장 폭을 재어 두시면 트림 선택이 쉬워집니다.\n\n둘째, 2열 사용 빈도입니다. 성인이 자주 타면 프리미엄의 18인치보다 기본 17인치가 승차감에서 유리할 수 있습니다.\n\n셋째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요.\n\n■ 자주 묻는 질문\n\nQ1. 시승은 얼마나 걸리나요?\n기본 코스는 20분 안팎입니다. 2열과 트렁크까지 확인하시려면 30분을 잡으시면 됩니다.\n\nQ2. 시승차와 실제 구매 차량의 트림이 같나요?\n시승차는 프리미엄이나 S-라인 구성인 경우가 많습니다. 계약하실 트림과 다를 수 있으니 상담 시 미리 말씀해 주세요.\n\nQ3. A3에 사륜구동이 있나요?\nA3 40 TFSI 콰트로 프리미엄이 있습니다. 다만 지금 가용 재고는 없어 입고 일정을 함께 확인해야 합니다.\n\n■ 마지막으로\n\nA3는 크기가 아니라 동선으로 고르는 차입니다. 하루에 어디를 얼마나 다니는지 먼저 적어 보시면 트림이 정해집니다.\n\n박재범 과장 상담 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\n[IMG 07 — 시승 리미티드 선물]\n[IMG 08 — 서초 전시장 NEW OPEN]",
+   "source_md": "work/blog-publish-kit-2026-12-08/1208-1730-a3-test.md"
   }
  ],
  "available_dates": [
