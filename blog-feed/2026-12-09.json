@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2026-12-09",
- "generated_at": "2026-12-09T10:21:38+09:00",
+ "generated_at": "2026-12-09T10:40:44+09:00",
  "blog": {
   "id": "audi_seocho_kcc",
   "url": "https://blog.naver.com/audi_seocho_kcc",
@@ -67,7 +67,7 @@
      "n": 4,
      "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/04.jpg",
      "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/04.jpg",
-     "width": 1200,
+     "width": 900,
      "height": 1200,
      "source": "04.jpg"
     },
@@ -75,7 +75,7 @@
      "n": 5,
      "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/05.jpg",
      "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/05.jpg",
-     "width": 1200,
+     "width": 900,
      "height": 1200,
      "source": "05.jpg"
     },
@@ -83,7 +83,7 @@
      "n": 6,
      "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/06.jpg",
      "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/06.jpg",
-     "width": 1200,
+     "width": 900,
      "height": 1200,
      "source": "06.jpg"
     },
@@ -242,7 +242,7 @@
      "caption": "실내 콕핏",
      "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/04.jpg",
      "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/04.jpg",
-     "width": 1200,
+     "width": 900,
      "height": 1200
     },
     {
@@ -271,7 +271,7 @@
      "caption": "앞좌석",
      "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/05.jpg",
      "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/05.jpg",
-     "width": 1200,
+     "width": 900,
      "height": 1200
     },
     {
@@ -300,7 +300,7 @@
      "caption": "2열 시트",
      "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/06.jpg",
      "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/06.jpg",
-     "width": 1200,
+     "width": 900,
      "height": 1200
     },
     {
