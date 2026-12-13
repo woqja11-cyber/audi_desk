@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-12-09",
- "generated_at": "2026-12-09T10:40:44+09:00",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T08:49:20+09:00",
  "blog": {
   "id": "audi_seocho_kcc",
   "url": "https://blog.naver.com/audi_seocho_kcc",
@@ -15,20 +15,328 @@
  },
  "posts": [
   {
-   "id": "20261209-0900",
-   "date": "2026-12-09",
+   "id": "20261214-0900",
+   "date": "2026-12-14",
    "time": "09:00",
-   "slug": "a5-detail",
-   "model": "A5 40",
-   "title": "아우디 A5 40 TFSI S-line, 실내 6컷 — 앉아 봐야 보이는 것들",
+   "slug": "q5-advanced-vs-sline",
+   "model": "Q5",
+   "title": "Q5 Advanced와 S-line, 800만 원은 어디로 가는가",
    "tags": [
-    "아우디A5",
-    "A540TFSI",
-    "A5S라인",
+    "아우디Q5",
+    "Q540TFSI",
+    "Q5S라인",
+    "Q5어드밴스드",
+    "아우디SUV",
+    "중형SUV",
+    "아우디트림",
+    "아우디구매가이드",
+    "아우디시승",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디"
+   ],
+   "image_count": 7,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/01.jpg",
+     "width": 1200,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/02.jpg",
+     "width": 1200,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/03.jpg",
+     "width": 1200,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/06.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "06.jpg"
+    },
+    {
+     "n": 7,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/07.jpg",
+     "width": 960,
+     "height": 1200,
+     "source": "07.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "Q5 40 TFSI 콰트로. 같은 엔진, 같은 구동, 다른 트림."
+    },
+    {
+     "t": "p",
+     "x": "차량가는 Advanced 5.0% 기준 69,900,000원, S-line 77,900,000원입니다."
+    },
+    {
+     "t": "p",
+     "x": "차액은 800만 원. 이 돈이 어디로 가는지 항목으로 나눠 보겠습니다."
+    },
+    {
+     "t": "p",
+     "x": "■ ① 휠과 타이어"
+    },
+    {
+     "t": "p",
+     "x": "Advanced는 19인치 5-트윈스포크 그라파이트 그레이 휠(235/55 R19)이 기본입니다."
+    },
+    {
+     "t": "p",
+     "x": "S-line은 20인치 Audi Sport 5-트윈스포크 트위스트 실크 매트 그레이(255/45 R20)가 기본입니다."
+    },
+    {
+     "t": "p",
+     "x": "타이어 단면 높이가 55에서 45로 낮아집니다. 옆으로 버티는 힘은 늘고, 노면 충격을 먹는 두께는 줄어듭니다."
+    },
+    {
+     "t": "p",
+     "x": "S-line에서 21인치(255/40 R21)를 더 얹으면 1,370,000원이 추가됩니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "Q5 전면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/01.jpg",
+     "width": 1200,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ ② 외장 색상의 폭"
+    },
+    {
+     "t": "p",
+     "x": "Advanced는 7색입니다. 미토스 블랙, 글레이셔 화이트, 그레나딘 레드, 나바라 블루, 플로렛 실버, 디스트릭트 그린, 아르코나 화이트."
+    },
+    {
+     "t": "p",
+     "x": "S-line은 9색입니다. 여기에 울트라 블루와 데이토나 그레이, 사키르 골드(+770,000원)가 더해집니다."
+    },
+    {
+     "t": "p",
+     "x": "색을 고르는 폭이 넓다는 것은 재고에서 원하는 조합을 만날 확률이 높다는 뜻이기도 합니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "Q5 전면 3/4",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/02.jpg",
+     "width": 1200,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ ③ 범퍼와 실내 마감"
+    },
+    {
+     "t": "p",
+     "x": "S-line은 앞뒤 범퍼 형상이 다릅니다. 사진에서 보면 공기 흡입구가 더 크고, 리어 디퓨저가 아래로 내려옵니다."
+    },
+    {
+     "t": "p",
+     "x": "실내는 시트 스티치와 도어 트림 소재가 달라집니다. 손이 닿는 부분의 촉감 차이는 사진으로는 잘 전달되지 않습니다."
+    },
+    {
+     "t": "p",
+     "x": "■ ④ 라이트 옵션"
+    },
+    {
+     "t": "p",
+     "x": "S-line에는 매트릭스 LED와 OLED 테일라이트가 옵션으로 열립니다. 5.0% 기준 2,720,000원입니다."
+    },
+    {
+     "t": "p",
+     "x": "야간 주행이 많으신 분이라면 이 옵션이 체감이 큽니다. 낮에만 시승하면 판단이 어려우니, 저녁 시승도 한 번 잡아 보시길 권합니다."
+    },
+    {
+     "t": "p",
+     "x": "빛을 어떻게 쪼개는지 궁금하시면 꼬꼬차 롱폼 「빛을 쪼개는 기술, 아우디 조명」을 먼저 보셔도 좋습니다 — https://youtu.be/ATPCw0ExNZs"
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "Q5 운전석 콕핏",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/03.jpg",
+     "width": 1200,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "Q5 운전석 콕핏(파노라믹 디스플레이)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ ⑤ 그래서 무엇을 고르나"
+    },
+    {
+     "t": "p",
+     "x": "정리하면 이렇습니다."
+    },
+    {
+     "t": "p",
+     "x": "디자인과 색상 선택의 폭, 그리고 야간 라이트 옵션까지 원하시면 S-line입니다."
+    },
+    {
+     "t": "p",
+     "x": "승차감의 부드러움과 예산을 우선하시면 Advanced입니다. 19인치는 과속방지턱에서 확실히 다릅니다."
+    },
+    {
+     "t": "p",
+     "x": "실내 공간과 트렁크는 두 트림이 같습니다. 이 부분은 돈을 더 쓸 이유가 없습니다."
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "Q5 2열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 재고와 방문 시승"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 14일 CRM4U 조회 기준 Q5 계열 가용 재고는 5대입니다. 모두 40 TFSI로, Advanced HEAD-UP 2대, Sportback Advanced HEAD-UP 1대, Sportback S-line 21인치 2대입니다. 트림과 색상이 고르게 남아 있지 않으니, 원하는 조합이 있으면 먼저 확인하시는 편이 좋습니다."
+    },
+    {
+     "t": "p",
+     "x": "12월 한 달(2026년 12월)은 평일·주말 구분 없이 방문 시승이 가능합니다. 시승 후에는 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성한 리미티드 선물을 드립니다."
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "Q5 트렁크",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/06.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "800만 원은 휠과 범퍼와 스티치에 쓰입니다. 엔진에는 쓰이지 않습니다."
+    },
+    {
+     "t": "p",
+     "x": "그래서 이 질문 하나로 결정이 됩니다. \"나는 이 차를 볼 때 무엇을 먼저 보는가.\""
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    },
+    {
+     "t": "img",
+     "n": 7,
+     "caption": "KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/0900-q5-advanced-vs-sline/thumb/07.jpg",
+     "width": 960,
+     "height": 1200
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\nQ5 40 TFSI 콰트로. 같은 엔진, 같은 구동, 다른 트림.\n\n차량가는 Advanced 5.0% 기준 69,900,000원, S-line 77,900,000원입니다.\n\n차액은 800만 원. 이 돈이 어디로 가는지 항목으로 나눠 보겠습니다.\n\n■ ① 휠과 타이어\n\nAdvanced는 19인치 5-트윈스포크 그라파이트 그레이 휠(235/55 R19)이 기본입니다.\n\nS-line은 20인치 Audi Sport 5-트윈스포크 트위스트 실크 매트 그레이(255/45 R20)가 기본입니다.\n\n타이어 단면 높이가 55에서 45로 낮아집니다. 옆으로 버티는 힘은 늘고, 노면 충격을 먹는 두께는 줄어듭니다.\n\nS-line에서 21인치(255/40 R21)를 더 얹으면 1,370,000원이 추가됩니다.\n\n[IMG 01 — Q5 전면]\n\n■ ② 외장 색상의 폭\n\nAdvanced는 7색입니다. 미토스 블랙, 글레이셔 화이트, 그레나딘 레드, 나바라 블루, 플로렛 실버, 디스트릭트 그린, 아르코나 화이트.\n\nS-line은 9색입니다. 여기에 울트라 블루와 데이토나 그레이, 사키르 골드(+770,000원)가 더해집니다.\n\n색을 고르는 폭이 넓다는 것은 재고에서 원하는 조합을 만날 확률이 높다는 뜻이기도 합니다.\n\n[IMG 02 — Q5 전면 3/4]\n\n■ ③ 범퍼와 실내 마감\n\nS-line은 앞뒤 범퍼 형상이 다릅니다. 사진에서 보면 공기 흡입구가 더 크고, 리어 디퓨저가 아래로 내려옵니다.\n\n실내는 시트 스티치와 도어 트림 소재가 달라집니다. 손이 닿는 부분의 촉감 차이는 사진으로는 잘 전달되지 않습니다.\n\n■ ④ 라이트 옵션\n\nS-line에는 매트릭스 LED와 OLED 테일라이트가 옵션으로 열립니다. 5.0% 기준 2,720,000원입니다.\n\n야간 주행이 많으신 분이라면 이 옵션이 체감이 큽니다. 낮에만 시승하면 판단이 어려우니, 저녁 시승도 한 번 잡아 보시길 권합니다.\n\n빛을 어떻게 쪼개는지 궁금하시면 꼬꼬차 롱폼 「빛을 쪼개는 기술, 아우디 조명」을 먼저 보셔도 좋습니다 — https://youtu.be/ATPCw0ExNZs\n\n[IMG 03 — Q5 운전석 콕핏]\n\n[IMG 04 — Q5 운전석 콕핏(파노라믹 디스플레이)]\n\n■ ⑤ 그래서 무엇을 고르나\n\n정리하면 이렇습니다.\n\n디자인과 색상 선택의 폭, 그리고 야간 라이트 옵션까지 원하시면 S-line입니다.\n\n승차감의 부드러움과 예산을 우선하시면 Advanced입니다. 19인치는 과속방지턱에서 확실히 다릅니다.\n\n실내 공간과 트렁크는 두 트림이 같습니다. 이 부분은 돈을 더 쓸 이유가 없습니다.\n\n[IMG 05 — Q5 2열 시트]\n\n■ 12월 재고와 방문 시승\n\n2026년 12월 14일 CRM4U 조회 기준 Q5 계열 가용 재고는 5대입니다. 모두 40 TFSI로, Advanced HEAD-UP 2대, Sportback Advanced HEAD-UP 1대, Sportback S-line 21인치 2대입니다. 트림과 색상이 고르게 남아 있지 않으니, 원하는 조합이 있으면 먼저 확인하시는 편이 좋습니다.\n\n12월 한 달(2026년 12월)은 평일·주말 구분 없이 방문 시승이 가능합니다. 시승 후에는 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성한 리미티드 선물을 드립니다.\n\n[IMG 06 — Q5 트렁크]\n\n■ 마지막으로\n\n800만 원은 휠과 범퍼와 스티치에 쓰입니다. 엔진에는 쓰이지 않습니다.\n\n그래서 이 질문 하나로 결정이 됩니다. \"나는 이 차를 볼 때 무엇을 먼저 보는가.\"\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 07 — KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내]",
+   "source_md": "work/blog-publish-kit-2026-12-14/1214-0900-q5-advanced-vs-sline.md"
+  },
+  {
+   "id": "20261214-1330",
+   "date": "2026-12-14",
+   "time": "13:30",
+   "slug": "a3-premium-what-you-get",
+   "model": "A3",
+   "title": "A3 프리미엄, 5,210만 원에 들어오는 것들",
+   "tags": [
+    "아우디A3",
+    "A340TFSI",
+    "A3프리미엄",
     "아우디세단",
-    "프리미엄세단",
-    "스포티세단",
-    "아우디실내",
+    "준중형세단",
+    "첫차",
     "아우디구매가이드",
     "아우디시승",
     "아우디서초전시장",
@@ -37,71 +345,63 @@
     "서초아우디",
     "수입세단"
    ],
-   "image_count": 8,
+   "image_count": 7,
    "images": [
     {
      "n": 1,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/01.jpg",
-     "width": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/01.jpg",
+     "width": 900,
      "height": 1200,
      "source": "01.jpg"
     },
     {
      "n": 2,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/02.jpg",
-     "width": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/02.jpg",
+     "width": 900,
      "height": 1200,
      "source": "02.jpg"
     },
     {
      "n": 3,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/03.jpg",
-     "width": 1200,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/03.jpg",
+     "width": 900,
      "height": 1200,
      "source": "03.jpg"
     },
     {
      "n": 4,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/04.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/04.jpg",
      "width": 900,
      "height": 1200,
      "source": "04.jpg"
     },
     {
      "n": 5,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/05.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/05.jpg",
      "width": 900,
      "height": 1200,
      "source": "05.jpg"
     },
     {
      "n": 6,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/06.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/06.jpg",
      "width": 900,
      "height": 1200,
      "source": "06.jpg"
     },
     {
      "n": 7,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/07.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/07.jpg",
      "width": 1200,
      "height": 986,
      "source": "07.jpg"
-    },
-    {
-     "n": 8,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/08.jpg",
-     "width": 960,
-     "height": 1200,
-     "source": "08.jpg"
     }
    ],
    "blocks": [
@@ -123,261 +423,161 @@
     },
     {
      "t": "p",
-     "x": "\"A5는 사진에서 예쁜 차가 아니라, 앉았을 때 달라지는 차입니다.\""
+     "x": "A3 40 TFSI와 A3 40 TFSI Premium."
     },
     {
      "t": "p",
-     "x": "아우디 A5 40 TFSI는 1,984cc 가솔린 터보 203.9마력, 7단 S 트로닉, 전륜구동의 세단입니다. 공인 복합연비는 10.6km/L(4등급)입니다."
+     "x": "같은 엔진, 같은 차체. 차이는 장비와 선택지입니다."
     },
     {
      "t": "p",
-     "x": "계약 전에 확인할 것은 옵션 목록이 아니라 실내 세 곳입니다. 앉는 자세, 손이 닿는 곳의 재질, 2열에 앉았을 때의 머리 공간입니다."
+     "x": "2026년식 기준 차량가는 A3 40 TFSI가 5.0% 47,800,000원, Premium이 52,100,000원입니다. 430만 원 차이입니다."
     },
     {
      "t": "p",
-     "x": "2026년식 A5 S-라인 실차 사진과 아우디 코리아 공식 제원, 12월 9일 CRM4U 재고를 기준으로 정리했습니다."
+     "x": "이 430만 원에 무엇이 들어오는지 정리했습니다."
     },
     {
      "t": "p",
-     "x": "■ A5 40 TFSI, 숫자부터"
+     "x": "■ 1. 휠이 한 단계 올라갑니다"
     },
     {
      "t": "p",
-     "x": "2.0리터 가솔린 터보가 203.9마력(4,500~6,500rpm)과 34.67kgf·m(1,600~4,000rpm)를 냅니다."
+     "x": "기본형은 17인치 5-V 스포크(225/45 R17)입니다."
     },
     {
      "t": "p",
-     "x": "변속기는 7단 S 트로닉, 구동은 전륜입니다."
+     "x": "Premium은 18인치 5-스포크 Y 스타일(225/40 R18)이 기본입니다."
     },
     {
      "t": "p",
-     "x": "공인 복합연비는 10.6km/L로 도심 9.2, 고속도로 12.8입니다. 4등급입니다."
-    },
-    {
-     "t": "p",
-     "x": "차체는 전장 4,835mm, 전폭 1,860mm, 전고 1,455mm, 축거 2,892mm입니다. 트렁크는 445리터, 2열을 접으면 1,299리터까지 나옵니다."
+     "x": "휠 지름이 1인치 커지면 타이어 단면이 45에서 40으로 낮아집니다. 노면 정보가 더 전달되고, 승차감은 조금 단단해집니다. 시내 위주라면 차이를 크게 못 느끼실 수도 있습니다."
     },
     {
      "t": "img",
      "n": 1,
-     "caption": "A5 40 TFSI S-line 전면 3/4",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/01.jpg",
-     "width": 1200,
+     "caption": "A3 40 TFSI S-line 전면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/01.jpg",
+     "width": 900,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 앉는 자세가 A6와 다릅니다"
+     "x": "■ 2. 색상 선택지가 늘어납니다"
     },
     {
      "t": "p",
-     "x": "A5의 운전석은 A6보다 낮습니다. 문을 열고 앉을 때 허리를 한 번 더 숙여야 합니다."
+     "x": "기본형은 9색입니다. 나바라 블루, 아르코나 화이트, 디스트릭트 그린, 글레이셔 화이트, 미토스 블랙, 프로그레시브 레드, 애로우 그레이, 맨해튼 그레이, 브릴리언트 블랙."
     },
     {
      "t": "p",
-     "x": "대신 앉고 나면 무릎이 대시보드 아래로 들어가고, 시트가 몸을 감싸는 느낌이 납니다. 장거리에서 이 차이가 크게 느껴집니다."
+     "x": "Premium도 9색인데 구성이 다릅니다. 데이토나 그레이, 파이톤 옐로, 그리고 아스카리 블루(Special Order, +410,000원)가 들어옵니다."
     },
     {
      "t": "p",
-     "x": "이 자세가 편한 분과 부담스러운 분이 뚜렷하게 갈립니다. 부모님이나 무릎이 불편한 가족이 자주 탄다면 시승에서 먼저 확인하세요."
+     "x": "파이톤 옐로는 사진과 실물 차이가 큰 색입니다. 꼭 낮에 보십시오."
     },
     {
      "t": "img",
      "n": 2,
-     "caption": "전면 휠·차체 라인",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/02.jpg",
-     "width": 1200,
+     "caption": "A3 측면과 18인치 휠",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/02.jpg",
+     "width": 900,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 손이 닿는 곳의 재질"
+     "x": "■ 3. 내장은 검정 하나입니다"
     },
     {
      "t": "p",
-     "x": "S-라인 실내는 시트와 도어 트림, 스티어링 휠의 촉감이 일반 세단과 다릅니다."
+     "x": "Premium의 내장은 EI 블랙 단일입니다."
     },
     {
      "t": "p",
-     "x": "브라운 계열 가죽은 사진보다 실내 조명에서 톤이 밝게 올라옵니다. 밝은 색 실내를 고민한다면 오전 자연광에서 한 번, 실내 조명 아래에서 한 번 보시길 권합니다."
+     "x": "기본형은 AO 블랙, BH 파치먼트 베이지, HB 산토스 브라운(+250,000원) 세 가지입니다."
     },
     {
      "t": "p",
-     "x": "도어 암레스트와 센터 콘솔처럼 팔이 닿는 곳의 재질은 매일 만지는 부분이라 체감이 큽니다."
+     "x": "밝은 시트를 원하시면 Premium이 아니라 기본형을 봐야 합니다. 이 부분은 의외로 많이 놓치는 항목입니다."
     },
     {
      "t": "img",
      "n": 3,
-     "caption": "측후면",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/03.jpg",
-     "width": 1200,
+     "caption": "A3 리어",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/03.jpg",
+     "width": 900,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 2열, 생각보다 넉넉하지만 확인할 것이 있습니다"
+     "x": "■ 4. 도어 라이트와 실내 마감"
     },
     {
      "t": "p",
-     "x": "축거 2,892mm는 성인 두 명이 편하게 앉는 공간입니다."
+     "x": "Premium에는 도어를 열 때 바닥에 링이 비치는 도어 라이트가 들어갑니다."
     },
     {
      "t": "p",
-     "x": "다만 루프 라인이 뒤로 흘러 내려가기 때문에, 키가 큰 분이 2열 가운데에 앉으면 머리가 가까워집니다."
-    },
-    {
-     "t": "p",
-     "x": "앞좌석에 앉았다가 같은 자세로 뒷자리로 옮겨 보세요. 무릎과 머리를 한 번에 비교할 수 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "트렁크는 445리터입니다. 5도어라 개구부가 크게 열려 캐리어와 골프백을 넣기 편합니다."
+     "x": "사진으로는 잘 안 보이지만 밤에 문을 열면 차이가 납니다. 아이가 뒷자리에 타는 집에서 반응이 좋은 장비입니다."
     },
     {
      "t": "img",
      "n": 4,
-     "caption": "실내 콕핏",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/04.jpg",
+     "caption": "A3 스티어링 휠과 계기판",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/04.jpg",
      "width": 900,
      "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 트림과 가격은 어떻게 되나요"
-    },
-    {
-     "t": "p",
-     "x": "아우디 코리아 공식 소비자가(개별소비세 5.0%) 기준입니다."
-    },
-    {
-     "t": "p",
-     "x": "A5 40 TFSI 어드밴스드 5,990만 원, S-라인 6,590만 원입니다. 45 TFSI 콰트로 S-라인은 7,090만 원입니다."
-    },
-    {
-     "t": "p",
-     "x": "개별소비세 3.5% 기준으로는 5,888만 원, 6,477만 원, 6,968만 원입니다."
-    },
-    {
-     "t": "p",
-     "x": "12월 혜택과 금융 조건은 트림과 구매 방식에 따라 달라서, 이 글에서는 숫자로 적지 않습니다."
     },
     {
      "t": "img",
      "n": 5,
-     "caption": "앞좌석",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/05.jpg",
+     "caption": "A3 1열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/05.jpg",
      "width": 900,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 12월 9일 가용 재고는 2대"
+     "x": "■ 12월 재고"
     },
     {
      "t": "p",
-     "x": "오늘 CRM4U 재고 조회 기준 A5 40 TFSI 가용 재고는 2대입니다."
+     "x": "2026년 12월 14일 CRM4U 조회 기준 A3는 40 TFSI 1대, 40 TFSI Premium 10대로 확인되었습니다."
     },
     {
      "t": "p",
-     "x": "어드밴스드 헤드업 1대가 6,146만 원(글레이셔 화이트·펄 베이지), S-라인 IP 1대가 6,631만 원(피르마멘트 블루·너트메그 브라운)입니다."
+     "x": "프리미엄 쪽 재고가 많습니다. 색상 조합을 고르기에는 유리한 상황입니다."
     },
     {
      "t": "p",
-     "x": "여기에 배정 상태인 S-라인 2대가 더 있습니다. 가용분과 배정분은 상담 시점에 상태가 달라질 수 있습니다."
+     "x": "■ 12월 방문 시승 안내"
     },
     {
      "t": "p",
-     "x": "재고가 적은 시기입니다. 원하는 색이 있으면 방문 전에 한 번 확인하시는 편이 좋습니다."
+     "x": "KCC오토리움 아우디 서초전시장은 2026년 12월 평일·주말 상관없이 한 달간 방문 시승 이벤트를 진행합니다."
+    },
+    {
+     "t": "p",
+     "x": "시승하고 돌아가실 때 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트를 드립니다."
+    },
+    {
+     "t": "p",
+     "x": "A3는 시내에서 크기가 부담스럽지 않은 차입니다. 주차장이 좁은 집이라면 시승 때 주차장까지 한 바퀴 돌아보시길 권합니다."
     },
     {
      "t": "img",
      "n": 6,
-     "caption": "2열 시트",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/06.jpg",
+     "caption": "A3 2열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/06.jpg",
      "width": 900,
      "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 12월 내내 이어지는 서초 전시장 시승 이벤트"
-    },
-    {
-     "t": "p",
-     "x": "KCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다."
-    },
-    {
-     "t": "p",
-     "x": "12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다."
-    },
-    {
-     "t": "p",
-     "x": "선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다."
-    },
-    {
-     "t": "p",
-     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
-    },
-    {
-     "t": "p",
-     "x": "■ A5 계약 전에 확인할 것"
-    },
-    {
-     "t": "p",
-     "x": "첫째, 앉는 자세입니다. 낮은 차체가 생활 동선에 맞는지 시승으로 확인하세요."
-    },
-    {
-     "t": "p",
-     "x": "둘째, 40 TFSI와 45 TFSI 콰트로 중 선택입니다. 출력과 구동 방식이 다릅니다."
-    },
-    {
-     "t": "p",
-     "x": "셋째, 2열 사용 빈도입니다. 성인이 자주 타면 머리 공간을 직접 확인하세요."
-    },
-    {
-     "t": "p",
-     "x": "넷째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요."
-    },
-    {
-     "t": "p",
-     "x": "■ 자주 묻는 질문"
-    },
-    {
-     "t": "p",
-     "x": "Q1. A5 40 TFSI로 고속 주행은 충분한가요?"
-    },
-    {
-     "t": "p",
-     "x": "203.9마력과 34.67kgf·m로 일상 주행과 고속 합류에는 무리가 없습니다. 다만 2열에 사람이 타고 짐이 많을 때의 체감은 시승에서 확인하시는 것이 정확합니다."
-    },
-    {
-     "t": "p",
-     "x": "Q2. 연비는 실제로 어느 정도인가요?"
-    },
-    {
-     "t": "p",
-     "x": "공인 복합 10.6km/L입니다. 도심 정체가 길면 이보다 낮아지고, 고속 비중이 높으면 12.8km/L에 가까워집니다."
-    },
-    {
-     "t": "p",
-     "x": "Q3. S-라인과 어드밴스드, 무엇이 다른가요?"
-    },
-    {
-     "t": "p",
-     "x": "엔진과 구동은 같습니다. 범퍼와 휠, 시트, 실내 트림 같은 외관·실내 구성과 일부 편의 사양이 달라집니다. 차량마다 사양표가 다를 수 있어 해당 차량의 사양표를 확인하세요."
-    },
-    {
-     "t": "p",
-     "x": "Q4. 지금 계약하면 12월 안에 받을 수 있나요?"
-    },
-    {
-     "t": "p",
-     "x": "재고차인지, 생산 배정차인지에 따라 다릅니다. 오늘 기준으로는 가용 2대가 있어 이 차량들은 등록 일정을 함께 확인하면 됩니다."
     },
     {
      "t": "p",
@@ -385,15 +585,15 @@
     },
     {
      "t": "p",
-     "x": "A5는 디자인을 포기하지 않고 세단의 실용성을 가져가려는 분께 맞는 차입니다."
+     "x": "430만 원은 휠, 색상, 도어 라이트에 쓰입니다."
     },
     {
      "t": "p",
-     "x": "낮은 차체가 내 생활에 맞는지, 2열이 가족에게 괜찮은지. 이 두 가지만 시승에서 확인하시면 트림은 쉽게 정해집니다."
+     "x": "세 항목 중 두 개 이상이 중요하면 Premium, 하나도 해당 없으면 기본형입니다."
     },
     {
      "t": "p",
-     "x": "박재범 과장 상담 010-3080-4241"
+     "x": "박재범 과장 010-3080-4241"
     },
     {
      "t": "p",
@@ -405,537 +605,108 @@
     },
     {
      "t": "p",
-     "x": "유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+     "x": "유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
     },
     {
      "t": "img",
      "n": 7,
-     "caption": "12월 방문 시승 리미티드 선물",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/07.jpg",
+     "caption": "12월 방문 시승 리미티드 선물(2027 F1 캘린더·미니피규어·볼펜 세트)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1330-a3-premium-what-you-get/thumb/07.jpg",
      "width": 1200,
      "height": 986
-    },
-    {
-     "t": "img",
-     "n": 8,
-     "caption": "서초 전시장 NEW OPEN",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/0900-a5-detail/thumb/08.jpg",
-     "width": 960,
-     "height": 1200
     }
    ],
-   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n\"A5는 사진에서 예쁜 차가 아니라, 앉았을 때 달라지는 차입니다.\"\n\n아우디 A5 40 TFSI는 1,984cc 가솔린 터보 203.9마력, 7단 S 트로닉, 전륜구동의 세단입니다. 공인 복합연비는 10.6km/L(4등급)입니다.\n\n계약 전에 확인할 것은 옵션 목록이 아니라 실내 세 곳입니다. 앉는 자세, 손이 닿는 곳의 재질, 2열에 앉았을 때의 머리 공간입니다.\n\n2026년식 A5 S-라인 실차 사진과 아우디 코리아 공식 제원, 12월 9일 CRM4U 재고를 기준으로 정리했습니다.\n\n■ A5 40 TFSI, 숫자부터\n\n2.0리터 가솔린 터보가 203.9마력(4,500~6,500rpm)과 34.67kgf·m(1,600~4,000rpm)를 냅니다.\n\n변속기는 7단 S 트로닉, 구동은 전륜입니다.\n\n공인 복합연비는 10.6km/L로 도심 9.2, 고속도로 12.8입니다. 4등급입니다.\n\n차체는 전장 4,835mm, 전폭 1,860mm, 전고 1,455mm, 축거 2,892mm입니다. 트렁크는 445리터, 2열을 접으면 1,299리터까지 나옵니다.\n\n[IMG 01 — A5 40 TFSI S-line 전면 3/4]\n\n■ 앉는 자세가 A6와 다릅니다\n\nA5의 운전석은 A6보다 낮습니다. 문을 열고 앉을 때 허리를 한 번 더 숙여야 합니다.\n\n대신 앉고 나면 무릎이 대시보드 아래로 들어가고, 시트가 몸을 감싸는 느낌이 납니다. 장거리에서 이 차이가 크게 느껴집니다.\n\n이 자세가 편한 분과 부담스러운 분이 뚜렷하게 갈립니다. 부모님이나 무릎이 불편한 가족이 자주 탄다면 시승에서 먼저 확인하세요.\n\n[IMG 02 — 전면 휠·차체 라인]\n\n■ 손이 닿는 곳의 재질\n\nS-라인 실내는 시트와 도어 트림, 스티어링 휠의 촉감이 일반 세단과 다릅니다.\n\n브라운 계열 가죽은 사진보다 실내 조명에서 톤이 밝게 올라옵니다. 밝은 색 실내를 고민한다면 오전 자연광에서 한 번, 실내 조명 아래에서 한 번 보시길 권합니다.\n\n도어 암레스트와 센터 콘솔처럼 팔이 닿는 곳의 재질은 매일 만지는 부분이라 체감이 큽니다.\n\n[IMG 03 — 측후면]\n\n■ 2열, 생각보다 넉넉하지만 확인할 것이 있습니다\n\n축거 2,892mm는 성인 두 명이 편하게 앉는 공간입니다.\n\n다만 루프 라인이 뒤로 흘러 내려가기 때문에, 키가 큰 분이 2열 가운데에 앉으면 머리가 가까워집니다.\n\n앞좌석에 앉았다가 같은 자세로 뒷자리로 옮겨 보세요. 무릎과 머리를 한 번에 비교할 수 있습니다.\n\n트렁크는 445리터입니다. 5도어라 개구부가 크게 열려 캐리어와 골프백을 넣기 편합니다.\n\n[IMG 04 — 실내 콕핏]\n\n■ 트림과 가격은 어떻게 되나요\n\n아우디 코리아 공식 소비자가(개별소비세 5.0%) 기준입니다.\n\nA5 40 TFSI 어드밴스드 5,990만 원, S-라인 6,590만 원입니다. 45 TFSI 콰트로 S-라인은 7,090만 원입니다.\n\n개별소비세 3.5% 기준으로는 5,888만 원, 6,477만 원, 6,968만 원입니다.\n\n12월 혜택과 금융 조건은 트림과 구매 방식에 따라 달라서, 이 글에서는 숫자로 적지 않습니다.\n\n[IMG 05 — 앞좌석]\n\n■ 12월 9일 가용 재고는 2대\n\n오늘 CRM4U 재고 조회 기준 A5 40 TFSI 가용 재고는 2대입니다.\n\n어드밴스드 헤드업 1대가 6,146만 원(글레이셔 화이트·펄 베이지), S-라인 IP 1대가 6,631만 원(피르마멘트 블루·너트메그 브라운)입니다.\n\n여기에 배정 상태인 S-라인 2대가 더 있습니다. 가용분과 배정분은 상담 시점에 상태가 달라질 수 있습니다.\n\n재고가 적은 시기입니다. 원하는 색이 있으면 방문 전에 한 번 확인하시는 편이 좋습니다.\n\n[IMG 06 — 2열 시트]\n\n■ 12월 내내 이어지는 서초 전시장 시승 이벤트\n\nKCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다.\n\n12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다.\n\n선물은 수량이 한정되어 있어 조기 마감될 수 있습니다. 방문 전에 연락 주시면 원하는 시간대를 잡아 드리겠습니다.\n\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n\n■ A5 계약 전에 확인할 것\n\n첫째, 앉는 자세입니다. 낮은 차체가 생활 동선에 맞는지 시승으로 확인하세요.\n\n둘째, 40 TFSI와 45 TFSI 콰트로 중 선택입니다. 출력과 구동 방식이 다릅니다.\n\n셋째, 2열 사용 빈도입니다. 성인이 자주 타면 머리 공간을 직접 확인하세요.\n\n넷째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요.\n\n■ 자주 묻는 질문\n\nQ1. A5 40 TFSI로 고속 주행은 충분한가요?\n203.9마력과 34.67kgf·m로 일상 주행과 고속 합류에는 무리가 없습니다. 다만 2열에 사람이 타고 짐이 많을 때의 체감은 시승에서 확인하시는 것이 정확합니다.\n\nQ2. 연비는 실제로 어느 정도인가요?\n공인 복합 10.6km/L입니다. 도심 정체가 길면 이보다 낮아지고, 고속 비중이 높으면 12.8km/L에 가까워집니다.\n\nQ3. S-라인과 어드밴스드, 무엇이 다른가요?\n엔진과 구동은 같습니다. 범퍼와 휠, 시트, 실내 트림 같은 외관·실내 구성과 일부 편의 사양이 달라집니다. 차량마다 사양표가 다를 수 있어 해당 차량의 사양표를 확인하세요.\n\nQ4. 지금 계약하면 12월 안에 받을 수 있나요?\n재고차인지, 생산 배정차인지에 따라 다릅니다. 오늘 기준으로는 가용 2대가 있어 이 차량들은 등록 일정을 함께 확인하면 됩니다.\n\n■ 마지막으로\n\nA5는 디자인을 포기하지 않고 세단의 실용성을 가져가려는 분께 맞는 차입니다.\n\n낮은 차체가 내 생활에 맞는지, 2열이 가족에게 괜찮은지. 이 두 가지만 시승에서 확인하시면 트림은 쉽게 정해집니다.\n\n박재범 과장 상담 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\n[IMG 07 — 12월 방문 시승 리미티드 선물]\n[IMG 08 — 서초 전시장 NEW OPEN]",
-   "source_md": "work/blog-publish-kit-2026-12-09/1209-0900-a5-detail.md"
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\nA3 40 TFSI와 A3 40 TFSI Premium.\n\n같은 엔진, 같은 차체. 차이는 장비와 선택지입니다.\n\n2026년식 기준 차량가는 A3 40 TFSI가 5.0% 47,800,000원, Premium이 52,100,000원입니다. 430만 원 차이입니다.\n\n이 430만 원에 무엇이 들어오는지 정리했습니다.\n\n■ 1. 휠이 한 단계 올라갑니다\n\n기본형은 17인치 5-V 스포크(225/45 R17)입니다.\n\nPremium은 18인치 5-스포크 Y 스타일(225/40 R18)이 기본입니다.\n\n휠 지름이 1인치 커지면 타이어 단면이 45에서 40으로 낮아집니다. 노면 정보가 더 전달되고, 승차감은 조금 단단해집니다. 시내 위주라면 차이를 크게 못 느끼실 수도 있습니다.\n\n[IMG 01 — A3 40 TFSI S-line 전면]\n\n■ 2. 색상 선택지가 늘어납니다\n\n기본형은 9색입니다. 나바라 블루, 아르코나 화이트, 디스트릭트 그린, 글레이셔 화이트, 미토스 블랙, 프로그레시브 레드, 애로우 그레이, 맨해튼 그레이, 브릴리언트 블랙.\n\nPremium도 9색인데 구성이 다릅니다. 데이토나 그레이, 파이톤 옐로, 그리고 아스카리 블루(Special Order, +410,000원)가 들어옵니다.\n\n파이톤 옐로는 사진과 실물 차이가 큰 색입니다. 꼭 낮에 보십시오.\n\n[IMG 02 — A3 측면과 18인치 휠]\n\n■ 3. 내장은 검정 하나입니다\n\nPremium의 내장은 EI 블랙 단일입니다.\n\n기본형은 AO 블랙, BH 파치먼트 베이지, HB 산토스 브라운(+250,000원) 세 가지입니다.\n\n밝은 시트를 원하시면 Premium이 아니라 기본형을 봐야 합니다. 이 부분은 의외로 많이 놓치는 항목입니다.\n\n[IMG 03 — A3 리어]\n\n■ 4. 도어 라이트와 실내 마감\n\nPremium에는 도어를 열 때 바닥에 링이 비치는 도어 라이트가 들어갑니다.\n\n사진으로는 잘 안 보이지만 밤에 문을 열면 차이가 납니다. 아이가 뒷자리에 타는 집에서 반응이 좋은 장비입니다.\n\n[IMG 04 — A3 스티어링 휠과 계기판]\n\n[IMG 05 — A3 1열 시트]\n\n■ 12월 재고\n\n2026년 12월 14일 CRM4U 조회 기준 A3는 40 TFSI 1대, 40 TFSI Premium 10대로 확인되었습니다.\n\n프리미엄 쪽 재고가 많습니다. 색상 조합을 고르기에는 유리한 상황입니다.\n\n■ 12월 방문 시승 안내\n\nKCC오토리움 아우디 서초전시장은 2026년 12월 평일·주말 상관없이 한 달간 방문 시승 이벤트를 진행합니다.\n\n시승하고 돌아가실 때 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트를 드립니다.\n\nA3는 시내에서 크기가 부담스럽지 않은 차입니다. 주차장이 좁은 집이라면 시승 때 주차장까지 한 바퀴 돌아보시길 권합니다.\n\n[IMG 06 — A3 2열 시트]\n\n■ 마지막으로\n\n430만 원은 휠, 색상, 도어 라이트에 쓰입니다.\n\n세 항목 중 두 개 이상이 중요하면 Premium, 하나도 해당 없으면 기본형입니다.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 07 — 12월 방문 시승 리미티드 선물(2027 F1 캘린더·미니피규어·볼펜 세트)]",
+   "source_md": "work/blog-publish-kit-2026-12-14/1214-1330-a3-premium-what-you-get.md"
   },
   {
-   "id": "20261209-1330",
-   "date": "2026-12-09",
-   "time": "13:30",
-   "slug": "q5-stock",
-   "model": "Q5",
-   "title": "아우디 Q5, 12월 9일 가용 재고 5대 — 남은 트림과 색상 그대로",
-   "tags": [
-    "아우디Q5",
-    "Q540TFSI",
-    "Q5콰트로",
-    "Q5스포트백",
-    "더뉴아우디Q5",
-    "아우디SUV",
-    "아우디재고",
-    "12월재고",
-    "아우디구매가이드",
-    "아우디시승",
-    "아우디서초전시장",
-    "KCC오토리움",
-    "박재범과장",
-    "서초아우디"
-   ],
-   "image_count": 8,
-   "images": [
-    {
-     "n": 1,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/01.jpg",
-     "width": 1200,
-     "height": 1200,
-     "source": "01.jpg"
-    },
-    {
-     "n": 2,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/02.jpg",
-     "width": 1200,
-     "height": 1200,
-     "source": "02.jpg"
-    },
-    {
-     "n": 3,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/03.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "03.jpg"
-    },
-    {
-     "n": 4,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/04.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "04.jpg"
-    },
-    {
-     "n": 5,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/05.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "05.jpg"
-    },
-    {
-     "n": 6,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/06.jpg",
-     "width": 900,
-     "height": 1200,
-     "source": "06.jpg"
-    },
-    {
-     "n": 7,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/07.jpg",
-     "width": 1200,
-     "height": 986,
-     "source": "07.jpg"
-    },
-    {
-     "n": 8,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/08.jpg",
-     "width": 960,
-     "height": 1200,
-     "source": "08.jpg"
-    }
-   ],
-   "blocks": [
-    {
-     "t": "p",
-     "x": "[상단 디지털 명함]"
-    },
-    {
-     "t": "p",
-     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
-    },
-    {
-     "t": "p",
-     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
-    },
-    {
-     "t": "p",
-     "x": "(상담·카카오톡 연결)"
-    },
-    {
-     "t": "p",
-     "x": "\"Q5를 사기로 정했다면, 다음 질문은 '무엇이 남아 있나'입니다.\""
-    },
-    {
-     "t": "p",
-     "x": "12월은 재고가 하루 단위로 바뀌는 달입니다. 온라인 후기와 지난달 조건을 보고 계약을 미루면, 원하는 색이 먼저 빠집니다."
-    },
-    {
-     "t": "p",
-     "x": "그래서 이번 글은 차 설명보다 재고를 먼저 놓았습니다. 2026년식 Q5 가용 5대의 트림·색상·가격을 그대로 적고, 그중에서 고르는 기준을 뒤에 붙였습니다."
-    },
-    {
-     "t": "p",
-     "x": "숫자는 오늘(12월 9일) CRM4U 재고 조회와 아우디 코리아 공식 소비자가 기준입니다."
-    },
-    {
-     "t": "p",
-     "x": "■ 오늘 Q5 재고를 먼저 정리하면"
-    },
-    {
-     "t": "p",
-     "x": "가용 재고는 총 5대입니다. 일반 Q5가 2대, Q5 스포트백이 3대입니다."
-    },
-    {
-     "t": "p",
-     "x": "Q5 40 TFSI 콰트로 어드밴스드 헤드업 — 글레이셔 화이트·블랙 실내, 7,158만 원."
-    },
-    {
-     "t": "p",
-     "x": "Q5 40 TFSI 콰트로 어드밴스드 헤드업 — 미토스 블랙·뮤릴로 브라운 실내, 7,078만 원(개별소비세 3.5% 기준)."
-    },
-    {
-     "t": "p",
-     "x": "Q5 스포트백 40 TFSI 콰트로 어드밴스드 헤드업 — 글레이셔 화이트·펄 베이지, 7,329만 원(3.5% 기준)."
-    },
-    {
-     "t": "p",
-     "x": "Q5 스포트백 40 TFSI 콰트로 S-라인 디스플레이+21인치 — 글레이셔 화이트·블랙, 8,363만 원."
-    },
-    {
-     "t": "p",
-     "x": "Q5 스포트백 40 TFSI 콰트로 S-라인 디스플레이+21인치 — 글레이셔 화이트·뮤릴로 브라운, 8,407만 원."
-    },
-    {
-     "t": "p",
-     "x": "여기에 배정 상태인 S-라인 2대가 따로 있습니다. 배정분은 상담 시점에 상태가 달라질 수 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "색상은 화이트와 블랙 계열로만 남아 있습니다. 그레이·블루 계열을 원하셨다면 이번 재고에서는 선택지가 없습니다."
-    },
-    {
-     "t": "p",
-     "x": "재고는 전시장 보관분과 출고 전 보관분을 합친 숫자입니다. 방문 전에 연락 주시면 그 차량을 언제 볼 수 있는지까지 확인해 드립니다."
-    },
-    {
-     "t": "img",
-     "n": 1,
-     "caption": "Q5 40 TFSI 콰트로 S-라인 전면 3/4",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/01.jpg",
-     "width": 1200,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ Q5 40 TFSI는 어떤 차인가요"
-    },
-    {
-     "t": "p",
-     "x": "1,984cc 가솔린 터보가 204마력(4,500~6,500rpm)과 34.67kgf·m(1,600~4,000rpm)를 냅니다."
-    },
-    {
-     "t": "p",
-     "x": "변속기는 7단 S 트로닉, 구동은 콰트로 상시 사륜구동입니다."
-    },
-    {
-     "t": "p",
-     "x": "공인 복합연비는 9.6km/L(4등급)로 도심 8.5, 고속도로 11.4입니다."
-    },
-    {
-     "t": "p",
-     "x": "차체는 전장 4,715mm, 전폭 1,900mm, 전고 1,650mm, 축거 2,820mm입니다. 트렁크는 520리터, 2열을 접으면 1,473리터입니다."
-    },
-    {
-     "t": "p",
-     "x": "정지 후 100km/h까지 7.2초, 공차중량은 1,925kg입니다."
-    },
-    {
-     "t": "img",
-     "n": 2,
-     "caption": "전면",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/02.jpg",
-     "width": 1200,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 어드밴스드와 S-라인, 재고 기준으로 고르면"
-    },
-    {
-     "t": "p",
-     "x": "두 트림의 엔진과 구동은 같습니다. 차이는 사양과 외관입니다."
-    },
-    {
-     "t": "p",
-     "x": "어드밴스드는 앞좌석 이중 접합 유리, 스포츠 시트, 앞좌석 통풍과 전좌석 열선 시트, 전동식 스티어링 칼럼, 19인치 휠이 기본입니다. 매일 쓰는 사양이 대부분 들어 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "S-라인은 여기에 다이내믹 인터랙션 라이트, 360도 서라운드 뷰, 조수석 디스플레이, 헤드업 디스플레이, B&O 3D 사운드, 20인치 휠이 더해집니다."
-    },
-    {
-     "t": "p",
-     "x": "오늘 재고로 보면, 어드밴스드 헤드업 3대는 7,000만 원대, S-라인 2대는 8,300만 원대입니다. 트림 차이는 1,000만~1,300만 원입니다."
-    },
-    {
-     "t": "p",
-     "x": "좁은 골목과 지하주차장을 매일 오간다면 360도 카메라와 헤드업 디스플레이의 체감이 큽니다. 반대로 실내 사양보다 가격을 아끼고 싶다면 어드밴스드로 충분합니다."
-    },
-    {
-     "t": "p",
-     "x": "트림별 기본 사양은 연식과 차량에 따라 다를 수 있으니, 계약 전에 해당 차량의 사양표를 확인하세요."
-    },
-    {
-     "t": "img",
-     "n": 3,
-     "caption": "후면 3/4",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/03.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 스포트백 3대, SUV 2대 — 어느 쪽이 맞나"
-    },
-    {
-     "t": "p",
-     "x": "같은 Q5라도 뒤가 다릅니다."
-    },
-    {
-     "t": "p",
-     "x": "일반 Q5는 전고 1,650mm, 트렁크 520리터입니다. 2열을 접으면 1,473리터까지 나옵니다."
-    },
-    {
-     "t": "p",
-     "x": "스포트백은 지붕이 뒤로 흘러 전고가 1,645mm로 5mm 낮고, 트렁크는 515리터, 폴딩 시 1,415리터입니다."
-    },
-    {
-     "t": "p",
-     "x": "숫자 차이는 작습니다. 대신 스포트백은 2열 머리 공간이 조금 더 답답하게 느껴질 수 있고, 뒤에서 보는 실루엣이 완전히 다릅니다."
-    },
-    {
-     "t": "p",
-     "x": "골프백과 캐리어를 자주 싣는다면 일반 Q5, 디자인과 뒷모습을 더 본다면 스포트백입니다. 같은 트림 기준으로 가격은 300만 원 차이입니다."
-    },
-    {
-     "t": "img",
-     "n": 4,
-     "caption": "실내 콕핏",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/04.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 12월 내내 이어지는 서초 전시장 시승 이벤트"
-    },
-    {
-     "t": "p",
-     "x": "KCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다."
-    },
-    {
-     "t": "p",
-     "x": "12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다."
-    },
-    {
-     "t": "p",
-     "x": "선물은 수량이 한정되어 있어 조기 마감될 수 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
-    },
-    {
-     "t": "p",
-     "x": "■ 계약 전에 확인할 것"
-    },
-    {
-     "t": "p",
-     "x": "첫째, 출고 시점입니다. 재고차와 생산 배정차는 조건과 등록 일정이 다릅니다."
-    },
-    {
-     "t": "p",
-     "x": "둘째, 색상입니다. 오늘 가용분은 화이트와 블랙뿐이라, 다른 색을 원하면 배정 일정을 함께 봐야 합니다."
-    },
-    {
-     "t": "p",
-     "x": "셋째, 휠 크기입니다. 20인치와 19인치는 승차감과 타이어 교체 비용이 다릅니다."
-    },
-    {
-     "t": "p",
-     "x": "넷째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요."
-    },
-    {
-     "t": "img",
-     "n": 5,
-     "caption": "앞좌석",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/05.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 자주 묻는 질문"
-    },
-    {
-     "t": "p",
-     "x": "Q1. 12월에 계약하면 연말 안에 받을 수 있나요?"
-    },
-    {
-     "t": "p",
-     "x": "재고차는 등록 일정만 맞으면 가능하고, 생산 배정차는 입고 시점에 따라 다릅니다. 오늘 기준 가용 5대는 차량별 등록 가능일을 함께 확인해야 정확합니다."
-    },
-    {
-     "t": "p",
-     "x": "Q2. 연비 9.6km/L는 실제로 나오나요?"
-    },
-    {
-     "t": "p",
-     "x": "공인 수치입니다. 도심 정체가 길면 8km/L 아래로 내려가고, 고속 비중이 높으면 11km/L에 가까워집니다."
-    },
-    {
-     "t": "p",
-     "x": "Q3. S-라인의 20인치 휠은 승차감이 많이 다른가요?"
-    },
-    {
-     "t": "p",
-     "x": "휠이 커지면 노면 정보가 더 전달됩니다. 가족이 자주 탄다면 2열 승차감을 시승에서 비교해 보세요."
-    },
-    {
-     "t": "p",
-     "x": "Q4. 스포트백과 일반 Q5 중 가족용으로는 어느 쪽인가요?"
-    },
-    {
-     "t": "p",
-     "x": "2열 머리 공간과 트렁크 높이를 우선하면 일반 Q5, 디자인을 우선하면 스포트백입니다. 두 차를 나란히 세워 놓고 보시면 판단이 빠릅니다."
-    },
-    {
-     "t": "p",
-     "x": "■ 마지막으로"
-    },
-    {
-     "t": "p",
-     "x": "Q5는 크기와 성능, 실용성의 균형이 좋은 SUV입니다."
-    },
-    {
-     "t": "p",
-     "x": "이번 주에 움직이실 생각이라면 트림 고민보다 재고 확인이 먼저입니다. 원하는 색과 트림을 알려 주시면 오늘 기준으로 남은 차량과 가격을 정리해 드리겠습니다."
-    },
-    {
-     "t": "p",
-     "x": "박재범 과장 상담 010-3080-4241"
-    },
-    {
-     "t": "p",
-     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
-    },
-    {
-     "t": "p",
-     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
-    },
-    {
-     "t": "p",
-     "x": "유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
-    },
-    {
-     "t": "img",
-     "n": 6,
-     "caption": "2열 시트",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/06.jpg",
-     "width": 900,
-     "height": 1200
-    },
-    {
-     "t": "img",
-     "n": 7,
-     "caption": "12월 방문 시승 리미티드 선물",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/07.jpg",
-     "width": 1200,
-     "height": 986
-    },
-    {
-     "t": "img",
-     "n": 8,
-     "caption": "서초 전시장 NEW OPEN",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1330-q5-stock/thumb/08.jpg",
-     "width": 960,
-     "height": 1200
-    }
-   ],
-   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n\"Q5를 사기로 정했다면, 다음 질문은 '무엇이 남아 있나'입니다.\"\n\n12월은 재고가 하루 단위로 바뀌는 달입니다. 온라인 후기와 지난달 조건을 보고 계약을 미루면, 원하는 색이 먼저 빠집니다.\n\n그래서 이번 글은 차 설명보다 재고를 먼저 놓았습니다. 2026년식 Q5 가용 5대의 트림·색상·가격을 그대로 적고, 그중에서 고르는 기준을 뒤에 붙였습니다.\n\n숫자는 오늘(12월 9일) CRM4U 재고 조회와 아우디 코리아 공식 소비자가 기준입니다.\n\n■ 오늘 Q5 재고를 먼저 정리하면\n\n가용 재고는 총 5대입니다. 일반 Q5가 2대, Q5 스포트백이 3대입니다.\n\nQ5 40 TFSI 콰트로 어드밴스드 헤드업 — 글레이셔 화이트·블랙 실내, 7,158만 원.\n\nQ5 40 TFSI 콰트로 어드밴스드 헤드업 — 미토스 블랙·뮤릴로 브라운 실내, 7,078만 원(개별소비세 3.5% 기준).\n\nQ5 스포트백 40 TFSI 콰트로 어드밴스드 헤드업 — 글레이셔 화이트·펄 베이지, 7,329만 원(3.5% 기준).\n\nQ5 스포트백 40 TFSI 콰트로 S-라인 디스플레이+21인치 — 글레이셔 화이트·블랙, 8,363만 원.\n\nQ5 스포트백 40 TFSI 콰트로 S-라인 디스플레이+21인치 — 글레이셔 화이트·뮤릴로 브라운, 8,407만 원.\n\n여기에 배정 상태인 S-라인 2대가 따로 있습니다. 배정분은 상담 시점에 상태가 달라질 수 있습니다.\n\n색상은 화이트와 블랙 계열로만 남아 있습니다. 그레이·블루 계열을 원하셨다면 이번 재고에서는 선택지가 없습니다.\n\n재고는 전시장 보관분과 출고 전 보관분을 합친 숫자입니다. 방문 전에 연락 주시면 그 차량을 언제 볼 수 있는지까지 확인해 드립니다.\n\n[IMG 01 — Q5 40 TFSI 콰트로 S-라인 전면 3/4]\n\n■ Q5 40 TFSI는 어떤 차인가요\n\n1,984cc 가솔린 터보가 204마력(4,500~6,500rpm)과 34.67kgf·m(1,600~4,000rpm)를 냅니다.\n\n변속기는 7단 S 트로닉, 구동은 콰트로 상시 사륜구동입니다.\n\n공인 복합연비는 9.6km/L(4등급)로 도심 8.5, 고속도로 11.4입니다.\n\n차체는 전장 4,715mm, 전폭 1,900mm, 전고 1,650mm, 축거 2,820mm입니다. 트렁크는 520리터, 2열을 접으면 1,473리터입니다.\n\n정지 후 100km/h까지 7.2초, 공차중량은 1,925kg입니다.\n\n[IMG 02 — 전면]\n\n■ 어드밴스드와 S-라인, 재고 기준으로 고르면\n\n두 트림의 엔진과 구동은 같습니다. 차이는 사양과 외관입니다.\n\n어드밴스드는 앞좌석 이중 접합 유리, 스포츠 시트, 앞좌석 통풍과 전좌석 열선 시트, 전동식 스티어링 칼럼, 19인치 휠이 기본입니다. 매일 쓰는 사양이 대부분 들어 있습니다.\n\nS-라인은 여기에 다이내믹 인터랙션 라이트, 360도 서라운드 뷰, 조수석 디스플레이, 헤드업 디스플레이, B&O 3D 사운드, 20인치 휠이 더해집니다.\n\n오늘 재고로 보면, 어드밴스드 헤드업 3대는 7,000만 원대, S-라인 2대는 8,300만 원대입니다. 트림 차이는 1,000만~1,300만 원입니다.\n\n좁은 골목과 지하주차장을 매일 오간다면 360도 카메라와 헤드업 디스플레이의 체감이 큽니다. 반대로 실내 사양보다 가격을 아끼고 싶다면 어드밴스드로 충분합니다.\n\n트림별 기본 사양은 연식과 차량에 따라 다를 수 있으니, 계약 전에 해당 차량의 사양표를 확인하세요.\n\n[IMG 03 — 후면 3/4]\n\n■ 스포트백 3대, SUV 2대 — 어느 쪽이 맞나\n\n같은 Q5라도 뒤가 다릅니다.\n\n일반 Q5는 전고 1,650mm, 트렁크 520리터입니다. 2열을 접으면 1,473리터까지 나옵니다.\n\n스포트백은 지붕이 뒤로 흘러 전고가 1,645mm로 5mm 낮고, 트렁크는 515리터, 폴딩 시 1,415리터입니다.\n\n숫자 차이는 작습니다. 대신 스포트백은 2열 머리 공간이 조금 더 답답하게 느껴질 수 있고, 뒤에서 보는 실루엣이 완전히 다릅니다.\n\n골프백과 캐리어를 자주 싣는다면 일반 Q5, 디자인과 뒷모습을 더 본다면 스포트백입니다. 같은 트림 기준으로 가격은 300만 원 차이입니다.\n\n[IMG 04 — 실내 콕핏]\n\n■ 12월 내내 이어지는 서초 전시장 시승 이벤트\n\nKCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다.\n\n12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다.\n\n선물은 수량이 한정되어 있어 조기 마감될 수 있습니다.\n\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n\n■ 계약 전에 확인할 것\n\n첫째, 출고 시점입니다. 재고차와 생산 배정차는 조건과 등록 일정이 다릅니다.\n\n둘째, 색상입니다. 오늘 가용분은 화이트와 블랙뿐이라, 다른 색을 원하면 배정 일정을 함께 봐야 합니다.\n\n셋째, 휠 크기입니다. 20인치와 19인치는 승차감과 타이어 교체 비용이 다릅니다.\n\n넷째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요.\n\n[IMG 05 — 앞좌석]\n\n■ 자주 묻는 질문\n\nQ1. 12월에 계약하면 연말 안에 받을 수 있나요?\n재고차는 등록 일정만 맞으면 가능하고, 생산 배정차는 입고 시점에 따라 다릅니다. 오늘 기준 가용 5대는 차량별 등록 가능일을 함께 확인해야 정확합니다.\n\nQ2. 연비 9.6km/L는 실제로 나오나요?\n공인 수치입니다. 도심 정체가 길면 8km/L 아래로 내려가고, 고속 비중이 높으면 11km/L에 가까워집니다.\n\nQ3. S-라인의 20인치 휠은 승차감이 많이 다른가요?\n휠이 커지면 노면 정보가 더 전달됩니다. 가족이 자주 탄다면 2열 승차감을 시승에서 비교해 보세요.\n\nQ4. 스포트백과 일반 Q5 중 가족용으로는 어느 쪽인가요?\n2열 머리 공간과 트렁크 높이를 우선하면 일반 Q5, 디자인을 우선하면 스포트백입니다. 두 차를 나란히 세워 놓고 보시면 판단이 빠릅니다.\n\n■ 마지막으로\n\nQ5는 크기와 성능, 실용성의 균형이 좋은 SUV입니다.\n\n이번 주에 움직이실 생각이라면 트림 고민보다 재고 확인이 먼저입니다. 원하는 색과 트림을 알려 주시면 오늘 기준으로 남은 차량과 가격을 정리해 드리겠습니다.\n\n박재범 과장 상담 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\n[IMG 06 — 2열 시트]\n[IMG 07 — 12월 방문 시승 리미티드 선물]\n[IMG 08 — 서초 전시장 NEW OPEN]",
-   "source_md": "work/blog-publish-kit-2026-12-09/1209-1330-q5-stock.md"
-  },
-  {
-   "id": "20261209-1730",
-   "date": "2026-12-09",
+   "id": "20261214-1730",
+   "date": "2026-12-14",
    "time": "17:30",
-   "slug": "a6-etron-charge",
+   "slug": "a6-etron-winter-math",
    "model": "A6 e-tron",
-   "title": "아우디 A6 e-tron, 집에 충전기 없어도 될까 — 계약 전 계산 5가지",
+   "title": "겨울에 전기차, A6 e-tron으로 계산해 본 세 가지",
    "tags": [
     "아우디A6etron",
     "A6이트론",
     "아우디전기차",
-    "800V전기차",
-    "전기차충전",
     "전기세단",
-    "프리미엄전기차",
+    "겨울전기차",
+    "주행거리",
     "아우디구매가이드",
     "아우디시승",
     "아우디서초전시장",
     "KCC오토리움",
     "박재범과장",
     "서초아우디",
-    "전기차추천"
+    "프리미엄전기차"
    ],
-   "image_count": 8,
+   "image_count": 7,
    "images": [
     {
      "n": 1,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/01.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/01.jpg",
      "width": 900,
      "height": 1200,
      "source": "01.jpg"
     },
     {
      "n": 2,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/02.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/02.jpg",
      "width": 900,
      "height": 1200,
      "source": "02.jpg"
     },
     {
      "n": 3,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/03.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/03.jpg",
      "width": 900,
      "height": 1200,
      "source": "03.jpg"
     },
     {
      "n": 4,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/04.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/04.jpg",
      "width": 900,
      "height": 1200,
      "source": "04.jpg"
     },
     {
      "n": 5,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/05.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/05.jpg",
      "width": 900,
      "height": 1200,
      "source": "05.jpg"
     },
     {
      "n": 6,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/06.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/06.jpg",
      "width": 900,
      "height": 1200,
      "source": "06.jpg"
     },
     {
      "n": 7,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/07.jpg",
-     "width": 1200,
-     "height": 986,
-     "source": "07.jpg"
-    },
-    {
-     "n": 8,
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/08.jpg",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/07.jpg",
      "width": 960,
      "height": 1200,
-     "source": "08.jpg"
+     "source": "07.jpg"
     }
    ],
    "blocks": [
@@ -957,269 +728,165 @@
     },
     {
      "t": "p",
-     "x": "\"전기차를 고민하다 멈추는 지점은 차가 아니라 충전입니다.\""
+     "x": "12월에 전기차 상담을 하면 순서가 정해져 있습니다."
     },
     {
      "t": "p",
-     "x": "아우디 A6 e-tron은 100kWh 배터리와 800V 시스템을 쓰는 전기 세단입니다. 1회 충전 인증 주행거리는 504km입니다."
+     "x": "주행거리, 충전, 겨울. 이 세 가지를 계산하고 나서야 차 이야기가 나옵니다."
     },
     {
      "t": "p",
-     "x": "결론부터 말하면, 집이나 회사에 밤새 꽂아 둘 자리가 있으면 A6 e-tron은 계산이 단순해집니다. 그 자리가 없으면 차보다 충전 동선을 먼저 정해야 합니다."
+     "x": "A6 e-tron performance S-line+를 기준으로 하나씩 계산해 보겠습니다."
     },
     {
      "t": "p",
-     "x": "아래는 아우디 코리아 공식 제원으로 계산한 숫자와, 오늘 CRM4U 재고 기준으로 정리한 내용입니다."
+     "x": "■ 첫 번째 계산 — 하루에 몇 km를 타는가"
     },
     {
      "t": "p",
-     "x": "■ A6 e-tron은 어떤 차인가요"
+     "x": "A6 e-tron의 인증 기준 주행거리는 504km입니다."
     },
     {
      "t": "p",
-     "x": "후륜 모터가 367마력(270kW)과 57.61kgf·m를 냅니다. 정지 후 100km/h까지 5.4초, 최고속도는 210km/h입니다."
+     "x": "하루 왕복 60km를 타신다면 단순 계산으로 8일에 한 번 충전입니다."
     },
     {
      "t": "p",
-     "x": "배터리는 100kWh(사용 가능 94.9kWh)이고, 800V 시스템에 급속 270kW·완속 11kW 충전을 지원합니다."
+     "x": "왕복 100km라면 5일에 한 번입니다."
     },
     {
      "t": "p",
-     "x": "1회 충전 인증 거리는 복합 504km, 도심 541km, 고속 459km입니다. 전비는 복합 4.8km/kWh(3등급)입니다."
+     "x": "여기서 중요한 것은 이 숫자가 계절과 속도에 따라 달라진다는 점입니다. 겨울에는 난방과 배터리 온도 관리에 전력이 쓰이므로, 인증 수치보다 여유를 두고 계획하셔야 합니다."
     },
     {
      "t": "p",
-     "x": "차체는 전장 4,930mm, 전폭 1,925mm, 전고 1,470mm, 축거 2,950mm입니다. 트렁크는 기본 502리터, 2열을 접으면 1,330리터이고 앞쪽에 27리터 공간이 하나 더 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "공차중량은 2,250kg입니다."
+     "x": "계산은 \"며칠에 한 번 충전하는가\"로 하시는 편이 정확합니다."
     },
     {
      "t": "img",
      "n": 1,
-     "caption": "A6 e-tron performance S-라인+ 전면 3/4",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/01.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/01.jpg",
+     "caption": "A6 e-tron 전면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/01.jpg",
      "width": 900,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 하루 40km면 충전은 며칠에 한 번인가요"
+     "x": "■ 두 번째 계산 — 어디서 충전하는가"
     },
     {
      "t": "p",
-     "x": "평일 왕복 40km를 기준으로 계산해 보겠습니다."
+     "x": "집에 충전기가 있으면 계산이 단순해집니다. 밤에 꽂고 아침에 빼면 됩니다."
     },
     {
      "t": "p",
-     "x": "복합 인증거리 504km를 40km로 나누면 12.6일입니다. 도심 수치 541km로 계산하면 13.5일, 고속 위주 459km로 계산하면 11.5일입니다."
+     "x": "없으면 달라집니다. 회사, 공용 충전소, 전시장 근처 충전소를 동선에 넣어야 합니다."
     },
     {
      "t": "p",
-     "x": "숫자대로면 열흘에서 보름에 한 번 충전으로 출퇴근이 해결됩니다. 실제로는 공조와 대기 시간 때문에 이보다 짧아지므로, '일주일에 한 번'으로 잡으면 여유가 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "반대로 하루 100km 이상 다니는 분은 계산이 달라집니다. 이 경우 충전 횟수가 주 2회로 늘어나고, 충전소 동선이 생활에 들어옵니다."
+     "x": "아파트라면 관리사무소와 설치 가능 여부를 먼저 확인하십시오. 이 확인이 계약보다 앞서야 합니다."
     },
     {
      "t": "img",
      "n": 2,
-     "caption": "전면",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/02.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/02.jpg",
+     "caption": "A6 e-tron 측면과 21인치 휠",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/02.jpg",
      "width": 900,
      "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 집에서 충전하려면 무엇을 확인해야 하나요"
-    },
-    {
-     "t": "p",
-     "x": "A6 e-tron의 완속 충전은 11kW입니다. 배터리 94.9kWh를 11kW로 채우면 이론상 8.6시간, 밤에 꽂아 두면 아침에 가득 차는 계산입니다."
-    },
-    {
-     "t": "p",
-     "x": "확인할 것은 세 가지입니다."
-    },
-    {
-     "t": "p",
-     "x": "첫째, 주차면까지 전기 배선이 들어올 수 있는지입니다. 아파트는 관리사무소와 입주자 협의가 먼저입니다."
-    },
-    {
-     "t": "p",
-     "x": "둘째, 설치할 충전기의 출력입니다. 11kW 완속기와 가정용 220V 콘센트는 속도가 크게 다릅니다. 220V만 쓸 수 있는 환경이라면 밤새 충전으로 부족할 수 있습니다."
-    },
-    {
-     "t": "p",
-     "x": "셋째, 계약 전력과 요금제입니다. 충전 시간대를 밤으로 옮기면 같은 전력으로도 비용이 달라집니다."
     },
     {
      "t": "img",
      "n": 3,
-     "caption": "후면",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/03.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/03.jpg",
+     "caption": "A6 e-tron 운전석 콕핏",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/03.jpg",
      "width": 900,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 급속 충전은 얼마나 걸리나요"
+     "x": "■ 세 번째 계산 — 겨울에 무엇이 달라지는가"
     },
     {
      "t": "p",
-     "x": "800V 시스템에 270kW 급속 충전을 지원합니다. 충전기 출력이 받쳐 주는 곳이라면 짧은 정차로 많은 양을 채울 수 있는 구조입니다."
+     "x": "첫째, 출발 전 실내 예열을 하면 그만큼 전력이 나갑니다. 대신 시트와 스티어링 히팅을 함께 쓰면 난방 부담이 줄어듭니다."
     },
     {
      "t": "p",
-     "x": "10%에서 80%까지 채우는 양은 약 66kWh입니다. 이 양을 270kW로 나누면 15분이지만, 실제 충전은 배터리 온도와 충전기 상태에 따라 이보다 길어집니다."
+     "x": "둘째, 급가속과 고속 주행이 늘면 소모가 커집니다. 정속 주행이 유리합니다."
     },
     {
      "t": "p",
-     "x": "고속도로 휴게소에서 화장실과 커피 한 잔을 마치고 나오면 다음 구간을 달릴 만큼은 채워진다고 보시면 됩니다. 다만 270kW를 내는 충전기는 아직 많지 않아, 방문 전에 충전기 출력을 확인하는 편이 좋습니다."
+     "x": "셋째, 충전 속도는 배터리 온도에 영향을 받습니다. 추운 날에는 충전 초반이 느립니다."
+    },
+    {
+     "t": "p",
+     "x": "이 세 가지를 알고 시승하시면 판단이 달라집니다."
     },
     {
      "t": "img",
      "n": 4,
-     "caption": "실내 콕핏",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/04.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/04.jpg",
+     "caption": "A6 e-tron 1열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/04.jpg",
      "width": 900,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 장거리와 겨울, 숫자보다 먼저 볼 것"
+     "x": "■ 가격과 트림"
     },
     {
      "t": "p",
-     "x": "인증 수치는 상온 기준입니다. 겨울에는 배터리 온도 관리 때문에 주행거리가 줄어듭니다."
+     "x": "차량가는 5.0% 기준 113,900,000원, 3.5% 기준 112,450,000원입니다."
     },
     {
      "t": "p",
-     "x": "겨울 장거리를 계획한다면 고속 인증거리 459km를 기준으로 잡고, 중간 충전소를 한 곳 더 정해 두세요."
+     "x": "외장은 7색입니다. 미토스 블랙, 글레이셔 화이트, 시암 베이지, 플라즈마 블루, 말펠로 블루, 마그넷 그레이, 데이토나 그레이."
     },
     {
      "t": "p",
-     "x": "전비는 복합 4.8km/kWh입니다. 100km를 달리는 데 약 21kWh를 쓰는 계산입니다. 여기에 집 충전 단가나 급속 충전 단가를 곱하면 내 주행거리의 월 비용이 나옵니다."
+     "x": "휠은 21인치 Audi Sport 5-암 다이내믹이 기본이고, 5-트윈스포크 블랙 메탈릭으로 바꾸면 160,000원이 추가됩니다."
+    },
+    {
+     "t": "p",
+     "x": "가상 사이드미러는 2,300,000원 옵션입니다. 선택하면 사이드미러 프로젝션 라이트가 빠집니다."
     },
     {
      "t": "img",
      "n": 5,
-     "caption": "앞좌석",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/05.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/05.jpg",
+     "caption": "A6 e-tron 2열 시트(2)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/05.jpg",
      "width": 900,
      "height": 1200
-    },
-    {
-     "t": "p",
-     "x": "■ 오늘 재고는 1대입니다"
-    },
-    {
-     "t": "p",
-     "x": "12월 9일 CRM4U 재고 조회 기준 A6 e-tron 가용 재고는 1대입니다."
-    },
-    {
-     "t": "p",
-     "x": "A6 e-tron performance S-라인+ — 글레이셔 화이트·블랙 실내, 113,900,000원(개별소비세 5.0% 기준)입니다."
-    },
-    {
-     "t": "p",
-     "x": "색상과 사양 선택의 폭이 넓지 않은 시기입니다. 원하는 조합이 있으면 생산 배정 일정을 함께 확인하셔야 합니다."
-    },
-    {
-     "t": "p",
-     "x": "공식 소비자가(5.0%)는 performance S-라인+ 1억 1,390만 원, 3.5% 기준은 1억 1,245만 원입니다."
     },
     {
      "t": "img",
      "n": 6,
-     "caption": "2열 시트",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/06.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/06.jpg",
+     "caption": "A6 e-tron 리어",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/06.jpg",
      "width": 900,
      "height": 1200
     },
     {
      "t": "p",
-     "x": "■ 12월 내내 이어지는 서초 전시장 시승 이벤트"
+     "x": "■ 12월 재고와 방문 시승"
     },
     {
      "t": "p",
-     "x": "KCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다."
+     "x": "2026년 12월 14일 CRM4U 조회 기준 A6 e-tron performance S-line+는 1대가 잡혀 있고, 그 차는 배정 상태입니다. 가용으로 남은 차는 없습니다."
     },
     {
      "t": "p",
-     "x": "12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다."
+     "x": "전기차는 재고가 적습니다. 원하는 색이 있으면 먼저 확인하시는 편이 좋습니다."
     },
     {
      "t": "p",
-     "x": "전기차는 20분 시승으로는 부족합니다. 회복 주행과 충전 화면까지 보고 싶으시면 방문 전에 말씀해 주세요. 시간을 넉넉하게 잡아 드리겠습니다."
-    },
-    {
-     "t": "p",
-     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
-    },
-    {
-     "t": "p",
-     "x": "■ 계약 전에 확인할 것"
-    },
-    {
-     "t": "p",
-     "x": "첫째, 충전 환경입니다. 집, 회사, 자주 가는 곳 중 한 곳은 확보되어야 합니다."
-    },
-    {
-     "t": "p",
-     "x": "둘째, 하루 주행거리와 장거리 빈도입니다. 위 계산을 내 숫자로 다시 해 보세요."
-    },
-    {
-     "t": "p",
-     "x": "셋째, 배터리 보증입니다. 8년 또는 160,000km까지 적용됩니다(선도래 기준)."
-    },
-    {
-     "t": "p",
-     "x": "넷째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요."
-    },
-    {
-     "t": "p",
-     "x": "■ 자주 묻는 질문"
-    },
-    {
-     "t": "p",
-     "x": "Q1. 충전기 없이도 살 수 있나요?"
-    },
-    {
-     "t": "p",
-     "x": "가능은 하지만 생활이 불편해집니다. 급속 충전소를 주 1~2회 들르는 동선이 자연스러운지 먼저 확인해 보세요."
-    },
-    {
-     "t": "p",
-     "x": "Q2. 504km면 실제로 얼마나 가나요?"
-    },
-    {
-     "t": "p",
-     "x": "인증 수치이고, 실제는 속도와 공조, 외기 온도에 따라 달라집니다. 공식 인증값이 도심 541km, 고속 459km이니 이 둘 사이로 보시면 됩니다."
-    },
-    {
-     "t": "p",
-     "x": "Q3. 겨울에는 많이 줄어드나요?"
-    },
-    {
-     "t": "p",
-     "x": "줄어듭니다. 실내 히터 사용과 배터리 온도에 따라 차이가 크므로, 겨울 시승이 가능하면 그때 확인하시는 것이 가장 정확합니다."
-    },
-    {
-     "t": "p",
-     "x": "Q4. 지금 계약하면 언제 받을 수 있나요?"
-    },
-    {
-     "t": "p",
-     "x": "오늘 기준 가용 1대는 등록 일정을 확인하면 되고, 다른 색·사양은 생산 배정 일정에 따라 달라집니다."
+     "x": "2026년 12월에는 평일·주말 관계없이 방문 시승을 받으실 수 있습니다. 시승 후에는 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성한 리미티드 선물을 드립니다."
     },
     {
      "t": "p",
@@ -1227,15 +894,15 @@
     },
     {
      "t": "p",
-     "x": "A6 e-tron은 충전만 해결되면 유지비와 주행 감각에서 만족도가 높은 차입니다."
+     "x": "전기차는 차를 고르는 일이 아니라 생활을 고르는 일입니다."
     },
     {
      "t": "p",
-     "x": "차부터 고르지 마시고, 내 주차 자리와 하루 주행거리를 먼저 적어 보세요. 그 두 줄이 있으면 상담이 훨씬 빨라집니다."
+     "x": "숫자 세 개를 먼저 정하시면, 남은 것은 시승뿐입니다."
     },
     {
      "t": "p",
-     "x": "박재범 과장 상담 010-3080-4241"
+     "x": "박재범 과장 010-3080-4241"
     },
     {
      "t": "p",
@@ -1247,38 +914,38 @@
     },
     {
      "t": "p",
-     "x": "유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+     "x": "유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
     },
     {
      "t": "img",
      "n": 7,
-     "caption": "12월 방문 시승 리미티드 선물",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/07.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/07.jpg",
-     "width": 1200,
-     "height": 986
-    },
-    {
-     "t": "img",
-     "n": 8,
-     "caption": "서초 전시장 NEW OPEN",
-     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/08.jpg",
-     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-09/1730-a6-etron-charge/thumb/08.jpg",
+     "caption": "KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-14/1730-a6-etron-winter-math/thumb/07.jpg",
      "width": 960,
      "height": 1200
     }
    ],
-   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n\"전기차를 고민하다 멈추는 지점은 차가 아니라 충전입니다.\"\n\n아우디 A6 e-tron은 100kWh 배터리와 800V 시스템을 쓰는 전기 세단입니다. 1회 충전 인증 주행거리는 504km입니다.\n\n결론부터 말하면, 집이나 회사에 밤새 꽂아 둘 자리가 있으면 A6 e-tron은 계산이 단순해집니다. 그 자리가 없으면 차보다 충전 동선을 먼저 정해야 합니다.\n\n아래는 아우디 코리아 공식 제원으로 계산한 숫자와, 오늘 CRM4U 재고 기준으로 정리한 내용입니다.\n\n■ A6 e-tron은 어떤 차인가요\n\n후륜 모터가 367마력(270kW)과 57.61kgf·m를 냅니다. 정지 후 100km/h까지 5.4초, 최고속도는 210km/h입니다.\n\n배터리는 100kWh(사용 가능 94.9kWh)이고, 800V 시스템에 급속 270kW·완속 11kW 충전을 지원합니다.\n\n1회 충전 인증 거리는 복합 504km, 도심 541km, 고속 459km입니다. 전비는 복합 4.8km/kWh(3등급)입니다.\n\n차체는 전장 4,930mm, 전폭 1,925mm, 전고 1,470mm, 축거 2,950mm입니다. 트렁크는 기본 502리터, 2열을 접으면 1,330리터이고 앞쪽에 27리터 공간이 하나 더 있습니다.\n\n공차중량은 2,250kg입니다.\n\n[IMG 01 — A6 e-tron performance S-라인+ 전면 3/4]\n\n■ 하루 40km면 충전은 며칠에 한 번인가요\n\n평일 왕복 40km를 기준으로 계산해 보겠습니다.\n\n복합 인증거리 504km를 40km로 나누면 12.6일입니다. 도심 수치 541km로 계산하면 13.5일, 고속 위주 459km로 계산하면 11.5일입니다.\n\n숫자대로면 열흘에서 보름에 한 번 충전으로 출퇴근이 해결됩니다. 실제로는 공조와 대기 시간 때문에 이보다 짧아지므로, '일주일에 한 번'으로 잡으면 여유가 있습니다.\n\n반대로 하루 100km 이상 다니는 분은 계산이 달라집니다. 이 경우 충전 횟수가 주 2회로 늘어나고, 충전소 동선이 생활에 들어옵니다.\n\n[IMG 02 — 전면]\n\n■ 집에서 충전하려면 무엇을 확인해야 하나요\n\nA6 e-tron의 완속 충전은 11kW입니다. 배터리 94.9kWh를 11kW로 채우면 이론상 8.6시간, 밤에 꽂아 두면 아침에 가득 차는 계산입니다.\n\n확인할 것은 세 가지입니다.\n\n첫째, 주차면까지 전기 배선이 들어올 수 있는지입니다. 아파트는 관리사무소와 입주자 협의가 먼저입니다.\n\n둘째, 설치할 충전기의 출력입니다. 11kW 완속기와 가정용 220V 콘센트는 속도가 크게 다릅니다. 220V만 쓸 수 있는 환경이라면 밤새 충전으로 부족할 수 있습니다.\n\n셋째, 계약 전력과 요금제입니다. 충전 시간대를 밤으로 옮기면 같은 전력으로도 비용이 달라집니다.\n\n[IMG 03 — 후면]\n\n■ 급속 충전은 얼마나 걸리나요\n\n800V 시스템에 270kW 급속 충전을 지원합니다. 충전기 출력이 받쳐 주는 곳이라면 짧은 정차로 많은 양을 채울 수 있는 구조입니다.\n\n10%에서 80%까지 채우는 양은 약 66kWh입니다. 이 양을 270kW로 나누면 15분이지만, 실제 충전은 배터리 온도와 충전기 상태에 따라 이보다 길어집니다.\n\n고속도로 휴게소에서 화장실과 커피 한 잔을 마치고 나오면 다음 구간을 달릴 만큼은 채워진다고 보시면 됩니다. 다만 270kW를 내는 충전기는 아직 많지 않아, 방문 전에 충전기 출력을 확인하는 편이 좋습니다.\n\n[IMG 04 — 실내 콕핏]\n\n■ 장거리와 겨울, 숫자보다 먼저 볼 것\n\n인증 수치는 상온 기준입니다. 겨울에는 배터리 온도 관리 때문에 주행거리가 줄어듭니다.\n\n겨울 장거리를 계획한다면 고속 인증거리 459km를 기준으로 잡고, 중간 충전소를 한 곳 더 정해 두세요.\n\n전비는 복합 4.8km/kWh입니다. 100km를 달리는 데 약 21kWh를 쓰는 계산입니다. 여기에 집 충전 단가나 급속 충전 단가를 곱하면 내 주행거리의 월 비용이 나옵니다.\n\n[IMG 05 — 앞좌석]\n\n■ 오늘 재고는 1대입니다\n\n12월 9일 CRM4U 재고 조회 기준 A6 e-tron 가용 재고는 1대입니다.\n\nA6 e-tron performance S-라인+ — 글레이셔 화이트·블랙 실내, 113,900,000원(개별소비세 5.0% 기준)입니다.\n\n색상과 사양 선택의 폭이 넓지 않은 시기입니다. 원하는 조합이 있으면 생산 배정 일정을 함께 확인하셔야 합니다.\n\n공식 소비자가(5.0%)는 performance S-라인+ 1억 1,390만 원, 3.5% 기준은 1억 1,245만 원입니다.\n\n[IMG 06 — 2열 시트]\n\n■ 12월 내내 이어지는 서초 전시장 시승 이벤트\n\nKCC오토리움 아우디 서초전시장은 2026년 11월 26일 서울특별시 서초구 반포대로 81로 새로 문을 열었습니다.\n\n12월 한 달 동안은 평일·주말 상관없이 시승 이벤트를 진행합니다. 방문 시승하시는 분께 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성된 KCC오토리움 리미티드 선물을 드립니다.\n\n전기차는 20분 시승으로는 부족합니다. 회복 주행과 충전 화면까지 보고 싶으시면 방문 전에 말씀해 주세요. 시간을 넉넉하게 잡아 드리겠습니다.\n\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n\n■ 계약 전에 확인할 것\n\n첫째, 충전 환경입니다. 집, 회사, 자주 가는 곳 중 한 곳은 확보되어야 합니다.\n\n둘째, 하루 주행거리와 장거리 빈도입니다. 위 계산을 내 숫자로 다시 해 보세요.\n\n셋째, 배터리 보증입니다. 8년 또는 160,000km까지 적용됩니다(선도래 기준).\n\n넷째, 케어 프로그램입니다. KCC오토리움은 제휴 금융채널 운용리스 고객에게 Car Care Plus를 2년간 제공하고, 차량 구매 고객에게 잔여 금액을 정산해 돌려드리는 화이트리턴 제도를 운영합니다. 세부 조건은 상담 시 확인하세요.\n\n■ 자주 묻는 질문\n\nQ1. 충전기 없이도 살 수 있나요?\n가능은 하지만 생활이 불편해집니다. 급속 충전소를 주 1~2회 들르는 동선이 자연스러운지 먼저 확인해 보세요.\n\nQ2. 504km면 실제로 얼마나 가나요?\n인증 수치이고, 실제는 속도와 공조, 외기 온도에 따라 달라집니다. 공식 인증값이 도심 541km, 고속 459km이니 이 둘 사이로 보시면 됩니다.\n\nQ3. 겨울에는 많이 줄어드나요?\n줄어듭니다. 실내 히터 사용과 배터리 온도에 따라 차이가 크므로, 겨울 시승이 가능하면 그때 확인하시는 것이 가장 정확합니다.\n\nQ4. 지금 계약하면 언제 받을 수 있나요?\n오늘 기준 가용 1대는 등록 일정을 확인하면 되고, 다른 색·사양은 생산 배정 일정에 따라 달라집니다.\n\n■ 마지막으로\n\nA6 e-tron은 충전만 해결되면 유지비와 주행 감각에서 만족도가 높은 차입니다.\n\n차부터 고르지 마시고, 내 주차 자리와 하루 주행거리를 먼저 적어 보세요. 그 두 줄이 있으면 상담이 훨씬 빨라집니다.\n\n박재범 과장 상담 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차 https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\n[IMG 07 — 12월 방문 시승 리미티드 선물]\n[IMG 08 — 서초 전시장 NEW OPEN]",
-   "source_md": "work/blog-publish-kit-2026-12-09/1209-1730-a6-etron-charge.md"
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n12월에 전기차 상담을 하면 순서가 정해져 있습니다.\n\n주행거리, 충전, 겨울. 이 세 가지를 계산하고 나서야 차 이야기가 나옵니다.\n\nA6 e-tron performance S-line+를 기준으로 하나씩 계산해 보겠습니다.\n\n■ 첫 번째 계산 — 하루에 몇 km를 타는가\n\nA6 e-tron의 인증 기준 주행거리는 504km입니다.\n\n하루 왕복 60km를 타신다면 단순 계산으로 8일에 한 번 충전입니다.\n\n왕복 100km라면 5일에 한 번입니다.\n\n여기서 중요한 것은 이 숫자가 계절과 속도에 따라 달라진다는 점입니다. 겨울에는 난방과 배터리 온도 관리에 전력이 쓰이므로, 인증 수치보다 여유를 두고 계획하셔야 합니다.\n\n계산은 \"며칠에 한 번 충전하는가\"로 하시는 편이 정확합니다.\n\n[IMG 01 — A6 e-tron 전면]\n\n■ 두 번째 계산 — 어디서 충전하는가\n\n집에 충전기가 있으면 계산이 단순해집니다. 밤에 꽂고 아침에 빼면 됩니다.\n\n없으면 달라집니다. 회사, 공용 충전소, 전시장 근처 충전소를 동선에 넣어야 합니다.\n\n아파트라면 관리사무소와 설치 가능 여부를 먼저 확인하십시오. 이 확인이 계약보다 앞서야 합니다.\n\n[IMG 02 — A6 e-tron 측면과 21인치 휠]\n\n[IMG 03 — A6 e-tron 운전석 콕핏]\n\n■ 세 번째 계산 — 겨울에 무엇이 달라지는가\n\n첫째, 출발 전 실내 예열을 하면 그만큼 전력이 나갑니다. 대신 시트와 스티어링 히팅을 함께 쓰면 난방 부담이 줄어듭니다.\n\n둘째, 급가속과 고속 주행이 늘면 소모가 커집니다. 정속 주행이 유리합니다.\n\n셋째, 충전 속도는 배터리 온도에 영향을 받습니다. 추운 날에는 충전 초반이 느립니다.\n\n이 세 가지를 알고 시승하시면 판단이 달라집니다.\n\n[IMG 04 — A6 e-tron 1열 시트]\n\n■ 가격과 트림\n\n차량가는 5.0% 기준 113,900,000원, 3.5% 기준 112,450,000원입니다.\n\n외장은 7색입니다. 미토스 블랙, 글레이셔 화이트, 시암 베이지, 플라즈마 블루, 말펠로 블루, 마그넷 그레이, 데이토나 그레이.\n\n휠은 21인치 Audi Sport 5-암 다이내믹이 기본이고, 5-트윈스포크 블랙 메탈릭으로 바꾸면 160,000원이 추가됩니다.\n\n가상 사이드미러는 2,300,000원 옵션입니다. 선택하면 사이드미러 프로젝션 라이트가 빠집니다.\n\n[IMG 05 — A6 e-tron 2열 시트(2)]\n\n[IMG 06 — A6 e-tron 리어]\n\n■ 12월 재고와 방문 시승\n\n2026년 12월 14일 CRM4U 조회 기준 A6 e-tron performance S-line+는 1대가 잡혀 있고, 그 차는 배정 상태입니다. 가용으로 남은 차는 없습니다.\n\n전기차는 재고가 적습니다. 원하는 색이 있으면 먼저 확인하시는 편이 좋습니다.\n\n2026년 12월에는 평일·주말 관계없이 방문 시승을 받으실 수 있습니다. 시승 후에는 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트로 구성한 리미티드 선물을 드립니다.\n\n■ 마지막으로\n\n전기차는 차를 고르는 일이 아니라 생활을 고르는 일입니다.\n\n숫자 세 개를 먼저 정하시면, 남은 것은 시승뿐입니다.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 07 — KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내]",
+   "source_md": "work/blog-publish-kit-2026-12-14/1214-1730-a6-etron-winter-math.md"
   }
  ],
  "available_dates": [
-  "2026-12-07",
-  "2026-12-08",
-  "2026-12-09",
-  "2026-12-10",
-  "2026-12-11",
-  "2026-12-12"
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20"
  ],
  "is_today": true
 }

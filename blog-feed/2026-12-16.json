@@ -1,0 +1,958 @@
+{
+ "version": 1,
+ "date": "2026-12-16",
+ "generated_at": "2026-12-14T08:49:20+09:00",
+ "blog": {
+  "id": "audi_seocho_kcc",
+  "url": "https://blog.naver.com/audi_seocho_kcc",
+  "write_url": "https://blog.naver.com/audi_seocho_kcc/PostWriteForm.naver?blogId=audi_seocho_kcc"
+ },
+ "place": {
+  "name": "KCC오토리움 아우디 서초전시장",
+  "address": "서울특별시 서초구 반포대로 81 1층",
+  "place_id": "2088559895",
+  "map_url": "https://map.naver.com/p/search/KCC%EC%98%A4%ED%86%A0%EB%A6%AC%EC%9B%80%20%EC%95%84%EC%9A%B0%EB%94%94%20%EC%84%9C%EC%B4%88%EC%A0%84%EC%8B%9C%EC%9E%A5"
+ },
+ "posts": [
+  {
+   "id": "20261216-0900",
+   "date": "2026-12-16",
+   "time": "09:00",
+   "slug": "a6-55-what-3-liter-does",
+   "model": "A6 55",
+   "title": "A6 55 TFSI, 3.0리터가 하는 일",
+   "tags": [
+    "아우디A6",
+    "A655TFSI",
+    "A6콰트로",
+    "3.0TFSI",
+    "아우디세단",
+    "아우디S라인",
+    "아우디시승",
+    "아우디구매가이드",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "수입세단"
+   ],
+   "image_count": 7,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/06.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "06.jpg"
+    },
+    {
+     "n": 7,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/07.jpg",
+     "width": 960,
+     "height": 1200,
+     "source": "07.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "A6 45와 55를 번갈아 타면 처음 5분은 비슷합니다."
+    },
+    {
+     "t": "p",
+     "x": "10분이 지나면 달라집니다. 고속으로 올라설 때, 그리고 내려올 때."
+    },
+    {
+     "t": "p",
+     "x": "3.0리터가 하는 일은 속도를 내는 것이 아니라, 속도를 유지하는 것입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 출발보다 중간이 다릅니다"
+    },
+    {
+     "t": "p",
+     "x": "시내에서 신호 대기 후 출발할 때, 45와 55의 차이는 크지 않습니다."
+    },
+    {
+     "t": "p",
+     "x": "차이가 나는 지점은 80km/h에서 120km/h로 올라갈 때입니다. 55는 여유가 남아 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "이 여유가 실제로 쓰이는 순간은 셋입니다. 고속도로 진입, 앞차 추월, 오르막 합류."
+    },
+    {
+     "t": "p",
+     "x": "콰트로가 구동을 어떻게 나누는지 궁금하시면 꼬꼬차 롱폼 「콰트로는 왜 뒷바퀴를 떼는가」를 보셔도 좋습니다 — https://youtu.be/fEAMJmDQyUI"
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "A6 55 TFSI S-line 전면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 21인치 휠과 승차감"
+    },
+    {
+     "t": "p",
+     "x": "55 TFSI S-line의 기본 휠은 21인치 Audi Sport 멀티스포크 S 블랙 메탈릭(255/35 R21)입니다."
+    },
+    {
+     "t": "p",
+     "x": "35 시리즈 타이어는 단단합니다. 노면의 작은 이음매도 그대로 전달됩니다."
+    },
+    {
+     "t": "p",
+     "x": "대신 차체가 흔들리지 않습니다. 무게가 실린 차가 낮은 타이어로 버티는 느낌입니다."
+    },
+    {
+     "t": "p",
+     "x": "이 조합이 부담스러우신 분은 45 S-line의 20인치와 비교해 보시길 권합니다. 같은 차체, 다른 인상입니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "A6 전면 3/4",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "A6 앞바퀴와 측면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 조수석 화면이 기본이라는 것"
+    },
+    {
+     "t": "p",
+     "x": "55 TFSI S-line은 10.9인치 조수석 디스플레이가 기본입니다. 45 S-line은 옵션입니다."
+    },
+    {
+     "t": "p",
+     "x": "이 차이를 가볍게 보시는 분들이 많은데, 실제로는 실내 인상을 바꿉니다. 대시보드가 화면으로 이어져 보이기 때문입니다."
+    },
+    {
+     "t": "p",
+     "x": "동승자가 화면을 쓰지 않더라도, 실내가 정돈되어 보이는 효과가 있습니다."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "A6 운전석 콕핏",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 실내에서 눈에 띄는 것"
+    },
+    {
+     "t": "p",
+     "x": "S 시트는 퀼팅이 들어가 있습니다. 사진으로 보면 화려하지만, 실제로는 어둡습니다."
+    },
+    {
+     "t": "p",
+     "x": "내장은 GX 블랙 한 가지입니다. 밝은 색을 원하시면 A6에서는 선택지가 없습니다."
+    },
+    {
+     "t": "p",
+     "x": "이 점은 A8 L과 갈리는 부분입니다. A8 L은 내장 4색입니다."
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "A6 S 시트(퀼팅)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 가격과 재고"
+    },
+    {
+     "t": "p",
+     "x": "2026년식 A6 55 TFSI 콰트로 S-line의 차량가는 5.0% 기준 98,900,000원, 3.5% 기준 97,180,000원입니다."
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 14일 CRM4U 조회 기준 가용 재고는 6대입니다. 45 S-line 계열이 63대(가용 55대)인 것과 비교하면 적습니다."
+    },
+    {
+     "t": "p",
+     "x": "색상은 데이토나 그레이 3대, 글레이셔 화이트 3대입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 방문 시승 안내"
+    },
+    {
+     "t": "p",
+     "x": "방문 시승은 2026년 12월 내내, 주말 포함해 진행됩니다."
+    },
+    {
+     "t": "p",
+     "x": "시승을 마치면 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트로 된 KCC오토리움 리미티드 선물을 챙겨 드립니다."
+    },
+    {
+     "t": "p",
+     "x": "45와 55를 이어서 타 보시면 차이가 가장 분명해집니다. 시승차 보유 여부는 방문 전에 전화로 확인해 드립니다."
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "A6 10.9인치 조수석 디스플레이",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/06.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "55는 빠른 차가 아니라, 빠를 때 편한 차입니다."
+    },
+    {
+     "t": "p",
+     "x": "이 문장이 와닿는다면 55, 아니라면 45로 충분합니다."
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    },
+    {
+     "t": "img",
+     "n": 7,
+     "caption": "KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/0900-a6-55-what-3-liter-does/thumb/07.jpg",
+     "width": 960,
+     "height": 1200
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\nA6 45와 55를 번갈아 타면 처음 5분은 비슷합니다.\n\n10분이 지나면 달라집니다. 고속으로 올라설 때, 그리고 내려올 때.\n\n3.0리터가 하는 일은 속도를 내는 것이 아니라, 속도를 유지하는 것입니다.\n\n■ 출발보다 중간이 다릅니다\n\n시내에서 신호 대기 후 출발할 때, 45와 55의 차이는 크지 않습니다.\n\n차이가 나는 지점은 80km/h에서 120km/h로 올라갈 때입니다. 55는 여유가 남아 있습니다.\n\n이 여유가 실제로 쓰이는 순간은 셋입니다. 고속도로 진입, 앞차 추월, 오르막 합류.\n\n콰트로가 구동을 어떻게 나누는지 궁금하시면 꼬꼬차 롱폼 「콰트로는 왜 뒷바퀴를 떼는가」를 보셔도 좋습니다 — https://youtu.be/fEAMJmDQyUI\n\n[IMG 01 — A6 55 TFSI S-line 전면]\n\n■ 21인치 휠과 승차감\n\n55 TFSI S-line의 기본 휠은 21인치 Audi Sport 멀티스포크 S 블랙 메탈릭(255/35 R21)입니다.\n\n35 시리즈 타이어는 단단합니다. 노면의 작은 이음매도 그대로 전달됩니다.\n\n대신 차체가 흔들리지 않습니다. 무게가 실린 차가 낮은 타이어로 버티는 느낌입니다.\n\n이 조합이 부담스러우신 분은 45 S-line의 20인치와 비교해 보시길 권합니다. 같은 차체, 다른 인상입니다.\n\n[IMG 02 — A6 전면 3/4]\n\n[IMG 03 — A6 앞바퀴와 측면]\n\n■ 조수석 화면이 기본이라는 것\n\n55 TFSI S-line은 10.9인치 조수석 디스플레이가 기본입니다. 45 S-line은 옵션입니다.\n\n이 차이를 가볍게 보시는 분들이 많은데, 실제로는 실내 인상을 바꿉니다. 대시보드가 화면으로 이어져 보이기 때문입니다.\n\n동승자가 화면을 쓰지 않더라도, 실내가 정돈되어 보이는 효과가 있습니다.\n\n[IMG 04 — A6 운전석 콕핏]\n\n■ 실내에서 눈에 띄는 것\n\nS 시트는 퀼팅이 들어가 있습니다. 사진으로 보면 화려하지만, 실제로는 어둡습니다.\n\n내장은 GX 블랙 한 가지입니다. 밝은 색을 원하시면 A6에서는 선택지가 없습니다.\n\n이 점은 A8 L과 갈리는 부분입니다. A8 L은 내장 4색입니다.\n\n[IMG 05 — A6 S 시트(퀼팅)]\n\n■ 가격과 재고\n\n2026년식 A6 55 TFSI 콰트로 S-line의 차량가는 5.0% 기준 98,900,000원, 3.5% 기준 97,180,000원입니다.\n\n2026년 12월 14일 CRM4U 조회 기준 가용 재고는 6대입니다. 45 S-line 계열이 63대(가용 55대)인 것과 비교하면 적습니다.\n\n색상은 데이토나 그레이 3대, 글레이셔 화이트 3대입니다.\n\n■ 12월 방문 시승 안내\n\n방문 시승은 2026년 12월 내내, 주말 포함해 진행됩니다.\n\n시승을 마치면 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트로 된 KCC오토리움 리미티드 선물을 챙겨 드립니다.\n\n45와 55를 이어서 타 보시면 차이가 가장 분명해집니다. 시승차 보유 여부는 방문 전에 전화로 확인해 드립니다.\n\n[IMG 06 — A6 10.9인치 조수석 디스플레이]\n\n■ 마지막으로\n\n55는 빠른 차가 아니라, 빠를 때 편한 차입니다.\n\n이 문장이 와닿는다면 55, 아니라면 45로 충분합니다.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 07 — KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내]",
+   "source_md": "work/blog-publish-kit-2026-12-16/1216-0900-a6-55-what-3-liter-does.md"
+  },
+  {
+   "id": "20261216-1330",
+   "date": "2026-12-16",
+   "time": "13:30",
+   "slug": "q3-sportback-roof-cost",
+   "model": "Q3",
+   "title": "Q3 스포트백, 지붕을 깎은 대가",
+   "tags": [
+    "아우디Q3스포트백",
+    "Q3스포트백",
+    "아우디SUV",
+    "쿠페SUV",
+    "Q3콰트로",
+    "아우디실내",
+    "아우디구매가이드",
+    "아우디시승",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "수입SUV"
+   ],
+   "image_count": 7,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/06.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "06.jpg"
+    },
+    {
+     "n": 7,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/07.jpg",
+     "width": 1200,
+     "height": 986,
+     "source": "07.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "Q3와 Q3 스포트백은 앞문까지 같습니다."
+    },
+    {
+     "t": "p",
+     "x": "B필러를 지나면서 갈라집니다. 지붕이 내려앉고, 뒷유리가 눕습니다."
+    },
+    {
+     "t": "p",
+     "x": "그 대가로 무엇을 내주는지가 이 차를 고르는 기준입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 서서 보면 각이 다릅니다"
+    },
+    {
+     "t": "p",
+     "x": "Q3 스포트백은 지붕이 뒤로 갈수록 빠르게 떨어집니다. 그래서 뒤에서 보면 차가 낮아 보입니다."
+    },
+    {
+     "t": "p",
+     "x": "전고가 낮아진 만큼 뒷유리가 눕습니다. 이 각도가 이 차의 인상을 결정합니다."
+    },
+    {
+     "t": "p",
+     "x": "주차장에서 뒤통수를 보고 한 번 더 돌아보게 되는 차입니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "Q3 스포트백 전면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 뒷자리에 앉으면 머리부터"
+    },
+    {
+     "t": "p",
+     "x": "2열에 앉으면 천장이 먼저 눈에 들어옵니다. Q3보다 여유가 적습니다."
+    },
+    {
+     "t": "p",
+     "x": "키 175cm 기준으로 머리와 천장 사이에 손가락 두 마디 정도 남습니다. 키가 큰 분은 걸릴 수 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "대신 다리 공간은 Q3와 같습니다. 발을 넣는 깊이도 같습니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "Q3 스포트백 측후면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "Q3 스포트백 운전석 콕핏",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 트렁크는 높이가 아니라 입구"
+    },
+    {
+     "t": "p",
+     "x": "스포트백의 트렁크는 입구가 낮습니다. 무거운 짐을 들어 올리는 높이가 낮아 유리합니다."
+    },
+    {
+     "t": "p",
+     "x": "높이는 Q3보다 조금 낮습니다. 캐리어를 세워 넣으면 윗부분이 걸립니다."
+    },
+    {
+     "t": "p",
+     "x": "루프레일이 없다는 점도 기억하십시오. 루프박스를 올릴 계획이라면 이 차는 맞지 않습니다."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "Q3 스포트백 1열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 앞자리는 그대로 좋습니다"
+    },
+    {
+     "t": "p",
+     "x": "운전석은 Q3와 같습니다. 12.3인치 계기판과 센터 디스플레이의 각도, 스티어링 휠의 두께도 같습니다."
+    },
+    {
+     "t": "p",
+     "x": "1열 시트는 S-line 기준으로 허리와 어깨를 잡아 줍니다. 시내에서는 조금 단단하게 느껴질 수 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "19인치 휠이 기본이고, 옵션 42T를 선택하면 5-암 다이내믹 실크 매트 그레이로 무상 교체됩니다."
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "Q3 스포트백 2열",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 가격과 재고"
+    },
+    {
+     "t": "p",
+     "x": "2026년식 Q3 스포트백 TFSI 콰트로 S-line의 차량가는 5.0% 기준 68,900,000원, 3.5% 기준 67,670,000원입니다."
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 14일 CRM4U 조회 기준 Q3 스포트백 S-line 42T는 가용 3대입니다. 미토스 블랙 2대, 글레이셔 화이트 1대입니다."
+    },
+    {
+     "t": "p",
+     "x": "Q3 SUV와 비교하면 차량가가 약 400만 원 높습니다. 그 차액은 지붕의 형태와 19인치 휠에 쓰입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 방문 시승 안내"
+    },
+    {
+     "t": "p",
+     "x": "12월 한 달(2026년 12월)은 평일·주말 구분 없이 방문 시승이 가능합니다."
+    },
+    {
+     "t": "p",
+     "x": "시승하고 돌아가실 때 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트를 드립니다."
+    },
+    {
+     "t": "p",
+     "x": "스포트백은 뒷자리를 직접 앉아 보셔야 합니다. 시승 때 뒷문부터 열어 보시길 권합니다."
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "Q3 스포트백 2열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/06.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "지붕을 깎으면 생기는 것은 각도이고, 잃는 것은 머리 위 공간입니다."
+    },
+    {
+     "t": "p",
+     "x": "뒷자리에 누가 타는지로 결정하십시오."
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    },
+    {
+     "t": "img",
+     "n": 7,
+     "caption": "12월 방문 시승 리미티드 선물(2027 F1 캘린더·미니피규어·볼펜 세트)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1330-q3-sportback-roof-cost/thumb/07.jpg",
+     "width": 1200,
+     "height": 986
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\nQ3와 Q3 스포트백은 앞문까지 같습니다.\n\nB필러를 지나면서 갈라집니다. 지붕이 내려앉고, 뒷유리가 눕습니다.\n\n그 대가로 무엇을 내주는지가 이 차를 고르는 기준입니다.\n\n■ 서서 보면 각이 다릅니다\n\nQ3 스포트백은 지붕이 뒤로 갈수록 빠르게 떨어집니다. 그래서 뒤에서 보면 차가 낮아 보입니다.\n\n전고가 낮아진 만큼 뒷유리가 눕습니다. 이 각도가 이 차의 인상을 결정합니다.\n\n주차장에서 뒤통수를 보고 한 번 더 돌아보게 되는 차입니다.\n\n[IMG 01 — Q3 스포트백 전면]\n\n■ 뒷자리에 앉으면 머리부터\n\n2열에 앉으면 천장이 먼저 눈에 들어옵니다. Q3보다 여유가 적습니다.\n\n키 175cm 기준으로 머리와 천장 사이에 손가락 두 마디 정도 남습니다. 키가 큰 분은 걸릴 수 있습니다.\n\n대신 다리 공간은 Q3와 같습니다. 발을 넣는 깊이도 같습니다.\n\n[IMG 02 — Q3 스포트백 측후면]\n\n[IMG 03 — Q3 스포트백 운전석 콕핏]\n\n■ 트렁크는 높이가 아니라 입구\n\n스포트백의 트렁크는 입구가 낮습니다. 무거운 짐을 들어 올리는 높이가 낮아 유리합니다.\n\n높이는 Q3보다 조금 낮습니다. 캐리어를 세워 넣으면 윗부분이 걸립니다.\n\n루프레일이 없다는 점도 기억하십시오. 루프박스를 올릴 계획이라면 이 차는 맞지 않습니다.\n\n[IMG 04 — Q3 스포트백 1열 시트]\n\n■ 앞자리는 그대로 좋습니다\n\n운전석은 Q3와 같습니다. 12.3인치 계기판과 센터 디스플레이의 각도, 스티어링 휠의 두께도 같습니다.\n\n1열 시트는 S-line 기준으로 허리와 어깨를 잡아 줍니다. 시내에서는 조금 단단하게 느껴질 수 있습니다.\n\n19인치 휠이 기본이고, 옵션 42T를 선택하면 5-암 다이내믹 실크 매트 그레이로 무상 교체됩니다.\n\n[IMG 05 — Q3 스포트백 2열]\n\n■ 가격과 재고\n\n2026년식 Q3 스포트백 TFSI 콰트로 S-line의 차량가는 5.0% 기준 68,900,000원, 3.5% 기준 67,670,000원입니다.\n\n2026년 12월 14일 CRM4U 조회 기준 Q3 스포트백 S-line 42T는 가용 3대입니다. 미토스 블랙 2대, 글레이셔 화이트 1대입니다.\n\nQ3 SUV와 비교하면 차량가가 약 400만 원 높습니다. 그 차액은 지붕의 형태와 19인치 휠에 쓰입니다.\n\n■ 12월 방문 시승 안내\n\n12월 한 달(2026년 12월)은 평일·주말 구분 없이 방문 시승이 가능합니다.\n\n시승하고 돌아가실 때 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트를 드립니다.\n\n스포트백은 뒷자리를 직접 앉아 보셔야 합니다. 시승 때 뒷문부터 열어 보시길 권합니다.\n\n[IMG 06 — Q3 스포트백 2열 시트]\n\n■ 마지막으로\n\n지붕을 깎으면 생기는 것은 각도이고, 잃는 것은 머리 위 공간입니다.\n\n뒷자리에 누가 타는지로 결정하십시오.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 07 — 12월 방문 시승 리미티드 선물(2027 F1 캘린더·미니피규어·볼펜 세트)]",
+   "source_md": "work/blog-publish-kit-2026-12-16/1216-1330-q3-sportback-roof-cost.md"
+  },
+  {
+   "id": "20261216-1730",
+   "date": "2026-12-16",
+   "time": "17:30",
+   "slug": "q8-50tdi-diesel-valid",
+   "model": "Q8 50",
+   "title": "Q8 50 TDI, 디젤은 아직 합리적인가",
+   "tags": [
+    "아우디Q8",
+    "Q850TDI",
+    "Q8디젤",
+    "아우디SUV",
+    "대형SUV",
+    "디젤SUV",
+    "아우디구매가이드",
+    "아우디시승",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "수입SUV"
+   ],
+   "image_count": 7,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/06.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "06.jpg"
+    },
+    {
+     "n": 7,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/07.jpg",
+     "width": 960,
+     "height": 1200,
+     "source": "07.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "\"요즘 디젤은 아닌가요.\""
+    },
+    {
+     "t": "p",
+     "x": "Q8 상담에서 자주 듣는 말입니다. 결론부터 말하면, 용도에 따라 다릅니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 왜 디젤이 밀려났다고 느끼는가"
+    },
+    {
+     "t": "p",
+     "x": "첫째, 승용 디젤 신차가 줄었습니다. 선택지가 적으니 자연히 이야기도 줄었습니다."
+    },
+    {
+     "t": "p",
+     "x": "둘째, 환경 규제 뉴스가 많습니다. 다만 이는 신차 구매 판단과 다른 층위의 이야기입니다."
+    },
+    {
+     "t": "p",
+     "x": "셋째, 정비 항목이 다르다는 막연한 불안입니다. 실제로는 관리 주기가 정해져 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "이 세 가지가 \"디젤은 안 된다\"는 인상을 만듭니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "Q8 전면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 그래서 Q8 50 TDI는 어떤 차인가"
+    },
+    {
+     "t": "p",
+     "x": "Q8 50 TDI 콰트로 Premium의 차량가는 5.0% 기준 129,500,000원, 3.5% 기준 127,620,000원입니다."
+    },
+    {
+     "t": "p",
+     "x": "22인치 Audi Sport 5-트윈스포크 모듈 매트 텍스처 그레이 휠이 기본입니다."
+    },
+    {
+     "t": "p",
+     "x": "내장은 EI 블랙, OQ 로터 그레이 두 가지입니다. 외장은 9색이고, 아스카리 블루와 사키르 골드는 Special Order로 1,080,000원이 붙습니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "Q8 전면 3/4",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "Q8 측면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 디젤이 유리한 경우"
+    },
+    {
+     "t": "p",
+     "x": "장거리를 자주 달린다면 여전히 유리합니다."
+    },
+    {
+     "t": "p",
+     "x": "고속에서 낮은 회전으로 긴 거리를 갑니다. 주유 간격이 길어지고, 장거리 피로도가 낮아집니다."
+    },
+    {
+     "t": "p",
+     "x": "지방 출장이 잦거나, 가족과 여행을 자주 다니는 집이라면 이 장점이 매일 쓰입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 디젤이 불리한 경우"
+    },
+    {
+     "t": "p",
+     "x": "시내 단거리 위주라면 불리합니다."
+    },
+    {
+     "t": "p",
+     "x": "짧은 거리를 반복하면 배터리와 배기가스 정화 장치가 충분히 데워지지 않습니다. 이때는 관리가 더 필요합니다."
+    },
+    {
+     "t": "p",
+     "x": "하루 왕복 20km 이내라면 가솔린 Q8 55 TFSI가 더 맞습니다."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "Q8 리어",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 재고는 적습니다"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 14일 CRM4U 조회 기준 Q8 50 TDI Premium은 1대, Q8 55 TFSI Premium은 3대로 확인되었습니다."
+    },
+    {
+     "t": "p",
+     "x": "두 트림을 합쳐 4대입니다. 대형 SUV는 재고가 적은 편이라, 원하는 색이 있으면 먼저 확인하십시오."
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 방문 시승 안내"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장은 2026년 12월 평일·주말 상관없이 한 달간 방문 시승을 진행합니다."
+    },
+    {
+     "t": "p",
+     "x": "시승을 마치면 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트로 된 KCC오토리움 리미티드 선물을 챙겨 드립니다."
+    },
+    {
+     "t": "p",
+     "x": "디젤과 가솔린은 출발할 때 소리가 다릅니다. 시승차 두 대를 이어서 타 보시길 권합니다."
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "Q8 리어 3/4",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "Q8 후측면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/06.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "디젤은 좋고 나쁨의 문제가 아니라, 하루에 몇 km를 타는지의 문제입니다."
+    },
+    {
+     "t": "p",
+     "x": "주행 거리를 먼저 세어 보십시오. 답이 나옵니다."
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    },
+    {
+     "t": "img",
+     "n": 7,
+     "caption": "KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-16/1730-q8-50tdi-diesel-valid/thumb/07.jpg",
+     "width": 960,
+     "height": 1200
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n\"요즘 디젤은 아닌가요.\"\n\nQ8 상담에서 자주 듣는 말입니다. 결론부터 말하면, 용도에 따라 다릅니다.\n\n■ 왜 디젤이 밀려났다고 느끼는가\n\n첫째, 승용 디젤 신차가 줄었습니다. 선택지가 적으니 자연히 이야기도 줄었습니다.\n\n둘째, 환경 규제 뉴스가 많습니다. 다만 이는 신차 구매 판단과 다른 층위의 이야기입니다.\n\n셋째, 정비 항목이 다르다는 막연한 불안입니다. 실제로는 관리 주기가 정해져 있습니다.\n\n이 세 가지가 \"디젤은 안 된다\"는 인상을 만듭니다.\n\n[IMG 01 — Q8 전면]\n\n■ 그래서 Q8 50 TDI는 어떤 차인가\n\nQ8 50 TDI 콰트로 Premium의 차량가는 5.0% 기준 129,500,000원, 3.5% 기준 127,620,000원입니다.\n\n22인치 Audi Sport 5-트윈스포크 모듈 매트 텍스처 그레이 휠이 기본입니다.\n\n내장은 EI 블랙, OQ 로터 그레이 두 가지입니다. 외장은 9색이고, 아스카리 블루와 사키르 골드는 Special Order로 1,080,000원이 붙습니다.\n\n[IMG 02 — Q8 전면 3/4]\n\n[IMG 03 — Q8 측면]\n\n■ 디젤이 유리한 경우\n\n장거리를 자주 달린다면 여전히 유리합니다.\n\n고속에서 낮은 회전으로 긴 거리를 갑니다. 주유 간격이 길어지고, 장거리 피로도가 낮아집니다.\n\n지방 출장이 잦거나, 가족과 여행을 자주 다니는 집이라면 이 장점이 매일 쓰입니다.\n\n■ 디젤이 불리한 경우\n\n시내 단거리 위주라면 불리합니다.\n\n짧은 거리를 반복하면 배터리와 배기가스 정화 장치가 충분히 데워지지 않습니다. 이때는 관리가 더 필요합니다.\n\n하루 왕복 20km 이내라면 가솔린 Q8 55 TFSI가 더 맞습니다.\n\n[IMG 04 — Q8 리어]\n\n■ 재고는 적습니다\n\n2026년 12월 14일 CRM4U 조회 기준 Q8 50 TDI Premium은 1대, Q8 55 TFSI Premium은 3대로 확인되었습니다.\n\n두 트림을 합쳐 4대입니다. 대형 SUV는 재고가 적은 편이라, 원하는 색이 있으면 먼저 확인하십시오.\n\n■ 12월 방문 시승 안내\n\nKCC오토리움 아우디 서초전시장은 2026년 12월 평일·주말 상관없이 한 달간 방문 시승을 진행합니다.\n\n시승을 마치면 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트로 된 KCC오토리움 리미티드 선물을 챙겨 드립니다.\n\n디젤과 가솔린은 출발할 때 소리가 다릅니다. 시승차 두 대를 이어서 타 보시길 권합니다.\n\n[IMG 05 — Q8 리어 3/4]\n\n[IMG 06 — Q8 후측면]\n\n■ 마지막으로\n\n디젤은 좋고 나쁨의 문제가 아니라, 하루에 몇 km를 타는지의 문제입니다.\n\n주행 거리를 먼저 세어 보십시오. 답이 나옵니다.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 07 — KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내]",
+   "source_md": "work/blog-publish-kit-2026-12-16/1216-1730-q8-50tdi-diesel-valid.md"
+  }
+ ],
+ "available_dates": [
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20"
+ ]
+}

@@ -1,0 +1,933 @@
+{
+ "version": 1,
+ "date": "2026-12-20",
+ "generated_at": "2026-12-14T08:49:20+09:00",
+ "blog": {
+  "id": "audi_seocho_kcc",
+  "url": "https://blog.naver.com/audi_seocho_kcc",
+  "write_url": "https://blog.naver.com/audi_seocho_kcc/PostWriteForm.naver?blogId=audi_seocho_kcc"
+ },
+ "place": {
+  "name": "KCC오토리움 아우디 서초전시장",
+  "address": "서울특별시 서초구 반포대로 81 1층",
+  "place_id": "2088559895",
+  "map_url": "https://map.naver.com/p/search/KCC%EC%98%A4%ED%86%A0%EB%A6%AC%EC%9B%80%20%EC%95%84%EC%9A%B0%EB%94%94%20%EC%84%9C%EC%B4%88%EC%A0%84%EC%8B%9C%EC%9E%A5"
+ },
+ "posts": [
+  {
+   "id": "20261220-0900",
+   "date": "2026-12-20",
+   "time": "09:00",
+   "slug": "q5-weekend-see-three",
+   "model": "Q5",
+   "title": "주말 시승, Q5에서 볼 세 곳",
+   "tags": [
+    "아우디Q5",
+    "Q540TFSI",
+    "Q5S라인",
+    "아우디SUV",
+    "중형SUV",
+    "아우디시승",
+    "주말시승",
+    "아우디구매가이드",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "수입SUV"
+   ],
+   "image_count": 6,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/06.jpg",
+     "width": 960,
+     "height": 1200,
+     "source": "06.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "이번 주말에 Q5를 타러 오신다면, 이 세 곳만 보십시오."
+    },
+    {
+     "t": "p",
+     "x": "차 전체를 다 기억할 필요는 없습니다. 기억에 남는 건 세 곳입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 먼저 뒤에서 5분"
+    },
+    {
+     "t": "p",
+     "x": "시승차에 오르기 전에 뒤로 돌아가 보십시오."
+    },
+    {
+     "t": "p",
+     "x": "Q5의 리어는 테일램프가 가로로 길게 이어집니다. OLED 테일라이트 옵션을 넣으면 점등 패턴이 달라집니다. 5.0% 기준 2,720,000원입니다."
+    },
+    {
+     "t": "p",
+     "x": "트렁크 문을 열고 높이를 보십시오. 바닥이 낮아 무거운 짐을 올리기 편합니다. 이 높이가 매일 쓰이는 부분입니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "Q5 리어",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "Q5 후측면과 OLED 테일램프",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 그다음 운전석에서 10분"
+    },
+    {
+     "t": "p",
+     "x": "앉자마자 할 일은 하나입니다. 시트를 가장 낮게 내려 보십시오."
+    },
+    {
+     "t": "p",
+     "x": "Q5는 시트를 낮춰도 시야가 남습니다. SUV인데도 세단에 가까운 자세가 나옵니다."
+    },
+    {
+     "t": "p",
+     "x": "파노라믹 디스플레이는 운전자 쪽으로 살짝 기울어 있습니다. 손이 닿는 거리를 확인하십시오."
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "Q5 운전석 콕핏(파노라믹 디스플레이)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로 뒷자리에서 5분"
+    },
+    {
+     "t": "p",
+     "x": "시승이 끝나기 전에 뒷자리에 앉아 보십시오."
+    },
+    {
+     "t": "p",
+     "x": "2열은 등받이 각도가 두 단계로 조절됩니다. 이걸 모르고 내리시는 분이 많습니다."
+    },
+    {
+     "t": "p",
+     "x": "무릎 공간과 머리 공간을 확인하고, 문을 닫았을 때 답답한지 보십시오. 창문 높이가 이 차의 유일한 약점입니다."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "Q5 2열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "Q5 트렁크",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 시승 후 5분"
+    },
+    {
+     "t": "p",
+     "x": "차에서 내리면 바로 세 가지를 적으십시오."
+    },
+    {
+     "t": "p",
+     "x": "앉기 편했는지, 조용했는지, 주차가 쉬웠는지."
+    },
+    {
+     "t": "p",
+     "x": "특히 주차는 시승 코스에서 확인하기 어렵습니다. 전시장 주차장에서 한 번 후진 주차를 해보시길 권합니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 재고와 시승 안내"
+    },
+    {
+     "t": "p",
+     "x": "Q5 40 TFSI 콰트로 S-line의 차량가는 5.0% 기준 77,900,000원입니다. 20인치 Audi Sport 휠이 기본입니다."
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 14일 CRM4U 조회 기준 Q5 계열 가용은 5대입니다. Advanced HEAD-UP 2대, Sportback Advanced HEAD-UP 1대, Sportback S-line 21인치 2대입니다."
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월에는 평일·주말 관계없이 방문 시승을 받으실 수 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "시승하고 돌아가실 때 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트를 드립니다."
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/0900-q5-weekend-see-three/thumb/06.jpg",
+     "width": 960,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "시승은 많이 보는 것이 아니라, 정확히 세 번 보는 것입니다."
+    },
+    {
+     "t": "p",
+     "x": "뒤에서 5분, 앞에서 10분, 뒷자리에서 5분. 이렇게 30분입니다."
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n이번 주말에 Q5를 타러 오신다면, 이 세 곳만 보십시오.\n\n차 전체를 다 기억할 필요는 없습니다. 기억에 남는 건 세 곳입니다.\n\n■ 먼저 뒤에서 5분\n\n시승차에 오르기 전에 뒤로 돌아가 보십시오.\n\nQ5의 리어는 테일램프가 가로로 길게 이어집니다. OLED 테일라이트 옵션을 넣으면 점등 패턴이 달라집니다. 5.0% 기준 2,720,000원입니다.\n\n트렁크 문을 열고 높이를 보십시오. 바닥이 낮아 무거운 짐을 올리기 편합니다. 이 높이가 매일 쓰이는 부분입니다.\n\n[IMG 01 — Q5 리어]\n\n[IMG 02 — Q5 후측면과 OLED 테일램프]\n\n■ 그다음 운전석에서 10분\n\n앉자마자 할 일은 하나입니다. 시트를 가장 낮게 내려 보십시오.\n\nQ5는 시트를 낮춰도 시야가 남습니다. SUV인데도 세단에 가까운 자세가 나옵니다.\n\n파노라믹 디스플레이는 운전자 쪽으로 살짝 기울어 있습니다. 손이 닿는 거리를 확인하십시오.\n\n[IMG 03 — Q5 운전석 콕핏(파노라믹 디스플레이)]\n\n■ 마지막으로 뒷자리에서 5분\n\n시승이 끝나기 전에 뒷자리에 앉아 보십시오.\n\n2열은 등받이 각도가 두 단계로 조절됩니다. 이걸 모르고 내리시는 분이 많습니다.\n\n무릎 공간과 머리 공간을 확인하고, 문을 닫았을 때 답답한지 보십시오. 창문 높이가 이 차의 유일한 약점입니다.\n\n[IMG 04 — Q5 2열 시트]\n\n[IMG 05 — Q5 트렁크]\n\n■ 시승 후 5분\n\n차에서 내리면 바로 세 가지를 적으십시오.\n\n앉기 편했는지, 조용했는지, 주차가 쉬웠는지.\n\n특히 주차는 시승 코스에서 확인하기 어렵습니다. 전시장 주차장에서 한 번 후진 주차를 해보시길 권합니다.\n\n■ 12월 재고와 시승 안내\n\nQ5 40 TFSI 콰트로 S-line의 차량가는 5.0% 기준 77,900,000원입니다. 20인치 Audi Sport 휠이 기본입니다.\n\n2026년 12월 14일 CRM4U 조회 기준 Q5 계열 가용은 5대입니다. Advanced HEAD-UP 2대, Sportback Advanced HEAD-UP 1대, Sportback S-line 21인치 2대입니다.\n\n2026년 12월에는 평일·주말 관계없이 방문 시승을 받으실 수 있습니다.\n\n시승하고 돌아가실 때 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트를 드립니다.\n\n[IMG 06 — KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내]\n\n■ 마지막으로\n\n시승은 많이 보는 것이 아니라, 정확히 세 번 보는 것입니다.\n\n뒤에서 5분, 앞에서 10분, 뒷자리에서 5분. 이렇게 30분입니다.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층",
+   "source_md": "work/blog-publish-kit-2026-12-20/1220-0900-q5-weekend-see-three.md"
+  },
+  {
+   "id": "20261220-1330",
+   "date": "2026-12-20",
+   "time": "13:30",
+   "slug": "a5-instead-of-a6",
+   "model": "A5",
+   "title": "A5를 A6 대신 고르는 사람들",
+   "tags": [
+    "아우디A5",
+    "아우디A6",
+    "A540TFSI",
+    "A640TFSI",
+    "아우디세단",
+    "세단비교",
+    "아우디구매가이드",
+    "아우디시승",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "수입세단"
+   ],
+   "image_count": 8,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/06.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "06.jpg"
+    },
+    {
+     "n": 7,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/07.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "07.jpg"
+    },
+    {
+     "n": 8,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/08.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/08.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "08.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "가격은 A5가 조금 낮습니다."
+    },
+    {
+     "t": "p",
+     "x": "A5 40 TFSI S-line 65,900,000원, A6 40 TFSI Advanced 68,800,000원. 차액 290만 원입니다."
+    },
+    {
+     "t": "p",
+     "x": "그런데 A5를 고르는 이유는 가격이 아닙니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 이유 하나 — 앉는 높이"
+    },
+    {
+     "t": "p",
+     "x": "A5는 낮습니다. 문을 열고 앉을 때 허리를 더 숙여야 합니다."
+    },
+    {
+     "t": "p",
+     "x": "이 낮은 자세를 좋아하는 분이 있습니다. 차와 몸이 가깝게 느껴진다고 표현합니다."
+    },
+    {
+     "t": "p",
+     "x": "A6는 반대로 시야가 높습니다. 장거리에서 편합니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "A5 전면 3/4",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 이유 둘 — 뒷모습"
+    },
+    {
+     "t": "p",
+     "x": "A5의 리어는 라이트바가 한 줄로 이어집니다. 트렁크 위에 작은 스포일러가 얹혀 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "A6의 리어는 더 각이 잡혀 있습니다. 두 차를 나란히 세우면 성격이 다르게 보입니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "A5 리어 라이트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "A5 운전석 콕핏",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 이유 셋 — 실내의 방향"
+    },
+    {
+     "t": "p",
+     "x": "A5의 실내는 운전자 쪽으로 기울어 있습니다. 센터 콘솔이 운전자를 향합니다."
+    },
+    {
+     "t": "p",
+     "x": "A6는 좌우가 대칭입니다. 동승자와 같은 무게로 설계된 느낌입니다."
+    },
+    {
+     "t": "p",
+     "x": "혼자 타는 시간이 길다면 A5, 가족과 함께라면 A6 쪽입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 이유 넷 — 2열"
+    },
+    {
+     "t": "p",
+     "x": "A5 2열은 쿠션이 낮고 등받이가 섭니다. 성인 두 명은 충분하지만 장거리는 불리합니다."
+    },
+    {
+     "t": "p",
+     "x": "A6 2열은 각도가 편안합니다. 대신 차체가 커서 주차가 어렵습니다."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "A5 1열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 이유 다섯 — 예산의 쓰임"
+    },
+    {
+     "t": "p",
+     "x": "290만 원 차이를 어떻게 쓰느냐의 문제입니다."
+    },
+    {
+     "t": "p",
+     "x": "A5를 고르면 그 돈으로 옵션을 넣거나 남길 수 있습니다. A6를 고르면 공간과 뒷자리를 삽니다."
+    },
+    {
+     "t": "p",
+     "x": "정답은 없습니다. 다만 무엇을 사는지 알고 사야 합니다."
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "A5 2열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "공통점도 짚어야 합니다."
+    },
+    {
+     "t": "p",
+     "x": "엔진은 2.0리터 가솔린 터보로 같습니다. 7단 S 트로닉도 같습니다."
+    },
+    {
+     "t": "p",
+     "x": "안전 장비와 디스플레이 구성도 크게 다르지 않습니다."
+    },
+    {
+     "t": "p",
+     "x": "즉 이 결정은 성능이 아니라 자세와 공간에서 갈립니다."
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "A6 전면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/06.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 재고"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 14일 CRM4U 조회 기준 A5 40 TFSI는 가용 2대, A6 40 TFSI Advanced 계열은 가용 11대입니다."
+    },
+    {
+     "t": "p",
+     "x": "선택지가 A6 쪽에 많습니다. A5를 원하시면 색상 확인이 먼저입니다."
+    },
+    {
+     "t": "img",
+     "n": 7,
+     "caption": "A6 1열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/07.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 방문 시승 안내"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 한 달, 평일과 주말 구분 없이 서초 전시장에서 방문 시승을 진행합니다."
+    },
+    {
+     "t": "p",
+     "x": "시승 후에는 2027 Revolut F1 TEAM 캘린더·미니피규어·볼펜 세트로 구성한 리미티드 선물이 준비되어 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "두 차를 같은 날 타 보십시오. 앉는 순간에 답이 나옵니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "A5는 감각을 사는 차, A6는 여유를 사는 차입니다."
+    },
+    {
+     "t": "p",
+     "x": "290만 원은 그 차이의 값입니다."
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    },
+    {
+     "t": "img",
+     "n": 8,
+     "caption": "A6 2열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/08.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1330-a5-instead-of-a6/thumb/08.jpg",
+     "width": 900,
+     "height": 1200
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n가격은 A5가 조금 낮습니다.\n\nA5 40 TFSI S-line 65,900,000원, A6 40 TFSI Advanced 68,800,000원. 차액 290만 원입니다.\n\n그런데 A5를 고르는 이유는 가격이 아닙니다.\n\n■ 이유 하나 — 앉는 높이\n\nA5는 낮습니다. 문을 열고 앉을 때 허리를 더 숙여야 합니다.\n\n이 낮은 자세를 좋아하는 분이 있습니다. 차와 몸이 가깝게 느껴진다고 표현합니다.\n\nA6는 반대로 시야가 높습니다. 장거리에서 편합니다.\n\n[IMG 01 — A5 전면 3/4]\n\n■ 이유 둘 — 뒷모습\n\nA5의 리어는 라이트바가 한 줄로 이어집니다. 트렁크 위에 작은 스포일러가 얹혀 있습니다.\n\nA6의 리어는 더 각이 잡혀 있습니다. 두 차를 나란히 세우면 성격이 다르게 보입니다.\n\n[IMG 02 — A5 리어 라이트]\n\n[IMG 03 — A5 운전석 콕핏]\n\n■ 이유 셋 — 실내의 방향\n\nA5의 실내는 운전자 쪽으로 기울어 있습니다. 센터 콘솔이 운전자를 향합니다.\n\nA6는 좌우가 대칭입니다. 동승자와 같은 무게로 설계된 느낌입니다.\n\n혼자 타는 시간이 길다면 A5, 가족과 함께라면 A6 쪽입니다.\n\n■ 이유 넷 — 2열\n\nA5 2열은 쿠션이 낮고 등받이가 섭니다. 성인 두 명은 충분하지만 장거리는 불리합니다.\n\nA6 2열은 각도가 편안합니다. 대신 차체가 커서 주차가 어렵습니다.\n\n[IMG 04 — A5 1열 시트]\n\n■ 이유 다섯 — 예산의 쓰임\n\n290만 원 차이를 어떻게 쓰느냐의 문제입니다.\n\nA5를 고르면 그 돈으로 옵션을 넣거나 남길 수 있습니다. A6를 고르면 공간과 뒷자리를 삽니다.\n\n정답은 없습니다. 다만 무엇을 사는지 알고 사야 합니다.\n\n[IMG 05 — A5 2열 시트]\n\n공통점도 짚어야 합니다.\n\n엔진은 2.0리터 가솔린 터보로 같습니다. 7단 S 트로닉도 같습니다.\n\n안전 장비와 디스플레이 구성도 크게 다르지 않습니다.\n\n즉 이 결정은 성능이 아니라 자세와 공간에서 갈립니다.\n\n[IMG 06 — A6 전면]\n\n■ 12월 재고\n\n2026년 12월 14일 CRM4U 조회 기준 A5 40 TFSI는 가용 2대, A6 40 TFSI Advanced 계열은 가용 11대입니다.\n\n선택지가 A6 쪽에 많습니다. A5를 원하시면 색상 확인이 먼저입니다.\n\n[IMG 07 — A6 1열 시트]\n\n■ 12월 방문 시승 안내\n\n2026년 12월 한 달, 평일과 주말 구분 없이 서초 전시장에서 방문 시승을 진행합니다.\n\n시승 후에는 2027 Revolut F1 TEAM 캘린더·미니피규어·볼펜 세트로 구성한 리미티드 선물이 준비되어 있습니다.\n\n두 차를 같은 날 타 보십시오. 앉는 순간에 답이 나옵니다.\n\n■ 마지막으로\n\nA5는 감각을 사는 차, A6는 여유를 사는 차입니다.\n\n290만 원은 그 차이의 값입니다.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 08 — A6 2열 시트]",
+   "source_md": "work/blog-publish-kit-2026-12-20/1220-1330-a5-instead-of-a6.md"
+  },
+  {
+   "id": "20261220-1730",
+   "date": "2026-12-20",
+   "time": "17:30",
+   "slug": "q3-sportback-42t-wheel",
+   "model": "Q3",
+   "title": "42T, 무상으로 바뀌는 휠",
+   "tags": [
+    "아우디Q3스포트백",
+    "Q3스포트백",
+    "42T",
+    "아우디휠",
+    "아우디SUV",
+    "쿠페SUV",
+    "아우디옵션",
+    "아우디구매가이드",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "수입SUV"
+   ],
+   "image_count": 6,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/06.jpg",
+     "width": 1200,
+     "height": 986,
+     "source": "06.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "견적서를 보다가 \"42T\"라는 코드를 발견하고 물어보시는 분이 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "휠 옵션 코드입니다. 그리고 이 옵션은 추가금이 0원입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 기본과 옵션"
+    },
+    {
+     "t": "p",
+     "x": "Q3 스포트백 S-line의 기본 휠은 19인치 Audi Sport 5-트윈스포크 피크 디자인(255/45 R19)입니다."
+    },
+    {
+     "t": "p",
+     "x": "옵션 42T는 19인치 5-암 다이내믹 하이 글로스 실크 매트 그레이(255/45 R19)입니다."
+    },
+    {
+     "t": "p",
+     "x": "크기는 같고 디자인과 색만 다릅니다. 그래서 무상 교체입니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "Q3 스포트백 전면 3/4",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 왜 무상인가"
+    },
+    {
+     "t": "p",
+     "x": "휠 크기가 같으면 타이어도 같습니다. 원가 차이가 없으니 가격을 받지 않습니다."
+    },
+    {
+     "t": "p",
+     "x": "반대로 크기가 커지면 타이어 값이 올라가고, 옵션가가 붙습니다."
+    },
+    {
+     "t": "p",
+     "x": "Q5에서 21인치를 얹으면 1,370,000원이 붙는 것과 비교하면 이해가 쉽습니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "Q3 스포트백 리어",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 실크 매트 그레이의 성격"
+    },
+    {
+     "t": "p",
+     "x": "무광에 가까운 회색입니다. 사진으로 보면 검정 휠보다 한 톤 밝습니다."
+    },
+    {
+     "t": "p",
+     "x": "장점은 먼지가 덜 보인다는 것입니다. 검정 휠은 브레이크 더스트가 눈에 띕니다."
+    },
+    {
+     "t": "p",
+     "x": "단점은 스크래치가 났을 때 복원이 어렵다는 것입니다. 매트 계열의 공통된 특성입니다."
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "Q3 스포트백 운전석 콕핏",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 실내는 그대로"
+    },
+    {
+     "t": "p",
+     "x": "휠을 바꿔도 실내는 달라지지 않습니다."
+    },
+    {
+     "t": "p",
+     "x": "Q3 스포트백 S-line의 내장은 KO 블랙 한 가지입니다. 시트는 측면 지지가 강한 형태이고, 스티어링 휠은 하단이 평평합니다."
+    },
+    {
+     "t": "p",
+     "x": "2열은 쿠페형 지붕 때문에 머리 공간이 조금 줄어듭니다. 휠과는 무관한 부분이니 함께 확인하십시오."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "Q3 스포트백 스티어링 휠",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "Q3 스포트백 2열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 가격과 재고"
+    },
+    {
+     "t": "p",
+     "x": "2026년식 Q3 스포트백 TFSI 콰트로 S-line의 차량가는 5.0% 기준 68,900,000원, 3.5% 기준 67,670,000원입니다."
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 14일 CRM4U 조회 기준 42T 사양은 가용 3대입니다. 세 대 모두 이 휠이 달린 차량입니다(미토스 블랙 2대, 글레이셔 화이트 1대)."
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 방문 시승 안내"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월에는 평일·주말 관계없이 방문 시승을 받으실 수 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "시승하고 돌아가실 때 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트를 드립니다."
+    },
+    {
+     "t": "p",
+     "x": "휠은 사진과 실물의 차이가 큰 부품입니다. 매트 계열은 특히 그렇습니다. 꼭 낮에 보십시오."
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "12월 방문 시승 리미티드 선물(2027 F1 캘린더·미니피규어·볼펜 세트)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-20/1730-q3-sportback-42t-wheel/thumb/06.jpg",
+     "width": 1200,
+     "height": 986
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "0원짜리 옵션은 흔하지 않습니다."
+    },
+    {
+     "t": "p",
+     "x": "대신 취향을 정확히 알아야 합니다. 무광 회색이 맞는지 먼저 확인하십시오."
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n견적서를 보다가 \"42T\"라는 코드를 발견하고 물어보시는 분이 있습니다.\n\n휠 옵션 코드입니다. 그리고 이 옵션은 추가금이 0원입니다.\n\n■ 기본과 옵션\n\nQ3 스포트백 S-line의 기본 휠은 19인치 Audi Sport 5-트윈스포크 피크 디자인(255/45 R19)입니다.\n\n옵션 42T는 19인치 5-암 다이내믹 하이 글로스 실크 매트 그레이(255/45 R19)입니다.\n\n크기는 같고 디자인과 색만 다릅니다. 그래서 무상 교체입니다.\n\n[IMG 01 — Q3 스포트백 전면 3/4]\n\n■ 왜 무상인가\n\n휠 크기가 같으면 타이어도 같습니다. 원가 차이가 없으니 가격을 받지 않습니다.\n\n반대로 크기가 커지면 타이어 값이 올라가고, 옵션가가 붙습니다.\n\nQ5에서 21인치를 얹으면 1,370,000원이 붙는 것과 비교하면 이해가 쉽습니다.\n\n[IMG 02 — Q3 스포트백 리어]\n\n■ 실크 매트 그레이의 성격\n\n무광에 가까운 회색입니다. 사진으로 보면 검정 휠보다 한 톤 밝습니다.\n\n장점은 먼지가 덜 보인다는 것입니다. 검정 휠은 브레이크 더스트가 눈에 띕니다.\n\n단점은 스크래치가 났을 때 복원이 어렵다는 것입니다. 매트 계열의 공통된 특성입니다.\n\n[IMG 03 — Q3 스포트백 운전석 콕핏]\n\n■ 실내는 그대로\n\n휠을 바꿔도 실내는 달라지지 않습니다.\n\nQ3 스포트백 S-line의 내장은 KO 블랙 한 가지입니다. 시트는 측면 지지가 강한 형태이고, 스티어링 휠은 하단이 평평합니다.\n\n2열은 쿠페형 지붕 때문에 머리 공간이 조금 줄어듭니다. 휠과는 무관한 부분이니 함께 확인하십시오.\n\n[IMG 04 — Q3 스포트백 스티어링 휠]\n\n[IMG 05 — Q3 스포트백 2열 시트]\n\n■ 가격과 재고\n\n2026년식 Q3 스포트백 TFSI 콰트로 S-line의 차량가는 5.0% 기준 68,900,000원, 3.5% 기준 67,670,000원입니다.\n\n2026년 12월 14일 CRM4U 조회 기준 42T 사양은 가용 3대입니다. 세 대 모두 이 휠이 달린 차량입니다(미토스 블랙 2대, 글레이셔 화이트 1대).\n\n■ 12월 방문 시승 안내\n\n2026년 12월에는 평일·주말 관계없이 방문 시승을 받으실 수 있습니다.\n\n시승하고 돌아가실 때 2027 Revolut F1 TEAM 캘린더와 미니피규어, 볼펜 세트를 드립니다.\n\n휠은 사진과 실물의 차이가 큰 부품입니다. 매트 계열은 특히 그렇습니다. 꼭 낮에 보십시오.\n\n[IMG 06 — 12월 방문 시승 리미티드 선물(2027 F1 캘린더·미니피규어·볼펜 세트)]\n\n■ 마지막으로\n\n0원짜리 옵션은 흔하지 않습니다.\n\n대신 취향을 정확히 알아야 합니다. 무광 회색이 맞는지 먼저 확인하십시오.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 꼬꼬차(@꼬꼬차AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층",
+   "source_md": "work/blog-publish-kit-2026-12-20/1220-1730-q3-sportback-42t-wheel.md"
+  }
+ ],
+ "available_dates": [
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20"
+ ]
+}
