@@ -1,17 +1,7 @@
 {
- "generated_at": "2026-12-14T21:13:04+09:00",
- "today": "2026-12-14",
+ "generated_at": "2026-12-15T11:07:38+09:00",
+ "today": "2026-12-15",
  "days": [
-  {
-   "date": "2026-12-14",
-   "posts": 3,
-   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-14.json",
-   "titles": [
-    "Q5 Advanced와 S-line, 800만 원은 어디로 가는가",
-    "A3 프리미엄, 5,210만 원에 들어오는 것들",
-    "겨울에 전기차, A6 e-tron으로 계산해 본 세 가지"
-   ]
-  },
   {
    "date": "2026-12-15",
    "posts": 2,
@@ -49,6 +39,16 @@
     "Q3 Advanced와 S-line, 300만 원의 차이",
     "A6 45 S-line, 흰색이 39대라는 것",
     "집에 충전기가 없어도 A6 e-tron 가능한가"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "posts": 3,
+   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-21.json",
+   "titles": [
+    "A6 45와 55, 1,200만 원의 쓰임",
+    "A8 L 겨울 시승, 히터보다 먼저 볼 것",
+    "RS Q8, 640마력 SUV의 실제 크기"
    ]
   }
  ]
