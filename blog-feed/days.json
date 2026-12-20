@@ -1,46 +1,7 @@
 {
- "generated_at": "2026-12-15T11:07:38+09:00",
- "today": "2026-12-15",
+ "generated_at": "2026-12-21T08:52:21+09:00",
+ "today": "2026-12-21",
  "days": [
-  {
-   "date": "2026-12-15",
-   "posts": 2,
-   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-15.json",
-   "titles": [
-    "A6 Comfort와 Advanced, 250만 원에 담긴 것",
-    "Q7 인도 전날, 확인할 다섯 가지"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "posts": 3,
-   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-16.json",
-   "titles": [
-    "A6 55 TFSI, 3.0리터가 하는 일",
-    "Q3 스포트백, 지붕을 깎은 대가",
-    "Q8 50 TDI, 디젤은 아직 합리적인가"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "posts": 3,
-   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-17.json",
-   "titles": [
-    "Q5 45 S-line, 21인치를 넣고 계산하면",
-    "A6 40 TDI, 45 TFSI보다 370만 원 싼 이유",
-    "A8 L의 뒷자리, 앉는 순서대로"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "posts": 3,
-   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-18.json",
-   "titles": [
-    "Q3 Advanced와 S-line, 300만 원의 차이",
-    "A6 45 S-line, 흰색이 39대라는 것",
-    "집에 충전기가 없어도 A6 e-tron 가능한가"
-   ]
-  },
   {
    "date": "2026-12-21",
    "posts": 3,
@@ -49,6 +10,46 @@
     "A6 45와 55, 1,200만 원의 쓰임",
     "A8 L 겨울 시승, 히터보다 먼저 볼 것",
     "RS Q8, 640마력 SUV의 실제 크기"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "posts": 3,
+   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-22.json",
+   "titles": [
+    "Q8 55 TFSI, 22인치로 달리는 균형",
+    "A3 프리미엄과 A5 S-line, 1,380만 원",
+    "12월 등록과 1월 등록, 무엇이 달라지나"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "posts": 3,
+   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-23.json",
+   "titles": [
+    "Q5 HUD 트림, 7,158만 원의 계산",
+    "A6 S-line, 40으로도 충분한가",
+    "겨울 산길에서 Q7이 하는 일"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "posts": 3,
+   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-24.json",
+   "titles": [
+    "Q3 블랙 에디션, 12월 남은 세 대",
+    "전기와 가솔린, 3년 비용을 같은 표에 놓으면",
+    "A8 L의 20인치, 작은 휠이 정답인 이유"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "posts": 3,
+   "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/2026-12-25.json",
+   "titles": [
+    "A5 출고 실차 여덟 컷, 이 차의 인상",
+    "Q5 트렁크와 2열, 매일 쓰는 두 곳",
+    "A6 55의 21인치, 단단함의 값"
    ]
   }
  ]

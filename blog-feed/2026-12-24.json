@@ -1,0 +1,946 @@
+{
+ "version": 1,
+ "date": "2026-12-24",
+ "generated_at": "2026-12-21T08:52:21+09:00",
+ "blog": {
+  "id": "audi_seocho_kcc",
+  "url": "https://blog.naver.com/audi_seocho_kcc",
+  "write_url": "https://blog.naver.com/audi_seocho_kcc/PostWriteForm.naver?blogId=audi_seocho_kcc"
+ },
+ "place": {
+  "name": "KCC오토리움 아우디 서초전시장",
+  "address": "서울특별시 서초구 반포대로 81 1층",
+  "place_id": "2088559895",
+  "map_url": "https://map.naver.com/p/search/KCC%EC%98%A4%ED%86%A0%EB%A6%AC%EC%9B%80%20%EC%95%84%EC%9A%B0%EB%94%94%20%EC%84%9C%EC%B4%88%EC%A0%84%EC%8B%9C%EC%9E%A5"
+ },
+ "posts": [
+  {
+   "id": "20261224-0900",
+   "date": "2026-12-24",
+   "time": "09:00",
+   "slug": "q3-black-edition-stock",
+   "model": "Q3",
+   "title": "Q3 블랙 에디션, 12월 남은 세 대",
+   "tags": [
+    "아우디Q3",
+    "Q3블랙에디션",
+    "Q3S라인",
+    "아우디SUV",
+    "소형SUV",
+    "아우디재고",
+    "아우디구매가이드",
+    "아우디시승",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "수입SUV"
+   ],
+   "image_count": 6,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/06.jpg",
+     "width": 1200,
+     "height": 986,
+     "source": "06.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "블랙 에디션은 사진이 잘 나오는 사양입니다."
+    },
+    {
+     "t": "p",
+     "x": "문제는 수량입니다. 12월 21일 기준으로 남은 대수를 세어 봤습니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 세 대, 그중 두 대가 5.0%"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 21일 CRM4U 조회 기준 Q3 S-line Black Edition 가용은 3대입니다."
+    },
+    {
+     "t": "p",
+     "x": "3.5% 기준은 3대가 잡혀 있고 그중 2대가 배정, 가용은 1대(데이토나 그레이)입니다."
+    },
+    {
+     "t": "p",
+     "x": "5.0% 기준은 2대 모두 가용(글레이셔 화이트)입니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "Q3 전면 3/4(PDI 공간)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 가격"
+    },
+    {
+     "t": "p",
+     "x": "3.5% 기준 64,720,000원, 5.0% 기준 65,900,000원입니다."
+    },
+    {
+     "t": "p",
+     "x": "같은 S-line 일반형과 비교하면 3.5% 기준 980,000원, 5.0% 기준 1,000,000원 차이입니다."
+    },
+    {
+     "t": "p",
+     "x": "이 차액에 검정 마감과 19인치 휠이 포함됩니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "Q3 전측면 원경",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 색상은 열 가지"
+    },
+    {
+     "t": "p",
+     "x": "미토스 블랙, 글레이셔 화이트, 프로그레시브 레드, 나바라 블루, 세이지 그린, 말펠로 블루, 아르코나 화이트, 데이토나 그레이, 애로우 그레이, 그리고 마데이라 브라운(+2,740,000원, 폴라 매트)입니다."
+    },
+    {
+     "t": "p",
+     "x": "재고 3대의 색상은 데이토나 그레이 1대, 글레이셔 화이트 2대입니다. 색이 먼저 나가기 때문에 매일 달라집니다."
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "Q3 후측면 3/4",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 검정 마감이 적용되는 곳"
+    },
+    {
+     "t": "p",
+     "x": "그릴 테두리, 윈도우 몰딩, 사이드 미러 하우징, 리어 디퓨저가 검정입니다."
+    },
+    {
+     "t": "p",
+     "x": "휠도 19인치 10-스포크 에어로 블랙입니다."
+    },
+    {
+     "t": "p",
+     "x": "이 네 곳이 검정이 되면 차가 낮아 보입니다. 같은 차인데 인상이 달라집니다."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "Q3 운전석 콕핏",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 실내는 하나"
+    },
+    {
+     "t": "p",
+     "x": "내장은 KO 블랙 한 가지입니다. 시트 측면 지지가 강하고, 스티어링 휠 하단이 평평합니다."
+    },
+    {
+     "t": "p",
+     "x": "밝은 시트를 원하시면 이 사양은 선택할 수 없습니다. Q3 Advanced에만 파치먼트 베이지와 타마린드 브라운이 있습니다."
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "Q3 리어 램프(일루미네이티드 링)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 방문 시승 안내"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 한 달간은 평일·주말 상관없이 시승차를 준비해 두고 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "시승 후 2027 Revolut F1 TEAM 캘린더·미니피규어·볼펜 세트를 드리는 것은 12월 한 달 동안 이어집니다."
+    },
+    {
+     "t": "p",
+     "x": "검정 마감은 흰색 차체에서 가장 선명합니다. 색상별로 실물을 보고 싶으시면 미리 문의하십시오."
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "세 대는 많지 않습니다. 연말에는 하루에 한 대씩 나가기도 합니다."
+    },
+    {
+     "t": "p",
+     "x": "색이 마음에 드는지가 먼저이고, 그다음이 가격입니다."
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 아우디 라이프(@아우디라이프AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "12월 방문 시승 리미티드 선물(2027 F1 캘린더·미니피규어·볼펜 세트)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/0900-q3-black-edition-stock/thumb/06.jpg",
+     "width": 1200,
+     "height": 986
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n블랙 에디션은 사진이 잘 나오는 사양입니다.\n\n문제는 수량입니다. 12월 21일 기준으로 남은 대수를 세어 봤습니다.\n\n■ 세 대, 그중 두 대가 5.0%\n\n2026년 12월 21일 CRM4U 조회 기준 Q3 S-line Black Edition 가용은 3대입니다.\n\n3.5% 기준은 3대가 잡혀 있고 그중 2대가 배정, 가용은 1대(데이토나 그레이)입니다.\n\n5.0% 기준은 2대 모두 가용(글레이셔 화이트)입니다.\n\n[IMG 01 — Q3 전면 3/4(PDI 공간)]\n\n■ 가격\n\n3.5% 기준 64,720,000원, 5.0% 기준 65,900,000원입니다.\n\n같은 S-line 일반형과 비교하면 3.5% 기준 980,000원, 5.0% 기준 1,000,000원 차이입니다.\n\n이 차액에 검정 마감과 19인치 휠이 포함됩니다.\n\n[IMG 02 — Q3 전측면 원경]\n\n■ 색상은 열 가지\n\n미토스 블랙, 글레이셔 화이트, 프로그레시브 레드, 나바라 블루, 세이지 그린, 말펠로 블루, 아르코나 화이트, 데이토나 그레이, 애로우 그레이, 그리고 마데이라 브라운(+2,740,000원, 폴라 매트)입니다.\n\n재고 3대의 색상은 데이토나 그레이 1대, 글레이셔 화이트 2대입니다. 색이 먼저 나가기 때문에 매일 달라집니다.\n\n[IMG 03 — Q3 후측면 3/4]\n\n■ 검정 마감이 적용되는 곳\n\n그릴 테두리, 윈도우 몰딩, 사이드 미러 하우징, 리어 디퓨저가 검정입니다.\n\n휠도 19인치 10-스포크 에어로 블랙입니다.\n\n이 네 곳이 검정이 되면 차가 낮아 보입니다. 같은 차인데 인상이 달라집니다.\n\n[IMG 04 — Q3 운전석 콕핏]\n\n■ 실내는 하나\n\n내장은 KO 블랙 한 가지입니다. 시트 측면 지지가 강하고, 스티어링 휠 하단이 평평합니다.\n\n밝은 시트를 원하시면 이 사양은 선택할 수 없습니다. Q3 Advanced에만 파치먼트 베이지와 타마린드 브라운이 있습니다.\n\n[IMG 05 — Q3 리어 램프(일루미네이티드 링)]\n\n■ 12월 방문 시승 안내\n\n2026년 12월 한 달간은 평일·주말 상관없이 시승차를 준비해 두고 있습니다.\n\n시승 후 2027 Revolut F1 TEAM 캘린더·미니피규어·볼펜 세트를 드리는 것은 12월 한 달 동안 이어집니다.\n\n검정 마감은 흰색 차체에서 가장 선명합니다. 색상별로 실물을 보고 싶으시면 미리 문의하십시오.\n\n■ 마지막으로\n\n세 대는 많지 않습니다. 연말에는 하루에 한 대씩 나가기도 합니다.\n\n색이 마음에 드는지가 먼저이고, 그다음이 가격입니다.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 아우디 라이프(@아우디라이프AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 06 — 12월 방문 시승 리미티드 선물(2027 F1 캘린더·미니피규어·볼펜 세트)]",
+   "source_md": "work/blog-publish-kit-2026-12-24/1224-0900-q3-black-edition-stock.md"
+  },
+  {
+   "id": "20261224-1330",
+   "date": "2026-12-24",
+   "time": "13:30",
+   "slug": "etron-vs-gas-3years",
+   "model": "A6 e-tron",
+   "title": "전기와 가솔린, 3년 비용을 같은 표에 놓으면",
+   "tags": [
+    "아우디A6etron",
+    "아우디A6",
+    "전기차비용",
+    "전기차vs가솔린",
+    "아우디전기차",
+    "아우디세단",
+    "아우디구매가이드",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "프리미엄전기차",
+    "전기차유지비"
+   ],
+   "image_count": 7,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/06.jpg",
+     "width": 1200,
+     "height": 1200,
+     "source": "06.jpg"
+    },
+    {
+     "n": 7,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/07.jpg",
+     "width": 960,
+     "height": 1200,
+     "source": "07.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "먼저 숫자 하나."
+    },
+    {
+     "t": "p",
+     "x": "A6 e-tron performance S-line+ 113,900,000원. A6 45 TFSI S-line 86,900,000원."
+    },
+    {
+     "t": "p",
+     "x": "차액 27,000,000원입니다. 전기차가 2,700만 원 비쌉니다."
+    },
+    {
+     "t": "p",
+     "x": "이 돈을 무엇으로 회수하는지가 오늘의 계산입니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 계산 1 — 연료비"
+    },
+    {
+     "t": "p",
+     "x": "전기는 리터가 아니라 kWh로 계산합니다."
+    },
+    {
+     "t": "p",
+     "x": "가정용 충전과 급속 충전은 단가가 다릅니다. 집에서 충전하는 비율이 높을수록 유리합니다."
+    },
+    {
+     "t": "p",
+     "x": "정확한 금액은 계약 시점의 요금제에 따라 달라지므로, 상담에서 연간 주행거리를 기준으로 계산해 드립니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "A6 e-tron 전면 3/4(실내)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 계산 2 — 정비"
+    },
+    {
+     "t": "p",
+     "x": "전기차는 엔진오일 교환이 없습니다. 브레이크 패드 소모도 회생제동 때문에 적습니다."
+    },
+    {
+     "t": "p",
+     "x": "대신 타이어 소모가 빠릅니다. 무게가 실려 있기 때문입니다."
+    },
+    {
+     "t": "p",
+     "x": "정비 항목이 줄고 타이어 항목이 늘어나는 구조입니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "A6 e-tron 1열 시트",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "A6 e-tron 2열 시트(2)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 계산 3 — 충전 설비"
+    },
+    {
+     "t": "p",
+     "x": "집에 충전기를 설치하면 초기 비용이 듭니다."
+    },
+    {
+     "t": "p",
+     "x": "아파트는 협의 절차가 필요하고, 설치비는 환경에 따라 다릅니다."
+    },
+    {
+     "t": "p",
+     "x": "이 비용을 3년으로 나누면 월 단위로는 작아집니다. 다만 초기 목돈이 있다는 점은 계산에 넣어야 합니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 계산 4 — 보험과 세제"
+    },
+    {
+     "t": "p",
+     "x": "차량가가 높으면 보험료 기준도 올라갑니다."
+    },
+    {
+     "t": "p",
+     "x": "전기차에는 별도 감면이 적용되는 경우가 있습니다. 지자체와 시점에 따라 다르므로, 등록 전에 그날 기준으로 확인하셔야 합니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 계산 5 — 감가"
+    },
+    {
+     "t": "p",
+     "x": "3년 뒤 잔존가치는 시장이 정합니다."
+    },
+    {
+     "t": "p",
+     "x": "전기차는 배터리 상태가 가격에 영향을 줍니다. 관리 이력이 남아 있으면 유리합니다."
+    },
+    {
+     "t": "p",
+     "x": "가솔린은 수요가 넓습니다. 두 차의 감가 차이는 시장 상황에 따라 뒤집히기도 합니다."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "A6 e-tron 리어 램프",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 계산 6 — 시간"
+    },
+    {
+     "t": "p",
+     "x": "돈이 아닌 항목입니다."
+    },
+    {
+     "t": "p",
+     "x": "충전에 쓰는 시간이 주 20분이라면 연간 17시간입니다. 이 시간이 부담인지 아닌지는 사람마다 다릅니다."
+    },
+    {
+     "t": "p",
+     "x": "집에서 밤에 충전한다면 이 시간은 0에 가깝습니다."
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "A6 후측면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "정리하면 이렇습니다."
+    },
+    {
+     "t": "p",
+     "x": "2,700만 원을 5년으로 나누면 연 540만 원입니다."
+    },
+    {
+     "t": "p",
+     "x": "연료비와 정비에서 이만큼 차이가 나야 숫자가 맞습니다."
+    },
+    {
+     "t": "p",
+     "x": "계산이 애매하면 전기차의 장점은 비용이 아니라 주행 감각에 있다고 보시는 편이 정확합니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 재고와 시승 안내"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 21일 CRM4U 조회 기준 A6 45 S-line 계열은 가용 45대입니다. A6 e-tron performance S-line+는 이번 조회에 재고가 없어, 원하시면 상담 시 입고 일정을 확인해 드립니다."
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 한 달간은 평일·주말 상관없이 시승차를 준비해 두고 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "시승 후 2027 Revolut F1 TEAM 캘린더·미니피규어·볼펜 세트를 드리는 것은 12월 한 달 동안 이어집니다."
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "A6 도어 오픈",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/06.jpg",
+     "width": 1200,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "전기차를 고르는 이유가 비용이라면 계산이 맞아야 합니다."
+    },
+    {
+     "t": "p",
+     "x": "감각이라면 계산은 필요 없습니다."
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 아우디 라이프(@아우디라이프AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    },
+    {
+     "t": "img",
+     "n": 7,
+     "caption": "KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/07.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1330-etron-vs-gas-3years/thumb/07.jpg",
+     "width": 960,
+     "height": 1200
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\n먼저 숫자 하나.\n\nA6 e-tron performance S-line+ 113,900,000원. A6 45 TFSI S-line 86,900,000원.\n\n차액 27,000,000원입니다. 전기차가 2,700만 원 비쌉니다.\n\n이 돈을 무엇으로 회수하는지가 오늘의 계산입니다.\n\n■ 계산 1 — 연료비\n\n전기는 리터가 아니라 kWh로 계산합니다.\n\n가정용 충전과 급속 충전은 단가가 다릅니다. 집에서 충전하는 비율이 높을수록 유리합니다.\n\n정확한 금액은 계약 시점의 요금제에 따라 달라지므로, 상담에서 연간 주행거리를 기준으로 계산해 드립니다.\n\n[IMG 01 — A6 e-tron 전면 3/4(실내)]\n\n■ 계산 2 — 정비\n\n전기차는 엔진오일 교환이 없습니다. 브레이크 패드 소모도 회생제동 때문에 적습니다.\n\n대신 타이어 소모가 빠릅니다. 무게가 실려 있기 때문입니다.\n\n정비 항목이 줄고 타이어 항목이 늘어나는 구조입니다.\n\n[IMG 02 — A6 e-tron 1열 시트]\n\n[IMG 03 — A6 e-tron 2열 시트(2)]\n\n■ 계산 3 — 충전 설비\n\n집에 충전기를 설치하면 초기 비용이 듭니다.\n\n아파트는 협의 절차가 필요하고, 설치비는 환경에 따라 다릅니다.\n\n이 비용을 3년으로 나누면 월 단위로는 작아집니다. 다만 초기 목돈이 있다는 점은 계산에 넣어야 합니다.\n\n■ 계산 4 — 보험과 세제\n\n차량가가 높으면 보험료 기준도 올라갑니다.\n\n전기차에는 별도 감면이 적용되는 경우가 있습니다. 지자체와 시점에 따라 다르므로, 등록 전에 그날 기준으로 확인하셔야 합니다.\n\n■ 계산 5 — 감가\n\n3년 뒤 잔존가치는 시장이 정합니다.\n\n전기차는 배터리 상태가 가격에 영향을 줍니다. 관리 이력이 남아 있으면 유리합니다.\n\n가솔린은 수요가 넓습니다. 두 차의 감가 차이는 시장 상황에 따라 뒤집히기도 합니다.\n\n[IMG 04 — A6 e-tron 리어 램프]\n\n■ 계산 6 — 시간\n\n돈이 아닌 항목입니다.\n\n충전에 쓰는 시간이 주 20분이라면 연간 17시간입니다. 이 시간이 부담인지 아닌지는 사람마다 다릅니다.\n\n집에서 밤에 충전한다면 이 시간은 0에 가깝습니다.\n\n[IMG 05 — A6 후측면]\n\n정리하면 이렇습니다.\n\n2,700만 원을 5년으로 나누면 연 540만 원입니다.\n\n연료비와 정비에서 이만큼 차이가 나야 숫자가 맞습니다.\n\n계산이 애매하면 전기차의 장점은 비용이 아니라 주행 감각에 있다고 보시는 편이 정확합니다.\n\n■ 12월 재고와 시승 안내\n\n2026년 12월 21일 CRM4U 조회 기준 A6 45 S-line 계열은 가용 45대입니다. A6 e-tron performance S-line+는 이번 조회에 재고가 없어, 원하시면 상담 시 입고 일정을 확인해 드립니다.\n\n2026년 12월 한 달간은 평일·주말 상관없이 시승차를 준비해 두고 있습니다.\n\n시승 후 2027 Revolut F1 TEAM 캘린더·미니피규어·볼펜 세트를 드리는 것은 12월 한 달 동안 이어집니다.\n\n[IMG 06 — A6 도어 오픈]\n\n■ 마지막으로\n\n전기차를 고르는 이유가 비용이라면 계산이 맞아야 합니다.\n\n감각이라면 계산은 필요 없습니다.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 아우디 라이프(@아우디라이프AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 07 — KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내]",
+   "source_md": "work/blog-publish-kit-2026-12-24/1224-1330-etron-vs-gas-3years.md"
+  },
+  {
+   "id": "20261224-1730",
+   "date": "2026-12-24",
+   "time": "17:30",
+   "slug": "a8l-20inch-comfort",
+   "model": "A8L",
+   "title": "A8 L의 20인치, 작은 휠이 정답인 이유",
+   "tags": [
+    "아우디A8",
+    "A8L",
+    "A8휠",
+    "아우디리무진",
+    "대형세단",
+    "승차감",
+    "아우디구매가이드",
+    "아우디시승",
+    "아우디서초전시장",
+    "KCC오토리움",
+    "박재범과장",
+    "서초아우디",
+    "수입세단"
+   ],
+   "image_count": 6,
+   "images": [
+    {
+     "n": 1,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/01.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "01.jpg"
+    },
+    {
+     "n": 2,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/02.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "02.jpg"
+    },
+    {
+     "n": 3,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/03.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "03.jpg"
+    },
+    {
+     "n": 4,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/04.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "04.jpg"
+    },
+    {
+     "n": 5,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/05.jpg",
+     "width": 900,
+     "height": 1200,
+     "source": "05.jpg"
+    },
+    {
+     "n": 6,
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/06.jpg",
+     "width": 960,
+     "height": 1200,
+     "source": "06.jpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[상단 디지털 명함]"
+    },
+    {
+     "t": "p",
+     "x": "🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "(상담·카카오톡 연결)"
+    },
+    {
+     "t": "p",
+     "x": "A8 L의 기본 휠은 20인치입니다."
+    },
+    {
+     "t": "p",
+     "x": "Q8은 22인치, A6 55는 21인치가 기본인데, 더 큰 차인 A8 L이 더 작은 휠을 씁니다."
+    },
+    {
+     "t": "p",
+     "x": "이 역전에는 이유가 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 이유 하나 — 무게를 받는 방식"
+    },
+    {
+     "t": "p",
+     "x": "A8 L은 차체가 무겁습니다. 무거운 차에 얇은 타이어를 쓰면 노면 충격이 그대로 실내로 들어옵니다."
+    },
+    {
+     "t": "p",
+     "x": "타이어 옆면은 충격을 흡수하는 부품입니다. 두꺼울수록 흡수가 많습니다."
+    },
+    {
+     "t": "p",
+     "x": "20인치 265/40 R20은 이 무게에서 균형점입니다."
+    },
+    {
+     "t": "img",
+     "n": 1,
+     "caption": "A8 L 앞바퀴와 측면",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/01.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/01.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 이유 둘 — 뒷자리"
+    },
+    {
+     "t": "p",
+     "x": "A8 L은 뒷자리에 사람을 태우는 차입니다."
+    },
+    {
+     "t": "p",
+     "x": "뒷자리는 뒤축 바로 위에 앉습니다. 휠이 단단하면 그 충격이 가장 먼저 전달되는 자리입니다."
+    },
+    {
+     "t": "p",
+     "x": "그래서 이 차는 휠 선택에서 뒷자리를 기준으로 삼습니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 이유 셋 — 소음"
+    },
+    {
+     "t": "p",
+     "x": "타이어 옆면이 두꺼우면 공기층이 두껍습니다. 그만큼 소음이 줄어듭니다."
+    },
+    {
+     "t": "p",
+     "x": "A8 L의 실내가 조용한 이유는 방음재만이 아닙니다. 타이어 선택도 여기에 들어갑니다."
+    },
+    {
+     "t": "img",
+     "n": 2,
+     "caption": "A8 L 1열 시트와 도어",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/02.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/02.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "img",
+     "n": 3,
+     "caption": "A8 L 대시보드(우드 트림)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/03.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/03.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 큰 휠을 넣으면"
+    },
+    {
+     "t": "p",
+     "x": "21인치는 선택할 수 있습니다. S8 L의 기본이 21인치입니다."
+    },
+    {
+     "t": "p",
+     "x": "큰 휠은 사진에서 유리합니다. 차가 낮아 보이고, 휠이 차체를 채웁니다."
+    },
+    {
+     "t": "p",
+     "x": "대신 승차감과 소음에서 손해를 봅니다. 이 차에서는 그 손해가 크게 느껴집니다."
+    },
+    {
+     "t": "img",
+     "n": 4,
+     "caption": "A8 L 도어",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/04.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/04.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 타이어 관리"
+    },
+    {
+     "t": "p",
+     "x": "265/40 R20은 선택지가 넓습니다. 겨울 타이어도 구하기 쉽습니다."
+    },
+    {
+     "t": "p",
+     "x": "21인치는 선택지가 좁고 가격이 높습니다. 3년을 타면 이 차이가 누적됩니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 차량 정보"
+    },
+    {
+     "t": "p",
+     "x": "A8 L 55 TFSI 콰트로 Premium의 차량가는 5.0% 기준 168,300,000원입니다."
+    },
+    {
+     "t": "p",
+     "x": "내장은 WP 블랙, WT 펄 베이지, WX 사드 브라운, WQ 코냑 브라운 네 가지입니다."
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월 21일 CRM4U 조회 기준 가용 재고는 1대(미토스 블랙)입니다."
+    },
+    {
+     "t": "img",
+     "n": 5,
+     "caption": "A8 L 리어(2)",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/05.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/05.jpg",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "t": "p",
+     "x": "■ 12월 방문 시승 안내"
+    },
+    {
+     "t": "p",
+     "x": "2026년 12월에는 평일·주말 관계없이 방문 시승을 받으실 수 있습니다."
+    },
+    {
+     "t": "p",
+     "x": "방문 시승하신 분께는 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트를 선물로 드립니다."
+    },
+    {
+     "t": "p",
+     "x": "시승할 때 뒷자리에 앉아 과속방지턱을 넘어 보십시오. 이 차의 휠 선택이 이해됩니다."
+    },
+    {
+     "t": "p",
+     "x": "■ 마지막으로"
+    },
+    {
+     "t": "p",
+     "x": "플래그십에서 휠은 디자인이 아니라 기능입니다."
+    },
+    {
+     "t": "p",
+     "x": "작은 휠이 정답인 차가 있습니다. A8 L이 그렇습니다."
+    },
+    {
+     "t": "p",
+     "x": "박재범 과장 010-3080-4241"
+    },
+    {
+     "t": "p",
+     "x": "공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/"
+    },
+    {
+     "t": "p",
+     "x": "디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/"
+    },
+    {
+     "t": "p",
+     "x": "유튜브 아우디 라이프(@아우디라이프AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg"
+    },
+    {
+     "t": "p",
+     "x": "KCC오토리움 아우디 서초전시장"
+    },
+    {
+     "t": "p",
+     "x": "서울특별시 서초구 반포대로 81 1층"
+    },
+    {
+     "t": "img",
+     "n": 6,
+     "caption": "KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내",
+     "url": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/06.jpg",
+     "thumb": "https://woqja11-cyber.github.io/audi_desk/blog-feed/img/2026-12-24/1730-a8l-20inch-comfort/thumb/06.jpg",
+     "width": 960,
+     "height": 1200
+    }
+   ],
+   "plain": "[상단 디지털 명함]\n🌐 박재범 과장 공식 개인 홈페이지 (실시간 견적·상담노트) — https://woqja11-cyber.github.io/audi_seocho/\n📇 박재범 과장 디지털 명함 — https://woqja11-cyber.github.io/audi_seocho/card/\n(상담·카카오톡 연결)\n\nA8 L의 기본 휠은 20인치입니다.\n\nQ8은 22인치, A6 55는 21인치가 기본인데, 더 큰 차인 A8 L이 더 작은 휠을 씁니다.\n\n이 역전에는 이유가 있습니다.\n\n■ 이유 하나 — 무게를 받는 방식\n\nA8 L은 차체가 무겁습니다. 무거운 차에 얇은 타이어를 쓰면 노면 충격이 그대로 실내로 들어옵니다.\n\n타이어 옆면은 충격을 흡수하는 부품입니다. 두꺼울수록 흡수가 많습니다.\n\n20인치 265/40 R20은 이 무게에서 균형점입니다.\n\n[IMG 01 — A8 L 앞바퀴와 측면]\n\n■ 이유 둘 — 뒷자리\n\nA8 L은 뒷자리에 사람을 태우는 차입니다.\n\n뒷자리는 뒤축 바로 위에 앉습니다. 휠이 단단하면 그 충격이 가장 먼저 전달되는 자리입니다.\n\n그래서 이 차는 휠 선택에서 뒷자리를 기준으로 삼습니다.\n\n■ 이유 셋 — 소음\n\n타이어 옆면이 두꺼우면 공기층이 두껍습니다. 그만큼 소음이 줄어듭니다.\n\nA8 L의 실내가 조용한 이유는 방음재만이 아닙니다. 타이어 선택도 여기에 들어갑니다.\n\n[IMG 02 — A8 L 1열 시트와 도어]\n\n[IMG 03 — A8 L 대시보드(우드 트림)]\n\n■ 큰 휠을 넣으면\n\n21인치는 선택할 수 있습니다. S8 L의 기본이 21인치입니다.\n\n큰 휠은 사진에서 유리합니다. 차가 낮아 보이고, 휠이 차체를 채웁니다.\n\n대신 승차감과 소음에서 손해를 봅니다. 이 차에서는 그 손해가 크게 느껴집니다.\n\n[IMG 04 — A8 L 도어]\n\n■ 타이어 관리\n\n265/40 R20은 선택지가 넓습니다. 겨울 타이어도 구하기 쉽습니다.\n\n21인치는 선택지가 좁고 가격이 높습니다. 3년을 타면 이 차이가 누적됩니다.\n\n■ 차량 정보\n\nA8 L 55 TFSI 콰트로 Premium의 차량가는 5.0% 기준 168,300,000원입니다.\n\n내장은 WP 블랙, WT 펄 베이지, WX 사드 브라운, WQ 코냑 브라운 네 가지입니다.\n\n2026년 12월 21일 CRM4U 조회 기준 가용 재고는 1대(미토스 블랙)입니다.\n\n[IMG 05 — A8 L 리어(2)]\n\n■ 12월 방문 시승 안내\n\n2026년 12월에는 평일·주말 관계없이 방문 시승을 받으실 수 있습니다.\n\n방문 시승하신 분께는 2027 Revolut F1 TEAM 캘린더, 미니피규어, 볼펜 세트를 선물로 드립니다.\n\n시승할 때 뒷자리에 앉아 과속방지턱을 넘어 보십시오. 이 차의 휠 선택이 이해됩니다.\n\n■ 마지막으로\n\n플래그십에서 휠은 디자인이 아니라 기능입니다.\n\n작은 휠이 정답인 차가 있습니다. A8 L이 그렇습니다.\n\n박재범 과장 010-3080-4241\n공식 홈페이지 https://woqja11-cyber.github.io/audi_seocho/\n디지털 명함 https://woqja11-cyber.github.io/audi_seocho/card/\n유튜브 아우디 라이프(@아우디라이프AUDI) https://youtube.com/channel/UClI8AhhfHju5nDLakVkmUNg\n\nKCC오토리움 아우디 서초전시장\n서울특별시 서초구 반포대로 81 1층\n\n[IMG 06 — KCC오토리움 아우디 서초 전시장 이전 NEW OPEN 안내]",
+   "source_md": "work/blog-publish-kit-2026-12-24/1224-1730-a8l-20inch-comfort.md"
+  }
+ ],
+ "available_dates": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ]
+}
